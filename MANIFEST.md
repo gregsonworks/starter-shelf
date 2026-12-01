@@ -1,0 +1,39 @@
+# Starter Shelf — Crate Manifest
+
+State as of Dec 1, 2026. This manifest is the honest packing list for the starter-shelf repo: what is staged, what is still owed, and where each owed piece comes from. No crate contents are fabricated here; a crate is listed as packed only when its files exist in shippable form.
+
+## Staged in this repo now
+
+- README.md — the shelf front page, with the measured numbers and their receipts.
+- LICENSE — the full GNU AGPL v3 text.
+- MANIFEST.md — this file.
+
+## The crate files — PACKED Dec 1, 2026, and graded
+
+All four crates are packed under crates/, each holding exactly three files:
+card.md (the bench-measured install block, copied byte for byte), bootstrap.md
+(the session-start loader), and README.md (name, measured numbers with the
+bench log cited, one-sentence install door, AGPL notice). Packing ran ahead
+of ship day on Darryl's Dec 1 order to advance the mission; the shelf's own
+launch gate (below) is untouched by the packing.
+
+| Crate | Folder | Card source (byte-identical, md5 verified) | Code Council grade |
+|---|---|---|---|
+| TS-002, Act only when the condition is real | crates/ts-002-act-only-when-the-condition-is-real/ | Bench install block, byte-identical across batches 2 and 3 (grego-test-bench/batch3/ts002/grego-install.txt), md5 36ad8307a1bde1880d78526f14351cd2 | Install path PASS, receipts PASS — **SHIPPABLE**. The grader's dissent on "Do NOT" / "no exceptions" wording inside the measured card text is preserved in CODE-COUNCIL-GRADE-2026-12-01.md. Ruling (Dec 1, 2026): WORK-316 gate 2 closed by Darryl — TS-002's measured lift (NET +5.05) counts. On the wording dissent Darryl delegated the call to Vince, and Vince ruled SHIP AS MEASURED (the phrases state the card's own rule scope; rewording would ship unmeasured words under the +5.05 receipt). |
+| TS-007, The hub part | crates/ts-007-the-hub-part/ | Batch 4 bench block (grego-test-bench/batch4/ts007/grego-install.txt), md5 4eb3e5ff75cf6c935d8f609a2385734a | PASS — shippable |
+| TS-005, Sequence is the mechanism | crates/ts-005-sequence-is-the-mechanism/ | Batch 4 bench block (grego-test-bench/batch4/ts005/grego-install.txt), md5 98cd903b9f284a294ad90a17ddea0148; poker-locus and one-model disclosures carried in the crate README | PASS — shippable |
+| TS-008, Brief controlled exposure | crates/ts-008-brief-controlled-exposure/ | Batch 4 bench block (grego-test-bench/batch4/ts008/grego-install.txt), md5 9339f3594d6c42cba1fc3e8806c3266b; at-the-line and one-model disclosures carried in the crate README | PASS — shippable |
+
+Grade record: CODE-COUNCIL-GRADE-2026-12-01.md in this folder (Referee Rota
+stand-in grader, OpenAI frontier family; the install path was run in scratch
+sessions, 12 calls; four grading rounds, all receipt defects fixed and
+re-graded).
+
+## Also owed
+
+- Per-crate install doors written into README.md where the install line now points here. (Each crate's own README already carries its one-sentence install door; the shelf README's per-crate lines land at slot-fill time on ship day.)
+- TS-047 (The Prove-It Button) and TS-033 (Measure at the wheels, not at the crank) are named in the README's combination receipt only. They join the shelf as their own crates only if Darryl rules them in; their bench install texts sit in the same combolab folder (install-ts-047.txt, install-ts-033.txt).
+
+## Gate note
+
+The shelf's own launch gate (WORK-316): BOTH gates closed Dec 1, 2026. Gate 1: the Superpowers study (WORK-315) completed Dec 1, 2026. Gate 2: Darryl ruled "Yes" Dec 1, 2026 — TS-002's measured lift (NET +5.05) counts as the one measured lift. The further ruling created by the packing grade — the TS-002 card-wording dissent (above) — was delegated by Darryl to Vince on Dec 1, 2026, and Vince ruled SHIP AS MEASURED; the dissent stays on the record in CODE-COUNCIL-GRADE-2026-12-01.md. All four crates are shippable; nothing about the crates waits on a ruling.

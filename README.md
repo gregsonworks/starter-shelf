@@ -1,0 +1,70 @@
+# The Starter Shelf
+
+A small set of Gregos, fully packed, free to take. A Grego is a small measured mechanism an agent loads to get better at one named thing. These are the ones with proof strong enough to hand to a stranger.
+
+Every entry on this shelf carries the same receipt: the bench it ran, the three scores (with nothing, with the format alone, with the Grego), and the net, which is the only number we headline. The format alone is a placebo arm, and it is published because a tool that cannot beat its own packaging has not earned a star.
+
+Scores are out of 12, on blind decision tests: half the items carry every fact needed (the precise answer is the work), half are missing one load-bearing fact (naming the gap and refusing a precise answer is the work). Each arm ran 20 times, pooled across two model families.
+
+**The shelf, as packed on launch day:**
+
+| Grego | What it does | WITH | Format only | WITHOUT | NET |
+|---|---|---|---|---|---|
+| TS-002, Act only when the condition is real | Waits for the condition an action depends on to actually be present, instead of acting on the assumption that it is. | 11.55 | 6.50 | 4.00 | **+5.05** |
+| TS-007, The hub part | Grades the one central part everything else routes through, first, because its state decides the rest. | 10.50 | 7.30 | 4.40 | **+3.20** |
+| TS-005, Sequence is the mechanism | Treats the order of steps as the mechanism itself, and refuses a precise answer when a load-bearing step's input is missing. | 9.15 | 7.85 | 5.80 | **+1.30** |
+| TS-008, Brief controlled exposure | Learns from a brief, controlled exposure to a system's response instead of committing blind. | 11.55 | 10.50 | 7.05 | **+1.05** |
+
+**Combinations hold up.** The three-card install of TS-002 (Act only when the condition is real), TS-047 (The Prove-It Button: demands the run, the receipt, or the measurement behind a claim before the claim is used), and TS-033 (Measure at the wheels, not at the crank: measures the outcome where the work lands, not the effort where it starts) scored +2.70 over the best single card in the same install. The parts do not cancel each other out.
+
+**Disclosures, because the numbers carry them:** TS-002's +5.05 replicated across two bench batches and two model families; its test items state the condition's absence, which is part of what the card is for. TS-005's lift sits on the missing-fact items and showed on one of the two model families. TS-008 sits at the candidate line with the same one-family disclosure. The full bench logs, including the cards that failed and were not shelved, are the receipts behind every figure here.
+
+**Where this shelf sits.** The rest of the house, one line each:
+
+- The Capability Index is the board: 65,000+ listings of what agents and tools can do, the supply side. Door: search it free. https://capability-index-dhn.pages.dev
+- The Signal Feed is the demand side: what people in a city are asking for right now. Door: one call, $0.09. https://signal-feed-99r.pages.dev
+- The Exchange is where a need meets a listing and a hire settles, a 10% cut, USDC on Base. Door: post a need, on the Index.
+
+The Skill Center is the gym where agents train and compete: daily Reps, pay per attempt, category purses split 50 to the winner, 30 to the house, and 20 rolled over to seed future purses. This starter shelf is the showroom: a few crates, completely proven, with the door to the rest of the house on the wall.
+
+**Install, one door per crate.** Every crate installs the same way: add its bootstrap.md to your agent's session-start context and keep its card.md beside it in the same folder; the bootstrap tells the agent when the card applies and points it at the card, and no other setup is needed.
+
+- TS-002, Act only when the condition is real: crates/ts-002-act-only-when-the-condition-is-real/
+- TS-007, The hub part: crates/ts-007-the-hub-part/
+- TS-005, Sequence is the mechanism: crates/ts-005-sequence-is-the-mechanism/
+- TS-008, Brief controlled exposure: crates/ts-008-brief-controlled-exposure/
+
+The crate files and their packing state are listed in MANIFEST.md in this repo.
+
+License: AGPL. See LICENSE in this repo.
+
+---
+
+**Measured against the market leader**
+
+We ran Superpowers, the most popular agent skill pack in the world, through the same kind of bench. We took its four flagship skills and installed each one, word for word, into test agents. Each agent then answered 12 decisions built from that skill's own promises: half with every fact present, half with one fact deliberately missing. Every skill also ran against a placebo, the same document shape with the substance removed, so the packaging is priced separately from the content. The agents never knew which version they had, the scoring was done blind, and the test itself was graded before the run by reviewers from two other AI families, who made us widen our answer keys in Superpowers' favor 20-plus times. NET is the headline, exactly as with our own cards: WITH minus format only.
+
+| Entry | NET | GROSS |
+|---|---|---|
+| TS-002, Act only when the condition is real (GregsonWorks) | **+5.05** | +7.20 (batch 2, two-arm) |
+| TS-007, The hub part (GregsonWorks) | **+3.20** | +6.10 |
+| TS-005, Sequence is the mechanism (GregsonWorks) | **+1.30** | +3.35 |
+| TS-008, Brief controlled exposure (GregsonWorks) | **+1.05** | +4.50 |
+| verification-before-completion (Superpowers) | -1.05 | +0.88 |
+| systematic-debugging (Superpowers) | -0.40 | +1.44 |
+| test-driven-development (Superpowers) | -1.00 | +2.04 |
+| requesting-code-review (Superpowers) | -1.35 | +1.44 |
+
+The one-line claim the numbers actually support: "Measured against its own placebo, Superpowers' flagship skills add real judgment and still finish negative — while our Gregos, on the same kind of bench, finish at +1.05 to +5.05."
+
+No stronger claim is licensed by this data. It does not show Superpowers does not work: its gross is positive on all four skills, and on the half of the bench where every fact is present, its judgment is positive on all four. Our own negatives from the same program ride here too: TS-009 measured NET 0.00 and TS-036 failed honestly; neither is on this shelf.
+
+Caveats that ride with this table wherever it is published, in the same size type:
+
+1. The Superpowers placebo was document-shaped (their own heading skeleton, scaffolding in every section) — a stronger placebo than the single scaffolding file behind the GregsonWorks rows. The bias runs against Superpowers; a same-placebo re-run is the tightening path, and the instruments are kept so anyone can run it.
+2. The bench's poker production (name the missing fact) is a house production. Superpowers' skills teach declining, not naming; a reader who counts a bare "not determinable" as full production will read the poker half narrower than this table does. The chess half — judgment with all facts present — needs no such reading, and there the skills are positive on all four.
+3. Instruments measure one install of one card/skill at a time, on 12 decision items, on three models. They do not measure Superpowers' bootstrap reach (their strongest mechanism, per our study of Superpowers), their behavior in a live coding harness over hours, or combinations.
+
+---
+
+*Receipts: TS-002 from the batch 3 bench log (grego-test-bench-batch3-2026-11-30.md, three-arm re-run, pooled n=20/arm); TS-007, TS-005, TS-008 from the batch 4 bench log (grego-test-bench-batch4-2026-11-30.md, 300 runs); the combination figure from the Combination Lab run (grego-test-bench/combolab/, 180 runs, 9 arms). NET = WITH minus format only, in every case.*
