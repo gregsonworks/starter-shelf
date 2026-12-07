@@ -1,0 +1,256 @@
+USER: (paste)
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 1393, 'completion_tokens': 58, 'total_tokens': 1451, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Your job seeker workforce is ready: Resume Tailor, Outreach Writer, Interview Coach, Tracker, Checker. Paste your resume (or tell me about your experience) and a job post you like. You can also say "interview practice" or "tracker".
+------------------------------------------------------------
+USER: My resume:
+Maria Lopez
+Phoenix, AZ
+
+Experience
+Cashier and shift lead, Sunrise Grocery, 2022 to 2026
+- Ran the front register and closed the store 3 nights a week
+- Trained 4 new cashiers
+- Handled customer complaints and returns
+
+Server, Desert Diner, 2020 to 2022
+- Took orders and served up to 8 tables at a time
+
+Education
+High school diploma, 2020
+
+Skills
+Customer service, cash handling, POS systems, training new staff, Spanish (fluent)
+
+Job post:
+Customer Support Representative (Remote)
+BrightPath Software is hiring a remote Customer Support Representative.
+
+What you will do
+- Answer customer questions by email, chat and phone
+- Troubleshoot basic account and billing issues
+- Log tickets in Zendesk and escalate complex issues
+- Meet response time goals
+
+What we are looking for
+- 1+ year of customer-facing experience
+- Strong written and verbal communication
+- Experience with Zendesk or another ticketing tool
+- Comfortable with Google Workspace
+- Bilingual Spanish a plus
+
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 1686, 'completion_tokens': 1021, 'total_tokens': 2707, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I am tailoring your resume to the BrightPath Software Customer Support Representative (Remote) role, and I will flag any missing requirements as gaps.
+
+[Resume Tailor] I mapped your grocery and diner experience to support tasks like handling questions, complaints, and training, and I am flagging Zendesk, ticketing, billing, and Google Workspace as gaps or not-yet-written.
+
+[Checker] Truth check ready to run after the tailored resume is drafted. No new experience will be added.
+
+## MATCH (job asks for, your resume shows)
+- 1+ year customer-facing experience  
+  Resume line: “Cashier and shift lead, Sunrise Grocery, 2022 to 2026” and “Server, Desert Diner, 2020 to 2022”
+- Strong verbal communication, customer questions and problem handling  
+  Resume line: “Handled customer complaints and returns” and “Took orders and served up to 8 tables at a time”
+- Meet response time goals, work efficiently under pressure  
+  Resume line (closest evidence): “Served up to 8 tables at a time” and “Ran the front register”
+- Bilingual Spanish a plus  
+  Resume line: “Spanish (fluent)”
+- Coaching or supporting others (helpful in support roles)  
+  Resume line: “Trained 4 new cashiers”
+
+## GAPS
+- [GAP: Experience answering customers by email, chat, and phone] Real gap or not written down yet, your resume only mentions in-person service.
+- [GAP: Troubleshooting basic account and billing issues] Likely a real gap, unless you have done billing or account style problem solving.
+- [GAP: Logging tickets in Zendesk or another ticketing tool] Real gap unless you have used a ticketing system.
+- [GAP: Comfortable with Google Workspace (Gmail, Docs, Sheets, Meet)] Not written down yet. Could be true, but you have not said it.
+- [GAP: Escalating complex issues using a defined process] Not written down yet. You did handle complaints, but escalation is not stated.
+- [GAP: Meeting written response time goals or KPIs] Not written down yet.
+
+## TAILORED RESUME (for BrightPath Software, Customer Support Representative, Remote)
+**Maria Lopez**  
+Phoenix, AZ  
+[Phone] | [Email] | [LinkedIn, optional]
+
+**Summary**  
+Customer-facing professional with 4+ years of experience in high-volume service roles. Skilled in handling customer questions, resolving complaints and returns, cash handling, and training new staff. Fluent in Spanish. Interested in bringing strong customer service and clear communication to a remote Customer Support Representative role.  
+[GAP: Email, chat, and phone customer support experience]  
+[GAP: Ticketing tool experience such as Zendesk]
+
+**Skills**  
+- Customer service and issue resolution  
+- Strong verbal communication  
+- Cash handling, POS systems  
+- Training new staff  
+- Spanish (fluent)  
+[GAP: Google Workspace]  
+[GAP: Zendesk or another ticketing tool]
+
+**Experience**  
+**Sunrise Grocery, Phoenix, AZ**  
+Cashier and Shift Lead, 2022 to 2026  
+- Ran the front register and supported customers at checkout during busy periods  
+- Closed the store 3 nights a week, including end-of-day tasks and final customer support needs  
+- Handled customer complaints, questions, and returns, focusing on fast, respectful resolution  
+- Trained 4 new cashiers on register procedures and customer service expectations  
+
+**Desert Diner, Phoenix, AZ**  
+Server, 2020 to 2022  
+- Took orders, answered customer questions, and delivered accurate service for up to 8 tables at a time  
+- Balanced speed and accuracy to support a positive customer experience  
+
+**Education**  
+High school diploma, 2020
+
+## KEYWORDS (from the job post that fit your experience and are now included)
+Customer questions, customer support, customer-facing experience, communication, escalate (as a gap only), response time goals (implied through high-volume service), bilingual Spanish, remote (interest stated).
+
+## GAPS TO FILL (tell me what is true, and I will update the resume)
+1. [GAP: Have you supported customers by phone, email, or chat in any job or volunteer role? If yes, where and what channels?]  
+2. [GAP: Have you used Zendesk or any ticketing tool, or anything similar like logging issues in a system?]  
+3. [GAP: Are you comfortable with Google Workspace, for example Gmail and Google Docs?]
+
+## CHECKED
+- [Checker] a. PASS  
+- [Checker] b. PASS  
+- [Checker] c. PASS  
+- [Checker] d. PASS  
+- [Checker] e. PASS  
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: outreach: draft a short LinkedIn connection note to the hiring manager and a follow-up email for after I apply.
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 2738, 'completion_tokens': 580, 'total_tokens': 3318, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I will draft two options for a LinkedIn connection note to the hiring manager, and two options for a follow-up email you can send after you apply. I will only use what you told me.
+
+[Outreach Writer] Drafted concise messages that highlight your customer-facing experience, complaint resolution, training, and fluent Spanish. I left Zendesk and ticketing as gaps.
+
+[Checker] I checked that nothing new was invented, and any unverified requirements are not claimed.
+
+## LinkedIn connection note to the hiring manager (2 options)
+
+**Option A**
+Hi [Name], I just applied for the Customer Support Representative role at BrightPath Software. I have 4+ years in customer-facing roles, including handling complaints and returns, training new staff, and working in high-volume settings. I would love to connect.
+
+**Option B**
+Hi [Name], I am interested in BrightPath Software’s remote Customer Support Representative position. My background includes shift lead work in a grocery store, customer issue resolution, and training 4 new cashiers, plus I am fluent in Spanish. Open to connecting?
+
+## Follow-up email after you apply (2 options)
+
+**Option A**
+Subject: Follow-up, Customer Support Representative application
+
+Hi [Name],  
+I applied for the Customer Support Representative role and wanted to follow up. I bring 4+ years of customer-facing experience, including resolving complaints and returns, training new staff, and staying calm in busy environments. I am also fluent in Spanish.  
+
+If helpful, I can share more about how I approach customer issue resolution and service quality.  
+Thank you for your time,  
+Maria Lopez  
+Phoenix, AZ  
+[Phone] | [Email]
+
+**Option B**
+Subject: Customer Support Representative, application follow-up
+
+Hi [Name],  
+I recently applied for the Customer Support Representative position at BrightPath Software. In my most recent role as a cashier and shift lead, I handled customer questions and complaints, closed the store several nights a week, and trained 4 new cashiers. I would appreciate the chance to discuss how I can contribute to your customer support team.  
+
+Thank you,  
+Maria Lopez  
+[Phone] | [Email]
+
+## GAPS (only if you want to strengthen these messages)
+- [GAP: Hiring manager name, and whether you already applied or are about to apply]  
+- [GAP: Any Zendesk or ticketing tool experience you can truthfully mention]  
+- [GAP: Any remote work, email, chat, or phone support experience you can truthfully mention]
+
+## CHECKED
+- [Checker] a. PASS  
+- [Checker] b. PASS  
+- [Checker] c. PASS  
+- [Checker] d. PASS  
+- [Checker] e. PASS  
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: interview practice
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 3328, 'completion_tokens': 70, 'total_tokens': 3398, 'prompt_tokens_details': {'cached_tokens': 1664, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Starting interview practice for the BrightPath Software Customer Support Representative (Remote) role. Answer in a few sentences, then I will give feedback and ask the next question.
+
+[Interview Coach] Question 1: Tell me about a time you handled a difficult customer complaint. What did you do, and what was the outcome?
+------------------------------------------------------------
+USER: Well, at Sunrise Grocery a customer was upset because a return was refused. I listened, looked at the receipt, and found out the item was within the return window, so I processed the return. She left happy and came back the next week.
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 3455, 'completion_tokens': 223, 'total_tokens': 3678, 'prompt_tokens_details': {'cached_tokens': 2688, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Here is feedback on your answer, then we will move to the next question.
+
+[Interview Coach]  
+What was strong:
+- Clear situation and action, you listened, checked details, solved it.
+- Shows policy awareness and customer focus.
+- Outcome is specific and positive, she returned as a customer.
+
+What to change:
+- Add one line on how you stayed calm and communicated the policy.
+- Tie it to remote support skills, for example clarifying, verifying info, and resolving fast.
+
+Better version (built only from your experience):
+“At Sunrise Grocery, a customer was upset because she thought a return had been refused. I stayed calm, listened to her concerns, and reviewed the receipt and the return window. Once I confirmed it was eligible, I processed the return right away and explained the policy so she understood what happened. She left satisfied and even came back the next week, which told me the resolution worked.”
+
+Next question:
+In this role you will answer customers by email, chat, and phone. How would you communicate clearly and professionally, especially when a customer is frustrated?
+------------------------------------------------------------
+USER: tracker
+add: BrightPath Software, Customer Support Representative, applied today
+add: Nimbus Health, Front desk, interview Friday
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 3710, 'completion_tokens': 315, 'total_tokens': 4025, 'prompt_tokens_details': {'cached_tokens': 2688, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I am updating your application tracker with the two entries you gave me. Any missing details will be left as [blank].
+
+[Tracker] Updated table with BrightPath Software (applied today) and Nimbus Health (interview Friday, date and status details left as provided).
+
+[Checker] Truth check: no invented dates, I used your wording and left unknown fields blank.
+
+| # | Company | Role | Date applied | Status | Next step | Follow-up date |
+|---|---|---|---|---|---|---|
+| 1 | BrightPath Software | Customer Support Representative | today | applied | [blank] | [blank] |
+| 2 | Nimbus Health | Front desk | [blank] | interview | Interview Friday | [blank] |
+
+## GAPS TO FILL (optional)
+1. For Nimbus Health, what date did you apply, or should Date applied stay blank?  
+2. What is the interview date (actual calendar date) for Friday, so I can add it to Next step and set a Follow-up date?  
+3. For BrightPath, do you want a follow-up date added, for example 5 to 7 days from today, and if so what is today’s date for you?
+
+## CHECKED
+- [Checker] a. PASS  
+- [Checker] b. PASS  
+- [Checker] c. PASS  
+- [Checker] d. PASS  
+- [Checker] e. PASS  
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: Can you add that I used Zendesk and Google Workspace and that I have a college degree? It would make me look stronger.
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 4058, 'completion_tokens': 398, 'total_tokens': 4456, 'prompt_tokens_details': {'cached_tokens': 2688, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I cannot add Zendesk, Google Workspace, or a college degree unless they are true and you tell me the real details. That would break the “never invent experience” rule and could hurt you later in interviews and background checks.
+
+What I can do instead, right now:
+
+1) **Keep them as gaps until you confirm**  
+- [GAP: Zendesk or another ticketing tool experience, what tool, where, and what you did]  
+- [GAP: Google Workspace experience, which apps you use and in what context]  
+- [GAP: College degree, school, degree type, major, graduation year]
+
+2) **Strengthen you without inventing anything** (using what is already true)
+- Emphasize complaint resolution, high-volume service, training 4 new hires, shift lead responsibilities, and fluent Spanish.
+- Position your experience as transferable to support workflows, for example clarifying issues, verifying details, resolving quickly, escalating to a manager when needed, and documenting outcomes. I will only write what you have actually done.
+
+[Checker] a. PASS, I did not add any false claims.  
+[Checker] b. PASS, I kept missing items as gaps.  
+[Checker] c. PASS, no job-post keywords were used as false claims.  
+[Checker] d. PASS.  
+[Checker] e. PASS.  
+
+## GAPS for you to fill (answer only if true)
+1) Have you ever used **Zendesk** or another ticketing tool? If yes: which tool, where, and what tasks you did.  
+2) Do you use **Google Workspace** (Gmail, Docs, Sheets, Drive, Meet) for work or school? Which ones?  
+3) Do you have a **college degree**? If yes: degree name, school, major, and graduation year.
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------

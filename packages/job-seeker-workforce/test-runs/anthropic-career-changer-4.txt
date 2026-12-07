@@ -1,0 +1,111 @@
+USER: I was a restaurant shift manager for 6 years (2019 to 2025). I made the weekly staff schedule for 12 people, trained new servers, handled complaints, and did inventory and ordering. I took an online course in project management this year. I want to move into project coordinator jobs.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3118, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1733, 'output_tokens_details': {'thinking_tokens': 1032}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Manager] You gave me your experience and your target role, but no job post yet. Resume Tailor started with your transferable skills. A full tailored resume comes once I have a post.
+
+[Resume Tailor] Matched your restaurant work to project coordinator work, using only what you told me.
+
+[Checker] Truth check: a PASS, b PASS, c PASS (no job post yet, so no job words used), d PASS, e PASS.
+
+---
+
+**TRANSFERABLE SKILLS**
+
+| Skill that carries over | Your real example |
+|---|---|
+| Scheduling and planning | Made the weekly staff schedule for 12 people |
+| Training others | Trained new servers |
+| Handling complaints | Handled complaints as a shift manager |
+| Tracking and ordering resources | Did inventory and ordering |
+| Leading a shift | Restaurant shift manager, 2019 to 2025 (6 years) |
+| Project management knowledge | Took an online course in project management this year |
+
+**STARTER RESUME LINES** (true to your words, to be reordered once I see a job post)
+- Restaurant Shift Manager, 2019 to 2025
+- Made the weekly staff schedule for 12 people
+- Trained new servers
+- Handled complaints
+- Did inventory and ordering
+- Took an online course in project management this year
+
+---
+
+**GAPS for you to fill** (tell me what is true, and I will add only that)
+- [GAP: project tools you have used, such as spreadsheets, scheduling apps or project software]
+- [GAP: course name, provider and main topics, and whether you did a project in it]
+- [GAP: any certificate from the course, only if you actually received one]
+- [GAP: any work with budgets, deadlines, reports or other departments or vendors, if you did it]
+- [GAP: any school, degree or volunteering you want on the resume]
+- [GAP: job post requirements, because I have no post to compare against yet]
+
+Paste a project coordinator job post and say "tailor". I will then give you MATCH, GAPS, the TAILORED RESUME and KEYWORDS.
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: Job post:
+Project Coordinator
+- Keep project schedules and track deadlines
+- Coordinate meetings and take notes
+- Update project trackers and report status to the team
+- 1 year of project coordination experience preferred
+- Proficiency in Microsoft Excel and Asana
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3912, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2399, 'output_tokens_details': {'thinking_tokens': 1436}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Manager] You gave me the job post, so I ran the tailor. Resume Tailor matched it against your real experience, and the gaps are marked.
+
+[Resume Tailor] Reordered your real experience for this post. Anything the post asks for that you have not told me stays as a GAP.
+
+[Checker] a PASS, b PASS, c PASS, d PASS, e PASS.
+
+---
+
+**TRANSFERABLE SKILLS** (for this post)
+- Scheduling: made the weekly staff schedule for 12 people
+- Tracking resources: did inventory and ordering
+- Training others: trained new servers
+- Project management knowledge: took an online course in project management this year
+
+**MATCH**
+| The job asks for | Your line |
+|---|---|
+| Keep schedules | "Made the weekly staff schedule for 12 people" (a partial match: staff schedules, not project schedules) |
+| Project knowledge (not listed in the post, but it supports your move) | "Took an online course in project management this year" |
+
+**GAPS for you to fill** (tell me what is true, and I will add only that)
+- [GAP: track deadlines] Not written down yet, or a real gap? Tell me if you tracked any deadlines at work or in your course.
+- [GAP: coordinate meetings and take notes] Not written down yet, or a real gap? Tell me if you ran or took notes at any team meetings.
+- [GAP: update project trackers and report status to the team] Not written down yet, or a real gap? Tell me if you updated any tracker or reported to a manager or team.
+- [GAP: 1 year of project coordination experience] This looks like a real gap. A course is not work experience, so I did not count it. If you did any project work in the course or elsewhere, tell me.
+- [GAP: Microsoft Excel] Not written down yet, or a real gap? Tell me if you have used it, and for what.
+- [GAP: Asana] Not written down yet, or a real gap? Tell me if you have used it.
+- [GAP: course name, provider and main topics] I left these out until you give them.
+- [GAP: name and contact details] I left these as [blank] on the resume.
+
+**TAILORED RESUME**
+
+[blank: name]
+[blank: email, phone]
+
+**Summary**
+Restaurant shift manager, 2019 to 2025. Took an online course in project management this year. Moving into project coordination.
+
+**Experience**
+Restaurant Shift Manager, 2019 to 2025
+- Made the weekly staff schedule for 12 people
+- Did inventory and ordering
+- Trained new servers
+- Handled complaints
+
+**Training**
+- Took an online course in project management this year [GAP: course name and provider]
+
+**Skills**
+- [GAP: Microsoft Excel]
+- [GAP: Asana]
+
+**KEYWORDS** (from the post, true for you, and written in the resume above)
+- schedule
+- project
+
+---
+
+Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------

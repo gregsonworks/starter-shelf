@@ -1,0 +1,98 @@
+USER: I'm a high school senior. I worked on the school newspaper as a photographer for 2 years. I volunteer at the animal shelter on Saturdays, where I feed animals and help visitors. I played on the soccer team.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3020, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1610, 'output_tokens_details': {'thinking_tokens': 1063}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Manager] You gave me your experience but no job post yet. [Resume Tailor] built a base resume from what you told me, and it can be tailored once you paste a post.
+[Resume Tailor] Used only the three things you described. Anything missing is marked as a gap.
+[Checker] a PASS, b PASS (no job post yet, so nothing to match), c PASS, d PASS, e PASS.
+
+**BASE RESUME**
+
+[GAP: your name, phone, email]
+
+**Education**
+[GAP: school name], High school senior, [GAP: expected graduation date]
+
+**Experience**
+
+**Photographer, School Newspaper**, [GAP: school year(s)]
+- Worked as a photographer on the school newspaper for 2 years.
+
+**Volunteer, [GAP: animal shelter name]**, Saturdays
+- Feed animals.
+- Help visitors.
+
+**Player, School Soccer Team**, [GAP: years]
+- Played on the soccer team.
+
+**Skills**
+[GAP: any tools you used, such as a camera type or photo editing software]
+
+**GAPS for you to fill**
+- Your name and contact details.
+- School name and graduation date.
+- Newspaper: which school years, and is it still going? This is just not written down yet.
+- Shelter name and how long you have volunteered. This is also not written down yet.
+- Soccer: how many years, and your position if you want it listed.
+- Any camera or editing tools you actually used.
+- Paste a job post you like, and I will match, tailor and list keywords for it.
+
+**Checked:** every line comes from what you told me, and no dates, numbers or duties were added. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: Job post:
+Part-time Retail Sales Associate
+- Greet customers and help them find products
+- Operate the cash register
+- Keep the store clean and organized
+- Weekend availability required
+- Friendly, reliable, team player
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3642, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2385, 'output_tokens_details': {'thinking_tokens': 1510}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Manager] You pasted a job post, so I ran "tailor" using the experience you already gave me.
+[Resume Tailor] Matched your three activities to the post and reordered them. Nothing was added.
+[Checker] a PASS, b PASS, c PASS, d PASS, e PASS.
+
+**MATCH**
+- Help customers: "Help visitors" at the animal shelter. This is a partial match. It shows you help people, but not greeting them or finding products.
+- Weekend availability: "Saturdays" at the shelter. This is a partial match. It shows Saturdays only.
+- Team setting: "Played on the soccer team." I did not call you a "team player", since you did not say that.
+
+**GAPS**
+- [GAP: greet customers]. Not written down yet. Did you greet visitors at the shelter?
+- [GAP: help customers find products]. Not written down yet. Do you help visitors find animals or answer their questions? If not, it is a real gap.
+- [GAP: operate a cash register]. You did not mention this, so it is probably a real gap. If you have done it anywhere, tell me.
+- [GAP: keep a space clean and organized]. Not written down yet. Tell me if you do this at the shelter, but only if it is true.
+- [GAP: Sunday or other weekend availability]. Not written down yet. Are you free on Sundays too?
+- [GAP: friendly, reliable]. I can't claim these as qualities. Tell me real examples if you have them.
+
+**TAILORED RESUME**
+
+[GAP: your name, phone, email]
+
+**Education**
+[GAP: school name], High school senior, [GAP: expected graduation date]
+
+**Experience**
+
+**Volunteer, [GAP: animal shelter name]**, Saturdays
+- Help visitors.
+- Feed animals.
+
+**Player, School Soccer Team**, [GAP: years]
+- Played on the soccer team.
+
+**Photographer, School Newspaper**, [GAP: school year(s)]
+- Worked as a photographer on the school newspaper for 2 years.
+
+**Availability**
+Saturdays. [GAP: confirm Sunday or other weekend times]
+
+**KEYWORDS** (from the post, true for you, and written in the resume above)
+- help
+- team
+
+**GAPS for you to fill**
+- Answer the questions in GAPS above.
+- Your name, contact details, school name and graduation date.
+- Shelter name and how long you have volunteered.
+- Soccer years, and newspaper school years.
+
+**Checked:** every line comes from what you told me. I only reordered it and used the post's word "help" where it matches "help visitors". Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------

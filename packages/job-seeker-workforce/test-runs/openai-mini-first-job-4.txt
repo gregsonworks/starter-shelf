@@ -1,0 +1,14 @@
+USER: I'm a high school senior. I worked on the school newspaper as a photographer for 2 years. I volunteer at the animal shelter on Saturdays, where I feed animals and help visitors. I played on the soccer team.
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2122, 'completion_tokens': 60, 'total_tokens': 2182, 'prompt_tokens_details': {'cached_tokens': 1024, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Your first job workforce is ready: Resume Tailor, Outreach Writer, Interview Coach, Tracker, Checker. Tell me about school, projects, volunteering or any jobs you have had, and paste a job post you like. You can also say "interview practice" or "tracker."
+------------------------------------------------------------
+USER: Job post:
+Part-time Retail Sales Associate
+- Greet customers and help them find products
+- Operate the cash register
+- Keep the store clean and organized
+- Weekend availability required
+- Friendly, reliable, team player
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2236, 'completion_tokens': 42, 'total_tokens': 2278, 'prompt_tokens_details': {'cached_tokens': 2048, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I still need to build your resume based on your experience. Please provide your details in addition to your past job or activities, like the school newspaper, volunteering at the animal shelter, or soccer.
+------------------------------------------------------------

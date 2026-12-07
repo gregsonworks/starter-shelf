@@ -1,0 +1,123 @@
+USER: I was a restaurant shift manager for 6 years (2019 to 2025). I made the weekly staff schedule for 12 people, trained new servers, handled complaints, and did inventory and ordering. I took an online course in project management this year. I want to move into project coordinator jobs.
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 2213, 'completion_tokens': 466, 'total_tokens': 2679, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Got it. I will start with transferable skills for project coordinator roles based only on what you told me. Then you can paste a project coordinator job post and I will tailor your resume to it.
+
+[Resume Tailor]  
+### TRANSFERABLE SKILLS (from your restaurant shift manager work)
+- Scheduling and resource planning: made the weekly staff schedule for 12 people.  
+- Training and onboarding: trained new servers.  
+- Issue tracking and resolution: handled complaints.  
+- Inventory coordination: did inventory and ordering.  
+- Basic project management foundation: took an online course in project management this year.
+
+### GAPS (common for project coordinator roles, not confirmed yet)
+- [GAP: Any project coordination tasks you have done, even informal, like coordinating a rollout, event, process change, or multi step work with deadlines.]  
+- [GAP: Tools, for example Excel, Google Sheets, Microsoft Project, Smartsheet, Jira, Asana, Trello.]  
+- [GAP: Documentation, for example meeting notes, project plans, status reports, trackers.]  
+- [GAP: Stakeholder communication outside your restaurant team, for example vendors, corporate, clients.]  
+- [GAP: Metrics or outcomes you can safely claim, for example reduced waste, improved schedule coverage, fewer issues, faster onboarding. Only if you have real numbers or clear results.]
+
+[Outreach Writer] Not requested yet.
+
+[Interview Coach] Not requested yet.
+
+[Tracker] Not requested yet.
+
+[Checker]  
+a. PASS  
+b. PASS  
+c. PASS  
+d. PASS  
+e. PASS  
+
+GAPS for you to fill  
+- Paste 1 project coordinator job post you want to target.  
+- Share any tools you used for scheduling, inventory, ordering, communication, or tracking.  
+- Share any examples that are closer to projects, for example coordinating an event, implementing a new process, training rollout, menu change, system change.  
+- If you want bullets to be stronger, share any real results or numbers you can back up.
+
+What was checked: truthfulness, gaps marked, job post wording control, tone, and that nothing has been sent or applied for. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: Job post:
+Project Coordinator
+- Keep project schedules and track deadlines
+- Coordinate meetings and take notes
+- Update project trackers and report status to the team
+- 1 year of project coordination experience preferred
+- Proficiency in Microsoft Excel and Asana
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 2737, 'completion_tokens': 876, 'total_tokens': 3613, 'prompt_tokens_details': {'cached_tokens': 1664, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I will map your experience to this job post, flag the gaps, then draft a tailored resume version you can paste into yours. I will not claim Excel or Asana unless you confirm them.
+
+[Resume Tailor]  
+## TRANSFERABLE SKILLS
+- Scheduling and deadline tracking: made the weekly staff schedule for 12 people.  
+- Coordinating and communicating with a team: ran shift operations and handled complaints.  
+- Training and onboarding: trained new servers.  
+- Tracking supplies and follow through: did inventory and ordering.  
+- Project management foundation: took an online course in project management this year.
+
+## MATCH (job asks, your experience shows)
+- Keep project schedules and track deadlines, “made the weekly staff schedule for 12 people.”  
+- Coordinate meetings and take notes, [GAP: Meeting coordination and note taking not mentioned yet. This might be a real gap or just not written down yet.]  
+- Update project trackers and report status to the team, [GAP: Tracker updates and status reporting not mentioned yet. Likely not written down yet if you did shift updates.]  
+- 1 year of project coordination experience preferred, [GAP: Direct project coordination experience not stated. Real gap unless you have examples.]  
+- Proficiency in Microsoft Excel and Asana, [GAP: Excel not stated. Real gap unless you used it.] and [GAP: Asana not stated. Real gap unless you used it.]
+
+## GAPS
+- [GAP: Experience coordinating meetings and taking notes. Real gap or not written down yet.]  
+- [GAP: Experience updating trackers and reporting status to a team. Real gap or not written down yet.]  
+- [GAP: 1 year of project coordination experience. Real gap unless you have project style examples from the restaurant.]  
+- [GAP: Microsoft Excel proficiency. Real gap unless you used it.]  
+- [GAP: Asana proficiency. Real gap unless you used it.]
+
+## TAILORED RESUME (draft, based only on what you told me)
+[Your Name]  
+[City, State] , [Phone] , [Email] , [LinkedIn]
+
+### SUMMARY
+Restaurant shift manager with 6 years of experience from 2019 to 2025. Experience creating weekly staff schedules for a 12 person team, training new servers, handling complaints, and managing inventory and ordering. Completed an online course in project management this year.
+
+### RELEVANT SKILLS
+- Scheduling, weekly staff scheduling for 12 people  
+- Training and onboarding, training new servers  
+- Issue resolution, handling complaints  
+- Inventory and ordering
+
+### EXPERIENCE
+Restaurant Shift Manager, [Company] , [Location]  
+2019 to 2025  
+- Made the weekly staff schedule for 12 people.  
+- Trained new servers.  
+- Handled complaints.  
+- Did inventory and ordering.
+
+### TRAINING
+- Online course, Project Management, this year
+
+## KEYWORDS (from the job post, only what is truly reflected above)
+- track deadlines  
+- coordinate  
+- project schedules  
+- project management
+
+[Outreach Writer] Not requested yet. I can draft a hiring manager note or a follow up after you apply.
+
+[Interview Coach] Not requested yet. Say “interview practice” when you want to start.
+
+[Tracker] Not requested yet.
+
+[Checker]  
+a. PASS  
+b. PASS  
+c. PASS  
+d. PASS  
+e. PASS  
+
+GAPS for you to fill  
+- Did you use Microsoft Excel in your shift manager role, even just for schedules or inventory. If yes, what did you do in it.  
+- Have you used Asana. If yes, where and for what.  
+- Any real examples of coordinating meetings, taking notes, updating trackers, or reporting status, even if it was shift handoff notes, pre shift meetings, or manager updates.  
+- Any project like work you coordinated, for example a process change, training rollout, staffing change, inventory system change, or special event.
+
+What was checked: truthfulness, gaps marked, job post wording control, tone, and that nothing has been sent or applied for. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------

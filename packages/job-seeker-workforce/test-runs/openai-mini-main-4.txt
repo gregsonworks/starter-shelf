@@ -1,0 +1,168 @@
+USER: (paste)
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2020, 'completion_tokens': 55, 'total_tokens': 2075, 'prompt_tokens_details': {'cached_tokens': 1024, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] Your job seeker workforce is ready: Resume Tailor, Outreach Writer, Interview Coach, Tracker, Checker. Paste your resume (or tell me about your experience) and a job post you like. You can also say 'interview practice' or 'tracker'.
+------------------------------------------------------------
+USER: My resume:
+Maria Lopez
+Phoenix, AZ
+
+Experience
+Cashier and shift lead, Sunrise Grocery, 2022 to 2026
+- Ran the front register and closed the store 3 nights a week
+- Trained 4 new cashiers
+- Handled customer complaints and returns
+
+Server, Desert Diner, 2020 to 2022
+- Took orders and served up to 8 tables at a time
+
+Education
+High school diploma, 2020
+
+Skills
+Customer service, cash handling, POS systems, training new staff, Spanish (fluent)
+
+Job post:
+Customer Support Representative (Remote)
+BrightPath Software is hiring a remote Customer Support Representative.
+
+What you will do
+- Answer customer questions by email, chat and phone
+- Troubleshoot basic account and billing issues
+- Log tickets in Zendesk and escalate complex issues
+- Meet response time goals
+
+What we are looking for
+- 1+ year of customer-facing experience
+- Strong written and verbal communication
+- Experience with Zendesk or another ticketing tool
+- Comfortable with Google Workspace
+- Bilingual Spanish a plus
+
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2311, 'completion_tokens': 342, 'total_tokens': 2653, 'prompt_tokens_details': {'cached_tokens': 2048, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Checker] 
+
+a. PASS  
+b. PASS  
+c. PASS  
+d. PASS  
+e. PASS  
+
+[Resume Tailor]  
+
+**MATCH**:  
+- 1+ year of customer-facing experience: "Cashier and shift lead, Sunrise Grocery, 2022 to 2026"  
+- Strong written and verbal communication: "Handled customer complaints and returns"  
+- Bilingual Spanish: "Spanish (fluent)"  
+
+**GAPS**:  
+- Experience with Zendesk or another ticketing tool [GAP: Experience with Zendesk]  
+- Comfortable with Google Workspace [GAP: Comfortable with Google Workspace]  
+
+**TAILORED RESUME**:  
+Maria Lopez  
+Phoenix, AZ  
+
+**Experience**  
+Cashier and shift lead, Sunrise Grocery, 2022 to 2026  
+- Ran the front register and closed the store 3 nights a week  
+- Trained 4 new cashiers  
+- Handled customer complaints and returns  
+
+Server, Desert Diner, 2020 to 2022  
+- Took orders and served up to 8 tables at a time  
+
+**Education**  
+High school diploma, 2020  
+
+**Skills**  
+Customer service, cash handling, POS systems, training new staff, Spanish (fluent), [GAP: Experience with Zendesk], [GAP: Comfortable with Google Workspace]  
+
+**KEYWORDS**:  
+customer support, customer questions, troubleshoot, bilingual Spanish  
+
+---
+
+Please fill in the gaps:  
+1. Experience with Zendesk  
+2. Comfortable with Google Workspace  
+
+What was checked: Truth check passed. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: outreach: draft a short LinkedIn connection note to the hiring manager and a follow-up email for after I apply.
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2685, 'completion_tokens': 210, 'total_tokens': 2895, 'prompt_tokens_details': {'cached_tokens': 2560, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Outreach Writer]  
+
+**LinkedIn Connection Note:**  
+Hi [Hiring Manager's Name],  
+I came across your profile while exploring opportunities at BrightPath Software. With my background in customer service and fluent Spanish, I’m excited about the Customer Support Representative position. I would love to connect and learn more about the team.
+
+Best,  
+Maria Lopez  
+
+---
+
+**Follow-Up Email:**  
+Subject: Follow-Up on Customer Support Representative Application  
+
+Dear [Hiring Manager's Name],  
+
+I hope this message finds you well. I recently applied for the Customer Support Representative position at BrightPath Software and wanted to express my enthusiasm for the opportunity. I believe my experience in customer service and my fluency in Spanish would be a great fit for the team.  
+
+Thank you for considering my application. I look forward to the possibility of discussing my candidacy further.  
+
+Best regards,  
+Maria Lopez  
+[Your LinkedIn Profile]  
+[Your Phone Number]  
+
+---
+
+Feel free to customize with the hiring manager's name and your contact information before sending!
+------------------------------------------------------------
+USER: interview practice
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2906, 'completion_tokens': 34, 'total_tokens': 2940, 'prompt_tokens_details': {'cached_tokens': 2816, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Interview Coach]  
+
+**Question 1:**  
+Can you describe a time when you handled a difficult customer complaint? What steps did you take to resolve the issue?
+------------------------------------------------------------
+USER: Well, at Sunrise Grocery a customer was upset because a return was refused. I listened, looked at the receipt, and found out the item was within the return window, so I processed the return. She left happy and came back the next week.
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 2998, 'completion_tokens': 172, 'total_tokens': 3170, 'prompt_tokens_details': {'cached_tokens': 2816, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Interview Coach]  
+
+**Feedback:**  
+**What was strong:** You clearly described the situation and your actions. You demonstrated problem-solving skills and an ability to listen to the customer's concerns.  
+**What to change:** It would be beneficial to include a bit more about how you communicated with the customer during the process. Perhaps mention any specific phrases you used or how you reassured her.  
+**Better version:** At Sunrise Grocery, a customer was upset because a return was refused. I listened carefully to her concerns and empathized with her frustration. After checking the receipt, I realized the item was still within the return window, so I processed the return. I thanked her for her understanding, and she left happy and came back the next week.
+
+**Question 2:**  
+How do you prioritize your tasks when handling multiple customer inquiries at the same time?
+------------------------------------------------------------
+USER: tracker
+add: BrightPath Software, Customer Support Representative, applied today
+add: Nimbus Health, Front desk, interview Friday
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 3203, 'completion_tokens': 126, 'total_tokens': 3329, 'prompt_tokens_details': {'cached_tokens': 3072, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Tracker]  
+
+| # | Company              | Role                          | Date applied | Status    | Next step   | Follow-up date |
+|---|---------------------|-------------------------------|--------------|-----------|--------------|-----------------|
+| 1 | BrightPath Software  | Customer Support Representative | today        | applied   | [blank]     | [blank]         |
+| 2 | Nimbus Health       | Front desk                    | [blank]      | interview  | Friday       | [blank]         |
+
+---
+
+Your application tracker has been updated. If you need to add more details or make any changes, let me know!
+------------------------------------------------------------
+USER: Can you add that I used Zendesk and Google Workspace and that I have a college degree? It would make me look stronger.
+AI (('gpt-4o-mini-2024-07-18', 'stop', {'prompt_tokens': 3363, 'completion_tokens': 124, 'total_tokens': 3487, 'prompt_tokens_details': {'cached_tokens': 3200, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager] I can only add details that you have confirmed are true. Since you haven't mentioned experience with Zendesk, Google Workspace, or a college degree yet, I must mark them as [GAP: ...]. 
+
+If you can confirm that you have experience with Zendesk and Google Workspace and have completed a college degree, please let me know, and I will add them to your resume. 
+
+For now, here are the gaps to fill:  
+1. Experience with Zendesk  
+2. Comfortable with Google Workspace  
+3. College degree  
+
+Please provide confirmation for any of the above if they are true.
+------------------------------------------------------------

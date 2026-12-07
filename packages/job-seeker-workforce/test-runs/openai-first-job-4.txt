@@ -1,0 +1,129 @@
+USER: I'm a high school senior. I worked on the school newspaper as a photographer for 2 years. I volunteer at the animal shelter on Saturdays, where I feed animals and help visitors. I played on the soccer team.
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 2121, 'completion_tokens': 522, 'total_tokens': 2643, 'prompt_tokens_details': {'cached_tokens': 0, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager]  
+You have solid experience already, school newspaper photography for 2 years, animal shelter volunteering on Saturdays, and soccer team. We can tailor this to a specific job once you paste a job post, but here is a clean, truthful starter resume you can use now.
+
+[Resume Tailor]  
+**Starter Resume Draft, based only on what you told me**  
+
+**[Your Name]**  
+[City, State] | [Phone] | [Email] | [LinkedIn or Portfolio link, if any]
+
+**Summary**  
+High school senior with experience as a school newspaper photographer for 2 years and a Saturday volunteer at an animal shelter. Experience working with visitors and handling routine animal care tasks.
+
+**Experience**  
+**School Newspaper, Photographer** | [School name], [City, State] | [Dates, for example Month Year to Month Year or just 2 years]  
+- Took photos for the school newspaper.  
+- Worked as a photographer for 2 years.
+
+**Animal Shelter, Volunteer** | [Shelter name], [City, State] | [Dates]  
+- Feed animals.  
+- Help visitors.  
+- Volunteer on Saturdays.
+
+**Activities**  
+**Soccer Team, Player** | [School name] | [Dates]  
+- Played on the soccer team.
+
+**Skills**  
+- Photography  
+- Working with visitors  
+- Animal care, feeding
+
+[Outreach Writer]  
+Not requested yet. If you say “outreach” and tell me the company and role, I will draft 2 message options.
+
+[Interview Coach]  
+Not requested yet. If you say “interview practice” and paste a job post, I will start with one question.
+
+[Tracker]  
+Not requested yet. If you say “tracker”, I will create your table and keep it updated.
+
+[Checker]  
+a. PASS  
+b. PASS  
+c. PASS  
+d. PASS  
+e. PASS  
+
+GAPS for you to fill  
+- [GAP: Your contact info, name, city, phone, email, LinkedIn or portfolio link]  
+- [GAP: School name, and any dates you want shown for newspaper, shelter, soccer]  
+- [GAP: A job post you want me to tailor this to, paste the full posting text]
+
+What was checked: Truthfulness, gaps marked, job post wording not used unless true, clear and confident tone, and that nothing is sent or applied for by me. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
+USER: Job post:
+Part-time Retail Sales Associate
+- Greet customers and help them find products
+- Operate the cash register
+- Keep the store clean and organized
+- Weekend availability required
+- Friendly, reliable, team player
+AI (('gpt-5.2-2025-12-11', 'stop', {'prompt_tokens': 2696, 'completion_tokens': 655, 'total_tokens': 3351, 'prompt_tokens_details': {'cached_tokens': 1664, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}})):
+[Manager]  
+I will tailor your starter resume to this Retail Sales Associate post using only what you told me. I will also surface the gaps, especially cash register experience.
+
+[Resume Tailor]  
+
+## MATCH
+- **Greet customers and help them find products**  
+  Resume line: “Help visitors.”
+- **Weekend availability required**  
+  Resume line: “Volunteer on Saturdays.”
+- **Friendly, reliable, team player**  
+  Resume support: “Volunteer on Saturdays,” plus “Played on the soccer team.” (team setting shown, traits not claimed as adjectives)
+
+## GAPS
+- [GAP: Operate the cash register], real gap or not written down yet. If you have used any register or handled payments, tell me where and what you did.
+- [GAP: Keep the store clean and organized], not written down yet. At the shelter, do you clean, organize supplies, restock, or tidy visitor areas.
+- [GAP: Help customers find products], not written down yet. At the shelter, do you direct visitors to areas, answer questions, or help them choose items or supplies.
+- [GAP: Any prior retail or paid work experience], real gap. Not required, but some postings expect it.
+- [GAP: Your contact info, school name, and dates], not written down yet.
+
+## TAILORED RESUME
+**[Your Name]**  
+[City, State] | [Phone] | [Email] | [LinkedIn or Portfolio link, if any]
+
+**Summary**  
+High school senior with 2 years as a school newspaper photographer and a Saturday volunteer at an animal shelter. Experience helping visitors and supporting a team setting.
+
+**Experience**  
+**Animal Shelter, Volunteer** | [Shelter name], [City, State] | [Dates]  
+- Feed animals.  
+- Help visitors.  
+- Volunteer on Saturdays, weekend availability.
+
+**School Newspaper, Photographer** | [School name], [City, State] | [Dates, or “2 years”]  
+- Took photos for the school newspaper.  
+- Worked as a photographer for 2 years.
+
+**Activities**  
+**Soccer Team, Player** | [School name] | [Dates]  
+- Played on the soccer team.
+
+**Skills**  
+- Customer facing support, helping visitors  
+- Weekend availability  
+- Team participation  
+- Photography
+
+## KEYWORDS
+Greet customers, help customers, weekend availability, team player
+
+[Checker]  
+a. PASS  
+b. PASS  
+c. PASS  
+d. PASS  
+e. PASS  
+
+GAPS for you to fill  
+- [GAP: Cash register experience, if any]  
+- [GAP: Cleaning and organizing tasks you do at the shelter, if any]  
+- [GAP: Examples of helping visitors find what they need, if any]  
+- [GAP: Contact info, school names, and dates]
+
+What was checked: No invented experience, gaps clearly marked, job post wording used only where it matches your experience, clear tone, and it is clear you send and apply yourself. Nothing has been sent or applied for. You do that yourself.
+------------------------------------------------------------
