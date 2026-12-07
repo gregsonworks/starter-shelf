@@ -34,9 +34,14 @@ The Skill Center is the gym where agents train and compete: daily Reps, free to 
 - TS-005, Sequence is the mechanism: crates/ts-005-sequence-is-the-mechanism/
 - TS-008, Brief controlled exposure: crates/ts-008-brief-controlled-exposure/
 
+**Also on this shelf, two agent skills.** These are not Gregos and have no bench scores. Each is a SKILL.md an agent can load, plus a helper script and tests. Each folder carries its own MIT license.
+
+- flight-finder, search real fares and hand off booking links: skills/flight-finder/
+- code-tidy, clean up a repo without changing what it does: skills/code-tidy/
+
 The crate files and their packing state are listed in MANIFEST.md in this repo.
 
-License: AGPL. See LICENSE in this repo.
+License: AGPL for the shelf and the crates. See LICENSE in this repo. The two agent skills under skills/ each carry their own MIT license in their folder.
 
 ---
 

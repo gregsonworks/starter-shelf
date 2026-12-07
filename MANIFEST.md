@@ -37,3 +37,16 @@ re-graded).
 ## Gate note
 
 The shelf's own launch gate (WORK-316): BOTH gates closed Dec 1, 2026. Gate 1: the Superpowers study (WORK-315) completed Dec 1, 2026. Gate 2: Darryl ruled "Yes" Dec 1, 2026 — TS-002's measured lift (NET +5.05) counts as the one measured lift. The further ruling created by the packing grade — the TS-002 card-wording dissent (above) — was delegated by Darryl to Vince on Dec 1, 2026, and Vince ruled SHIP AS MEASURED; the dissent stays on the record in CODE-COUNCIL-GRADE-2026-12-01.md. All four crates are shippable; nothing about the crates waits on a ruling.
+
+## Agent skills packed Dec 7, 2026
+
+These are not Grego crates. They sit under skills/, not crates/, because they
+are agent skills (SKILL.md plus helper scripts and tests), not the three-file
+crate packing used above. Each folder carries its own MIT LICENSE.
+
+| Skill | Folder | What ships |
+|---|---|---|
+| flight-finder | skills/flight-finder/ | SKILL.md, scripts/flight_search.py, tests, README, MIT LICENSE. Searches real Google Flights fares, ranks by price, time and stops, prints a booking handoff. Never pays or enters card details. |
+| code-tidy | skills/code-tidy/ | SKILL.md, scripts/tidy_scan.py, tests and a planted fixture, README, MIT LICENSE. Scan, plan, small commits, tests before and after. Does not change behavior without saying so. |
+
+Packed after Darryl's Dec 7 rule: when someone asks for a skill we do not have, we build it, ship it, and tell them yes. They live here because a new public repo could not be created with the token on hand.
