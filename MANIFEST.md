@@ -48,5 +48,6 @@ crate packing used above. Each folder carries its own MIT LICENSE.
 |---|---|---|
 | flight-finder | skills/flight-finder/ | SKILL.md, scripts/flight_search.py, tests, README, MIT LICENSE. Searches real Google Flights fares, ranks by price, time and stops, prints a booking handoff. Never pays or enters card details. |
 | code-tidy | skills/code-tidy/ | SKILL.md, scripts/tidy_scan.py, tests and a planted fixture, README, MIT LICENSE. Scan, plan, small commits, tests before and after. Does not change behavior without saying so. |
+| agent-brain | skills/agent-brain/ | SKILL.md, five helper scripts (scaffold, 25 question interview, taste, eval setup, eval tally), templates, optional briefing and nightly review, tests, README, MIT LICENSE. Sets up a brain/ folder with memory files, a first skill and an eval, one step at a time with the owner. |
 
 Packed after Darryl's Dec 7 rule: when someone asks for a skill we do not have, we build it, ship it, and tell them yes. They live here because a new public repo could not be created with the token on hand.
