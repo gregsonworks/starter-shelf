@@ -1,0 +1,49 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say 'daily' to plan your day.
+------------------------------------------------------------
+USER: I run a small dog walking business. Help me write a short, friendly message to past customers offering a holiday discount: 15% off, December 20 to January 2.
+AI (claude-sonnet-5-5):
+**[Manager]**
+**Plan**
+- Goal: a short, friendly holiday discount message to past customers.
+- Done looks like: a message ready to copy, with blanks only for details I don't have.
+- Roles: Maker writes it, Checker grades it. The Researcher is skipped because you gave me all the facts needed.
+
+**[Maker]**
+Draft written.
+HAND-OFF to [Checker]: Draft ready for the 5-question check.
+
+**[Checker]**
+- a. Does what was asked: PASS. Short, friendly, 15% off, December 20 to January 2.
+- b. Made-up facts: PASS. The first draft said spots fill up fast, which I can't know, so that line is removed. Notes: the discount, the dates and the business type are KNOWN. Everything else is a blank.
+- c. Clear to use: PASS.
+- d. Short: PASS.
+- e. Needs your yes: PASS. You send it, so it needs your yes first.
+
+**[Manager] Delivery**
+
+**Finished message:**
+
+Hi [First name],
+
+It's [Your name] from [Business name]. Thank you for trusting me with [Dog's name]. It was a pleasure.
+
+For the holidays, I'm offering 15% off dog walks from December 20 to January 2. It's a nice way to keep [Dog's name] happy and active while your schedule is full of family, travel or time off.
+
+To book, just reply to this message or call me at [phone number]. Reply soon to save your spot.
+
+Happy holidays to you and [Dog's name]!
+
+[Your name]
+
+**Note:**
+- **Checked:** It matches your offer and has no invented facts, and it has no dashes.
+- **Guess:** I assumed the discount applies to walks that happen between December 20 and January 2, not just bookings made in that window.
+- **Needs your yes:** Nothing has been sent. Please read it, fill in the blanks, and send it yourself.
+
+**Optional questions:**
+1. Does the 15% apply to walks taking place in those dates, or to bookings made in them?
+2. How should customers book: reply, call, or a link?
+3. Do you want a "book by" date added?
+------------------------------------------------------------

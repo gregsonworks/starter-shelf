@@ -51,3 +51,4 @@ crate packing used above. Each folder carries its own MIT LICENSE.
 | agent-brain | skills/agent-brain/ | SKILL.md, five helper scripts (scaffold, 25 question interview, taste, eval setup, eval tally), templates, optional briefing and nightly review, tests, README, MIT LICENSE. Sets up a brain/ folder with memory files, a first skill and an eval, one step at a time with the owner. |
 
 Packed after Darryl's Dec 7 rule: when someone asks for a skill we do not have, we build it, ship it, and tell them yes. They live here because a new public repo could not be created with the token on hand.
+| workforce-in-a-box | packages/workforce-in-a-box/ | PASTE.md (main paste block), variants/ (small business, solo creator, job seeker), README for non-technical readers, TEST.md with API test runs in test-runs/, MIT LICENSE. One paste turns any AI chat into a small team of roles with a Manager, hand-offs, a quality check, a daily loop and a human yes before anything is sent. |

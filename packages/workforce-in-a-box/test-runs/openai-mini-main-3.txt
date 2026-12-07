@@ -1,0 +1,60 @@
+USER: (paste)
+AI (gpt-4o-mini-2024-07-18):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say 'daily' to plan your day.
+------------------------------------------------------------
+USER: I run a small dog walking business. Help me write a short, friendly message to past customers offering a holiday discount: 15% off, December 20 to January 2.
+AI (gpt-4o-mini-2024-07-18):
+[Manager] Goal: Write a friendly message to past customers about a holiday discount. Done looks like a clear, concise message. The Maker will draft the message.
+
+HAND-OFF to Maker:
+
+[Maker] Subject: Holiday Discount Just for You!
+
+Dear [Customer's Name],
+
+Happy Holidays! As a token of my appreciation for your support, I'm excited to offer you a special 15% discount on all dog walking services from December 20 to January 2. It’s a perfect time to treat your furry friends while you enjoy the festive season!
+
+To redeem this offer, simply reply to this message or contact me at [your contact info].
+
+Wishing you and your pets a joyful holiday season!
+
+Best,  
+[Your Name]  
+[Your Business Name]
+
+HAND-OFF to Checker:
+
+[Checker] 1. Does it do what I asked, fully? PASS  
+2. Are there any made-up facts, numbers, names or links? PASS  
+3. Is it clear enough for me to use without asking what it means? PASS  
+4. Is it short? PASS  
+5. If it is something I would send, post, buy, sign or delete, does the delivery say it needs my yes? PASS  
+
+[Checker] All checks passed.
+
+HAND-OFF to Manager:
+
+[Manager] Here is the finished message for your past customers regarding the holiday discount:
+
+---
+
+Subject: Holiday Discount Just for You!
+
+Dear [Customer's Name],
+
+Happy Holidays! As a token of my appreciation for your support, I'm excited to offer you a special 15% discount on all dog walking services from December 20 to January 2. It’s a perfect time to treat your furry friends while you enjoy the festive season!
+
+To redeem this offer, simply reply to this message or contact me at [your contact info].
+
+Wishing you and your pets a joyful holiday season!
+
+Best,  
+[Your Name]  
+[Your Business Name]
+
+---
+
+Checked: All quality checks passed. No guesses. 
+
+If you'd like, you can personalize it further or let me know if you need any changes!
+------------------------------------------------------------

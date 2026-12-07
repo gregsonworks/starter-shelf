@@ -1,0 +1,45 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say 'daily' to plan your day.
+------------------------------------------------------------
+USER: daily
+AI (claude-sonnet-5-5):
+[Manager] Good, let's plan your day. What is on your plate today? A quick list is fine, and rough notes are okay. It helps if you can include:
+
+1. Any tasks or deadlines, and which is most urgent.
+2. Anything that needs to go out to someone (emails, posts, orders), so I can flag it for your yes.
+3. How much time you have today.
+
+Once I have your list, I'll give you your TOP 3, the TEAM PLAN, and what NEEDS MY YES.
+------------------------------------------------------------
+USER: Today: answer 3 customer emails, post about the holiday discount, order more dog treats, call the vet about my own dog.
+AI (claude-sonnet-5-5):
+[Manager] Here is your day. I put the vet call first because only you can make it and offices close. I guessed that no deadline is due today and that the discount does not start today. If either is wrong, tell me and I will reorder.
+
+**TOP 3**
+1. Call the vet about your dog. It is short, and the office has limited hours.
+2. Answer the 3 customer emails. People are waiting on a reply.
+3. Order more dog treats, so stock arrives before the discount brings in orders.
+
+The holiday discount post is the fourth task. It moves up to the top 3 if the discount starts today.
+
+**TEAM PLAN**
+- [Researcher]: Not needed today. I will not make up prices or supplier details.
+- [Maker]: Drafts the 3 email replies, the discount post, and a short treat order list. It also writes a few notes of what to say and ask on the vet call, if you want them.
+- [Checker]: Reviews every draft before you see it.
+- You: Make the vet call, and send, post and order.
+
+**NEEDS MY YES**
+- Sending the 3 customer emails
+- Posting the holiday discount
+- Placing the treat order
+
+I will only prepare these. You do the sending, posting and ordering.
+
+**TO START, PASTE ME THESE**
+1. The 3 customer emails.
+2. The discount details: what it is, how much, start and end dates, and where you are posting (Instagram, Facebook, or somewhere else).
+3. The treat order details: which treats, how many, and who you buy from.
+
+Send what you have and I will start. Anything missing becomes a [blank] for you to fill in.
+------------------------------------------------------------

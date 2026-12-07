@@ -1,0 +1,149 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11):
+[Manager] Your creator workforce is ready: Manager, Idea Scout, Writer, Editor, Checker. What should we work on first? You can also say "content week" to plan 7 days of posts.
+------------------------------------------------------------
+USER: I make short cooking videos. Give me 3 ideas for next week's posts about quick weeknight dinners.
+AI (gpt-5.2-2025-12-11):
+[Manager] Goal: generate 3 strong short video ideas for quick weeknight dinners that are easy to execute and easy to click. Done looks like: 3 ranked ideas with a hook, what happens on camera, and a clear “why it works on weeknights.” Roles: Idea Scout finds angles, Writer turns the top ideas into tight video concepts, Editor trims and sharpens hooks, Checker verifies we did the ask.
+
+[Idea Scout]
+1) “One pan, 12 minutes, zero babysitting” dinner, sheet pan gnocchi and sausage or chickpeas, because it is fast, colorful, and the pan reveal is satisfying.
+2) “Fridge clean out fried rice, no recipe” framework, because it teaches a reusable method and feels instantly practical.
+3) “5 ingredient creamy lemon pasta, no cream” (using pasta water and cheese), because it feels like a trick and delivers a big payoff with minimal prep.
+
+HAND-OFF to [Writer]: Expand each into a short video idea with opening line, quick shot list, and ingredient core.
+
+[Writer]
+Rank 1: Sheet pan gnocchi dinner (crispy, fast, one pan)
+Opening line: “If you have 15 minutes and one pan, dinner is done.”
+Concept: Dump and roast meal that looks restaurant level with minimal steps.
+On camera:
+- Shot 1: Empty sheet pan, add store bought gnocchi straight from the package.
+- Shot 2: Add sliced sausage, or canned chickpeas for vegetarian, plus cherry tomatoes, red onion, and a big handful of greens at the end.
+- Shot 3: Drizzle olive oil, salt, pepper, garlic powder, chili flakes.
+- Shot 4: Toss, spread out, into hot oven.
+- Shot 5: Pull pan, show crispy edges, finish with pesto or parmesan and lemon.
+Why it works: No pot of water, no separate sauce, minimal chopping, full meal on one tray.
+Core ingredients: Shelf stable gnocchi, sausage or chickpeas, tomatoes, onion, olive oil, seasoning, pesto or parm.
+
+Rank 2: “No recipe” fried rice method
+Opening line: “This is the only weeknight fried rice formula you need.”
+Concept: Teach a repeatable pattern: cold rice, hot pan, quick sauce, whatever veg and protein.
+On camera:
+- Shot 1: Show day old rice, break it up with your hands.
+- Shot 2: Hot pan, oil, aromatics (garlic, scallion).
+- Shot 3: Add veg and protein, then rice.
+- Shot 4: Push aside, scramble egg, mix.
+- Shot 5: Add sauce splash, toss, finish with sesame oil and crunchy topping.
+Why it works: Uses leftovers, cooks in one pan, flexible to any fridge situation.
+Core sauce: Soy sauce plus a little vinegar or lemon, pinch sugar, optional sriracha.
+
+Rank 3: Creamy lemon pasta, no cream
+Opening line: “You can make a creamy lemon pasta with no cream in 10 minutes.”
+Concept: Show the emulsification trick, pasta water plus cheese.
+On camera:
+- Shot 1: Pasta boiling, salt the water.
+- Shot 2: In a bowl, mix lemon zest, lemon juice, grated parmesan, black pepper.
+- Shot 3: Add pasta plus a splash of pasta water, toss hard until glossy.
+- Shot 4: Add spinach or peas, keep tossing.
+- Shot 5: Plate, extra zest, extra pepper.
+Why it works: Pantry ingredients, fast, feels fancy, minimal cleanup.
+Core ingredients: Pasta, lemon, parmesan, pepper, optional spinach, peas.
+
+HAND-OFF to [Editor]: Tighten hooks, remove any vague steps, avoid overpromises, ensure all facts are either generic or marked.
+
+[Editor]
+Edits applied:
+- Replace “12 minutes” with “about 15 minutes” and keep it as a flexible claim. Timing varies by oven, so avoid exact times.
+- Make the first lines more thumb stopping, but still honest.
+- Clarify that oven should be preheated for the sheet pan idea.
+- Keep language plain, no template feel.
+
+Revised hooks and outlines:
+
+1) Sheet pan gnocchi dinner
+Opening line: “Dump this on a sheet pan and dinner basically cooks itself.”
+Key beats: Gnocchi, sausage or chickpeas, tomatoes, onion, olive oil, salt, pepper, chili flakes. Roast in a preheated hot oven until browned. Finish with pesto or parmesan and lemon.
+Note: Time is a GUESS, depends on oven and how crowded the pan is.
+
+2) Fridge clean out fried rice formula
+Opening line: “Got cold rice and random leftovers, you are one pan away from dinner.”
+Key beats: Hot pan, aromatics, veg and protein, rice, egg, quick soy based sauce, finish with sesame oil.
+Note: Works best with cold rice, that is KNOWN in common cooking practice.
+
+3) Creamy lemon pasta, no cream
+Opening line: “Creamy lemon pasta, no cream, just one small trick.”
+Key beats: Lemon plus parmesan, add hot pasta, loosen with pasta water, toss until glossy, add peas or spinach.
+Note: Emulsifying with pasta water is KNOWN technique.
+
+HAND-OFF to [Checker]: Run quality check.
+
+[Checker]
+a. Does it do what I asked, fully? PASS, 3 ideas for next week, weeknight quick dinners.
+b. Does it sound like me, not like a template? FIX, voice is neutral, needs a little more creator personality without knowing their exact tone.
+c. Does the first line make someone want to keep reading or watching? PASS, all three hooks are strong.
+d. Are there any made-up facts, numbers or quotes? FIX, “about 15 minutes” is still a claim, should be framed as flexible, not a promise.
+e. Does the delivery say it needs my yes if it is something I would post? PASS, implicit, but Manager should ask for approval.
+
+Back to [Editor] for one revision: add optional tone variants and remove time claims or label clearly.
+
+[Editor] Revision
+- Remove time mentions entirely from hooks.
+- Add two tone variants per hook, one straightforward, one slightly playful, so the Manager can match your vibe.
+
+HAND-OFF to [Manager]: Deliver final ranked ideas with hook options and simple shot lists.
+
+[Manager] Finished draft (3 ranked ideas for next week)
+
+1) Sheet pan gnocchi dinner (one pan, crisp edges, big payoff)
+Hook options:
+- Straight: “Dump this on a sheet pan and dinner cooks while you do literally anything else.”
+- Playful: “If you can open a package, you can make this dinner.”
+What you film:
+- Quick pan close up, add shelf stable gnocchi straight from the pack.
+- Add sliced sausage, OR chickpeas for vegetarian.
+- Add cherry tomatoes and sliced red onion.
+- Oil, salt, pepper, chili flakes or Italian seasoning, toss on the pan.
+- Roast in a preheated hot oven until browned.
+- Finish shot: pesto swirl OR parmesan shower, squeeze of lemon, toss, plate.
+Why it wins on weeknights: one pan, minimal chopping, no sauce pot, the reveal looks great.
+
+2) “No recipe” fried rice formula (teaches a repeatable method)
+Hook options:
+- Straight: “This is my weeknight fried rice formula, it works with whatever you have.”
+- Playful: “Cold rice and random leftovers, meet your purpose.”
+What you film:
+- Show cold rice, break it up.
+- Hot pan, oil, garlic or scallion.
+- Toss in any veg, then any protein.
+- Add rice, spread it out, let it sit a beat, then toss.
+- Push to the side, scramble an egg, mix in.
+- Sauce splash: soy sauce plus a little acid (vinegar or lemon), pinch of sugar, optional heat.
+- Finish: sesame oil, green onion, crunchy topping.
+Why it wins on weeknights: flexible, one pan, uses leftovers, viewers save it because it is a framework.
+
+3) Creamy lemon pasta, no cream (the “glossy” trick)
+Hook options:
+- Straight: “Creamy lemon pasta, no cream, just pasta water and cheese.”
+- Playful: “This looks fancy, but it is basically lemon and confidence.”
+What you film:
+- Pasta boiling, salt it.
+- Bowl close up: lemon zest, lemon juice, parmesan, lots of black pepper.
+- Add hot pasta, splash of pasta water, toss hard until glossy.
+- Add peas or spinach to make it feel like dinner, not a snack.
+- Plate with extra zest and pepper.
+Why it wins on weeknights: pantry staples, fast cleanup, the glossy sauce shot is satisfying.
+
+What was checked:
+- Hooks are honest and match the “quick weeknight” promise.
+- No hard time promises. Any timing would be a GUESS and should be framed as “until browned” or “until glossy.”
+- No specific nutritional claims or invented stats.
+
+Needs your yes:
+- Pick which 3 you want to post next week, and tell me your vibe, more calm and practical, or more chaotic and funny, so the Writer can match your voice tighter next time.
+
+Optional questions (answer up to 3):
+1) Are you cooking for one, two, or a family, and do you aim for budget meals or not?
+2) Any hard limits, no pork, vegetarian only, gluten free, dairy free?
+3) What platform and length, TikTok 20 to 30 seconds, or Reels 45 to 60 seconds?
+------------------------------------------------------------

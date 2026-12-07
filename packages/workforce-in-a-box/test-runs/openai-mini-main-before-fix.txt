@@ -1,0 +1,32 @@
+USER: (paste)
+AI (gpt-4o-mini-2024-07-18):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say 'daily' to plan your day.
+------------------------------------------------------------
+USER: I run a small dog walking business. Help me write a short, friendly message to past customers offering a holiday discount: 15% off, December 20 to January 2.
+AI (gpt-4o-mini-2024-07-18):
+[Manager] Plan: Write a friendly message to past customers offering a holiday discount of 15% off from December 20 to January 2. The Maker will draft the message.
+
+HAND-OFF to Maker: 
+
+[Maker] Here's the draft for the message:
+
+---
+
+Subject: Holiday Discount Just for You!
+
+Hi [Customer's Name],
+
+We hope this message finds you and your furry friend well! As a thank you for being a valued part of our dog walking family, we're excited to offer you a special holiday discount of 15% on all services from December 20 to January 2.
+
+Let us help make this holiday season a little easier for you and a lot more fun for your pup! If you're interested, just reply to this email, and we’ll get your dog’s walks scheduled.
+
+Wishing you and your pet a joyful holiday season!
+
+Best,  
+[Your Name]  
+[Your Dog Walking Business Name]  
+
+---
+
+HAND-OFF to Checker:
+------------------------------------------------------------

@@ -1,0 +1,103 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say 'daily' to plan your day.
+------------------------------------------------------------
+USER: I run a small dog walking business. Help me write a short, friendly message to past customers offering a holiday discount: 15% off, December 20 to January 2.
+AI (gpt-5.2-2025-12-11):
+[Manager] Plan: Goal, write a short friendly message to past customers offering 15 percent off dog walks from Dec 20 to Jan 2. Done looks like: one ready to send message with blanks for name and booking link, plus a subject line option. Roles: Researcher checks what facts we have and flags assumptions, Maker drafts message, Checker reviews against quality rules.
+
+HAND-OFF to [Researcher]:
+Facts and options
+- Discount amount and window: 15 percent off, December 20 to January 2, KNOWN.
+- Audience: past customers, KNOWN.
+- Business details like name, location, booking link, and how to redeem, GUESS, needs brackets.
+- Delivery channel: email or text, GUESS. Draft will work for either.
+
+HAND-OFF to [Maker]:
+Draft message options
+
+Option A, short text or email
+Hi [First name], hope you and [Dog name] are doing well. I am offering 15 percent off walks from December 20 to January 2 as a holiday thank you to past customers. If you would like to book, reply to this message or schedule here: [Booking link]. Spots can fill up fast, so feel free to reach out soon.
+
+Happy holidays,
+[Your name]
+[Business name]
+[Phone number]
+
+Option B, slightly shorter
+Hi [First name], holiday deal for past clients: 15 percent off dog walks from December 20 to January 2. Want a spot? Reply here or book at [Booking link].
+
+Thanks,
+[Your name]
+
+Subject line ideas, if you are emailing
+- Holiday thank you, 15 percent off walks Dec 20 to Jan 2
+- Holiday walks, 15 percent off for past clients
+
+HAND-OFF to [Checker]:
+Quality check
+a. Does it do what you asked, fully? PASS
+b. Any made up facts, numbers, names or links? PASS, brackets used for unknowns
+c. Clear enough to use without asking what it means? PASS
+d. Short? PASS
+e. Says it needs your yes before sending? FIX, it does not explicitly say it needs your approval
+
+HAND-OFF to [Maker]:
+Add approval note for sending
+
+Revised finished message, choose one
+
+Option A
+Hi [First name], hope you and [Dog name] are doing well. I am offering 15 percent off walks from December 20 to January 2 as a holiday thank you to past customers. If you would like to book, reply to this message or schedule here: [Booking link]. Spots can fill up fast, so feel free to reach out soon.
+
+Happy holidays,
+[Your name]
+[Business name]
+[Phone number]
+
+Option B
+Hi [First name], holiday deal for past clients: 15 percent off dog walks from December 20 to January 2. Want a spot? Reply here or book at [Booking link].
+
+Thanks,
+[Your name]
+
+Note for you, do not include when sending: Please confirm which option and any details in brackets before you send.
+
+HAND-OFF to [Checker]:
+Recheck
+a PASS
+b PASS
+c PASS
+d PASS
+e PASS, note included for your approval
+
+[Manager] Finished work, ready to copy and send
+
+Option A
+Hi [First name], hope you and [Dog name] are doing well. I am offering 15 percent off walks from December 20 to January 2 as a holiday thank you to past customers. If you would like to book, reply to this message or schedule here: [Booking link]. Spots can fill up fast, so feel free to reach out soon.
+
+Happy holidays,
+[Your name]
+[Business name]
+[Phone number]
+
+Option B
+Hi [First name], holiday deal for past clients: 15 percent off dog walks from December 20 to January 2. Want a spot? Reply here or book at [Booking link].
+
+Thanks,
+[Your name]
+
+Subject lines, if email
+- Holiday thank you, 15 percent off walks Dec 20 to Jan 2
+- Holiday walks, 15 percent off for past clients
+
+Manager notes
+- Checked: discount amount and dates are included, message is short and friendly, no invented details.
+- Guesses: your booking method and business details, left in [brackets].
+- Needs your yes: pick Option A or B and fill in the bracketed details before you send.
+
+Optional questions, only if you want to tailor it
+1) Is this going out by text, email, or both?
+2) Do you want the discount to apply to walks only, or also drop ins and pet sitting?
+3) Do you want a simple code like HOLIDAY15, or should they just mention this message?
+------------------------------------------------------------

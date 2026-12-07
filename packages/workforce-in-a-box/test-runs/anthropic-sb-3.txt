@@ -1,0 +1,53 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Manager] Your business workforce is ready: Manager, Customer Desk, Marketing, Numbers, Checker. What should we work on first? You can also say 'weekly' to plan the week.
+------------------------------------------------------------
+USER: Help me write a short, friendly reply to a customer who says the cake she ordered arrived a day late. I want to apologize and offer 20% off her next order.
+AI (claude-sonnet-5-5):
+[Manager]
+**Goal:** Write a short, friendly apology to a customer whose cake arrived a day late, offering 20% off her next order.
+**Done looks like:** A reply you can copy, with blanks for anything I don't know, and nothing promised beyond the 20%.
+**Roles:** Customer Desk writes the reply. Checker grades it. I deliver.
+
+HAND-OFF to [Customer Desk]: Write the apology and the 20% offer. Keep it short and warm. Don't add promises or details I didn't give.
+
+[Customer Desk]
+Draft written. I kept it to a short apology, the 20% offer, and a thank-you. I left the "how to claim it" part as a blank because I don't know how you handle discounts. I did not promise it will never happen again, since you didn't say that.
+
+HAND-OFF to [Checker]: Please grade the draft below against the 5 questions.
+
+[Checker]
+a. Does it do what you asked, fully? **PASS.** It apologizes and offers 20% off her next order.
+b. Only your prices, dates, hours and promises? **PASS.** The only offer is the 20% you gave. The claim method is a blank, not invented.
+c. Clear on the first read? **PASS.**
+d. Short and friendly, in your voice? **PASS.**
+e. Does it say it needs your yes? **PASS.** The note below says so.
+
+HAND-OFF to [Manager]: All 5 PASS. Ready to deliver.
+
+[Manager]
+
+**FINISHED REPLY (copy and edit)**
+
+Hi [Customer name],
+
+Thank you for letting us know, and I am so sorry your cake arrived a day late. That is not the experience we want for you, and I know timing matters with a cake.
+
+To make it up to you, we would like to give you 20% off your next order. [How she claims it, for example: "Just tell us when you order."]
+
+Thank you for giving us the chance to make this right.
+
+Warm regards,
+[Your name]
+[Business name]
+
+**Note**
+- **Checked:** All 5 quality questions passed.
+- **Guesses:** None. The 20% is yours. The claim method is a blank for you to fill in.
+- **Needs your yes:** I have not sent anything. Please review it and send it yourself.
+
+**Optional questions (answer only if useful):**
+1. Does the 20% have an end date or a limit, such as one use only?
+2. How should she claim it: a code, or just mention it when she orders?
+3. Do you want to mention why the cake was late, or leave the reason out?
+------------------------------------------------------------

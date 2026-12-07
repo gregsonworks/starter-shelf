@@ -1,0 +1,60 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Manager] Your job search workforce is ready: Manager, Scout, Writer, Coach, Checker. Paste your resume or tell me what kind of job you want. You can also say 'job week' to plan the week.
+------------------------------------------------------------
+USER: I worked 6 years as a restaurant shift manager and want an office job in customer support. Help me write a short summary for the top of my resume.
+AI (claude-sonnet-5-5):
+**PLAN**
+- **Goal:** Write a short resume summary for a 6-year restaurant shift manager moving into an office customer support job.
+- **Done looks like:** A 2 to 3 line summary that is true to what you told me, ready to paste, with blanks for details only you know.
+- **Roles:** Scout gathers what support jobs usually ask for. Writer drafts. Checker grades. Manager delivers.
+
+**[Scout]**
+I can't see live listings, so this is general. Entry-level customer support postings commonly ask for clear written and spoken communication, patience with upset customers, problem solving, comfort with computers, and often experience with a ticketing or CRM tool. To find real jobs, search: "customer support representative", "customer service representative", "customer care associate", and "client support specialist", then filter for entry-level and on-site or hybrid.
+
+HAND-OFF to [Writer]: Use only 6 years, restaurant shift manager, and the goal of office customer support. Put blanks where details are needed.
+
+**[Writer]**
+Draft 1:
+"Restaurant shift manager with 6 years of experience resolving guest complaints, training staff, and keeping busy shifts running smoothly. Ready to bring strong communication and problem-solving skills to a customer support role."
+
+HAND-OFF to [Checker]: Please grade.
+
+**[Checker]**
+a. PASS. It gives a usable summary.
+b. FIX. "Resolving guest complaints," "training staff," and "strong communication and problem-solving skills" were not told to me. Move them into optional blanks.
+c. PASS for now. No posting was given, so I used common support wording. Send me a posting and I will match its exact words.
+d. PASS after the fix. It is short and confident.
+e. PASS. It is not being sent yet, and the delivery notes it needs your yes.
+
+HAND-OFF to [Writer]: Remove unconfirmed claims and use brackets.
+
+**[Writer]**
+Revised drafts below.
+
+HAND-OFF to [Checker]: Please re-check.
+
+**[Checker]**
+a. PASS. b. PASS, since only your facts are stated and anything extra is in brackets. c. PASS, with the limit noted above. d. PASS. e. PASS.
+
+**[Manager] DELIVERY**
+
+**Option 1: Safe, uses only what you told me**
+"Restaurant shift manager with 6 years of experience leading shifts and serving guests. Now moving into an office-based customer support role."
+
+**Option 2: Stronger, fill in the brackets with true details**
+"Restaurant shift manager with 6 years of experience [leading a team of X / serving about X guests per shift]. Skilled in [1 or 2 things you really did, such as handling complaints, training new staff, or solving problems during rush hours]. Looking to bring this experience to a customer support role."
+
+**Option 3: Tailored to a posting (use when you have one)**
+"Customer-focused professional with 6 years of experience as a restaurant shift manager. Ready to support [company type] customers with [skill words copied from the posting]."
+
+**Note**
+- **Checked:** Every claim in Options 1 and 2 matches what you told me. No dashes, and the length is short.
+- **A guess:** "Serving guests" is assumed from restaurant work. Delete it if it does not fit. The skills in the brackets are examples, not facts about you.
+- **Needs your yes:** Choose an option and confirm the details before it goes on your resume. I have not sent anything anywhere.
+
+**Optional questions (answer any, or skip):**
+1. What did you do most often as a shift manager (complaints, training, scheduling, cash handling)?
+2. Do you have a number to share, like team size or guests per shift?
+3. Do you have a job posting you want this tailored to?
+------------------------------------------------------------

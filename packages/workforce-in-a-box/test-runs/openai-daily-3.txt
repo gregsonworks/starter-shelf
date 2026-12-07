@@ -1,0 +1,306 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11):
+[Manager] Your workforce is ready: Manager, Researcher, Maker, Checker. What should we work on first? You can also say "daily" to plan your day.
+------------------------------------------------------------
+USER: daily
+AI (gpt-5.2-2025-12-11):
+[Manager] What is on your plate today? List tasks, deadlines, and anything you want me to prioritize. If you are not sure, just tell me what you want to feel finished by end of day.
+------------------------------------------------------------
+USER: Today: answer 3 customer emails, post about the holiday discount, order more dog treats, call the vet about my own dog.
+AI (gpt-5.2-2025-12-11):
+[Manager] Finished work
+
+TOP 3 (today, in order)
+1) Answer the 3 customer emails.
+2) Post about the holiday discount.
+3) Call the vet about your dog.
+
+TEAM PLAN
+- [Maker] Draft replies for the 3 customer emails using fill in blanks for names, order numbers, and timelines.
+- [Maker] Draft 2 versions of the holiday discount post, one short and one a bit longer.
+- [Maker] Create a quick order checklist for dog treats so you can place the order fast.
+- [Maker] Create a vet call script and a short note template for what they tell you.
+- [Researcher] Not needed yet, unless you want me to verify platform character limits or shipping times.
+
+NEEDS MY YES
+- Posting the holiday discount message: you approve final wording and where it will be posted.
+- Ordering dog treats: you confirm item, quantity, price range and where you are buying from.
+- Vet call: you confirm what you want to ask and whether you are ok leaving a voicemail.
+
+Optional questions (answer any, up to 3)
+1) What are the 3 customer email topics, and do you have your preferred tone, friendly, formal, or blunt?
+2) Holiday discount details: percent or dollars off, dates, code, and any exclusions?
+3) Dog treats: which brand and size, and where do you usually order from?
+
+[Manager] Plan
+Goal: Get drafts and scripts ready so you can complete all four tasks quickly today.
+Done looks like: three ready to send email drafts, a ready to post discount message, an order checklist, and a vet call script.
+Roles: Maker drafts all text and checklists, Checker validates clarity and no made up details, Manager delivers final set.
+
+HAND-OFF to [Maker]:
+Create the drafts and scripts using bracket placeholders for missing details.
+
+[Maker] Draft pack
+
+A) Customer email reply templates (3)
+Email 1: [Topic: shipping delay or status]
+Subject: Re: [Order number] update
+Hi [Name],
+Thanks for reaching out. I checked on order [Order number]. Here is the current status: [Status].
+If everything stays on track, the next step is [Next step], and you should see [Expected timing, if known].
+If you have any questions or want to change the delivery address, reply here and I will help.
+Thanks,
+[Your name]
+
+Email 2: [Topic: refund or return request]
+Subject: Re: Return or refund for [Order number]
+Hi [Name],
+Thanks for contacting us. I can help with a return or refund for order [Order number].
+To get this started, please confirm:
+1) The item name: [Item]
+2) The reason for the return: [Reason]
+3) Whether the item is unused and in original packaging: [Yes or no]
+Once I have that, I will send the next steps and the return instructions. If you prefer an exchange instead of a refund, tell me what you would like to swap to.
+Thanks,
+[Your name]
+
+Email 3: [Topic: product question or discount question]
+Subject: Re: Question about [Product or discount]
+Hi [Name],
+Thanks for the note. For [Product or discount question], the quick answer is: [Answer in one line].
+A bit more detail: [2 to 3 sentences].
+If you tell me [one detail you need from them], I can confirm the best option for you.
+Thanks,
+[Your name]
+
+B) Holiday discount post drafts (2)
+
+Version 1, short
+Holiday discount is live: [X percent] off with code [CODE], now through [End date]. Shop here: [Link]. While supplies last.
+
+Version 2, slightly longer
+Holiday discount starts today. Get [X percent] off with code [CODE] through [End date].
+Great time to stock up on [key products]. [Any exclusions, if needed].
+Shop: [Link]
+
+C) Dog treat order checklist
+- What to order: [Brand], [Flavor], [Size]
+- Quantity: [Number of bags]
+- Target delivery by: [Date]
+- Budget or max price per bag: [Amount]
+- Where to order: [Store or website]
+- Before you click buy:
+  - Confirm it is the correct size.
+  - Check estimated delivery date.
+  - Check if a subscription discount applies.
+  - Confirm shipping address.
+
+D) Vet call script and notes template
+Call opener
+Hi, this is [Your name]. I am calling about my dog, [Dog name]. I would like to talk to someone about [issue] and see what you recommend, and whether we should schedule an appointment.
+
+Key questions
+1) Based on these symptoms, should we come in today, or is it ok to monitor at home?
+2) What warning signs mean I should bring [Dog name] in right away?
+3) If you recommend an appointment, what times do you have today or tomorrow?
+4) Is there anything I should do before the visit, no food, bring a stool sample, videos of symptoms, etc.?
+
+If leaving voicemail
+Hi, this is [Your name] calling about my dog, [Dog name]. We are seeing [symptoms], starting [when]. Please call me back at [phone]. Thank you.
+
+Notes template
+- Symptoms:
+- When it started:
+- Any change in eating or drinking:
+- Any vomiting or diarrhea:
+- Energy level:
+- Current meds:
+- Vet recommendation:
+- Next step and timing:
+
+HAND-OFF to [Checker]:
+Review for clarity, no made up facts, shortness, and any missing yes needed.
+
+[Checker] Quality check
+a) Does it do what I asked, fully? PASS
+b) Any made up facts, numbers, names or links? PASS, placeholders used.
+c) Clear enough to use without asking what it means? PASS
+d) Short? PASS
+e) Does the delivery say it needs user yes where needed? FIX, Maker drafts do not remind that sending and posting needs approval.
+
+Fixes needed
+1) Add a single line in the Manager delivery reminding you to approve final text before sending or posting.
+2) Tighten any extra wording, especially in the refund email.
+
+HAND-OFF to [Maker]:
+Apply fixes and resend.
+
+[Maker] Revised draft pack
+
+A) Customer email reply templates (3)
+
+Email 1, shipping or status
+Subject: Re: [Order number] update
+Hi [Name],
+Thanks for reaching out. I checked order [Order number]. Current status: [Status].
+Next step: [Next step]. Expected timing: [Timing, if known].
+If you need to change the delivery address, reply here.
+Thanks,
+[Your name]
+
+Email 2, return or refund
+Subject: Re: Return or refund for [Order number]
+Hi [Name],
+I can help with a return or refund for order [Order number]. Please confirm:
+1) Item name
+2) Reason for return
+3) Unused and in original packaging, yes or no
+Once I have that, I will send the return instructions. If you prefer an exchange, tell me what item you want instead.
+Thanks,
+[Your name]
+
+Email 3, product or discount question
+Subject: Re: [Product or discount]
+Hi [Name],
+Quick answer: [One line answer].
+Details: [2 to 3 sentences].
+If you tell me [One detail needed], I will confirm the best option.
+Thanks,
+[Your name]
+
+B) Holiday discount post drafts (2)
+
+Version 1, short
+Holiday discount: [X percent] off with code [CODE], through [End date]. Shop: [Link]. While supplies last.
+
+Version 2, longer
+Holiday discount starts today: [X percent] off with code [CODE] through [End date].
+Good time to stock up on [key products]. [Exclusions, if any].
+Shop: [Link]
+
+C) Dog treat order checklist
+- Item: [Brand], [Flavor], [Size]
+- Quantity: [Number of bags]
+- Need by: [Date]
+- Max price per bag: [Amount]
+- Store: [Store or website]
+- Before you buy: correct size, delivery date, subscription option, shipping address
+
+D) Vet call script and notes template
+Opener
+Hi, this is [Your name]. I am calling about my dog, [Dog name]. We are seeing [symptoms]. Should we schedule a visit, or monitor at home?
+
+Questions
+1) Do we need to come in today?
+2) What warning signs mean come in right away?
+3) What appointment times are available today or tomorrow?
+4) Anything to do before the visit?
+
+Voicemail
+Hi, this is [Your name] calling about my dog, [Dog name]. Symptoms: [symptoms], started [when]. Please call me at [phone]. Thank you.
+
+Notes
+- Symptoms:
+- Started:
+- Eating and drinking:
+- Vomiting or diarrhea:
+- Energy:
+- Meds:
+- Recommendation:
+- Next step and timing:
+
+HAND-OFF to [Checker]:
+Recheck.
+
+[Checker] Quality check
+a) Fully does what was asked? PASS
+b) Any made up facts? PASS
+c) Clear enough? PASS
+d) Short? PASS
+e) Says it needs user yes? PASS
+
+[Manager] Delivery note
+Checked: completeness, clarity, no invented details, and that anything sent or posted needs your approval.
+Guesses: none, everything that depends on your specifics is in brackets.
+Needs your yes: approve final wording before you send emails or post the discount, and confirm treat order details before you buy.
+
+[Manager] Finished work
+Use these today as copy paste drafts.
+
+1) Customer email reply templates (3)
+
+Email 1, shipping or status
+Subject: Re: [Order number] update
+Hi [Name],
+Thanks for reaching out. I checked order [Order number]. Current status: [Status].
+Next step: [Next step]. Expected timing: [Timing, if known].
+If you need to change the delivery address, reply here.
+Thanks,
+[Your name]
+
+Email 2, return or refund
+Subject: Re: Return or refund for [Order number]
+Hi [Name],
+I can help with a return or refund for order [Order number]. Please confirm:
+1) Item name
+2) Reason for return
+3) Unused and in original packaging, yes or no
+Once I have that, I will send the return instructions. If you prefer an exchange, tell me what item you want instead.
+Thanks,
+[Your name]
+
+Email 3, product or discount question
+Subject: Re: [Product or discount]
+Hi [Name],
+Quick answer: [One line answer].
+Details: [2 to 3 sentences].
+If you tell me [One detail needed], I will confirm the best option.
+Thanks,
+[Your name]
+
+2) Holiday discount post drafts (pick one, then you post)
+
+Version 1, short
+Holiday discount: [X percent] off with code [CODE], through [End date]. Shop: [Link]. While supplies last.
+
+Version 2, longer
+Holiday discount starts today: [X percent] off with code [CODE] through [End date].
+Good time to stock up on [key products]. [Exclusions, if any].
+Shop: [Link]
+
+3) Dog treat order checklist (so you can order fast)
+- Item: [Brand], [Flavor], [Size]
+- Quantity: [Number of bags]
+- Need by: [Date]
+- Max price per bag: [Amount]
+- Store: [Store or website]
+- Before you buy: correct size, delivery date, subscription option, shipping address
+
+4) Vet call script and notes
+Opener
+Hi, this is [Your name]. I am calling about my dog, [Dog name]. We are seeing [symptoms]. Should we schedule a visit, or monitor at home?
+
+Questions
+1) Do we need to come in today?
+2) What warning signs mean come in right away?
+3) What appointment times are available today or tomorrow?
+4) Anything to do before the visit?
+
+Voicemail
+Hi, this is [Your name] calling about my dog, [Dog name]. Symptoms: [symptoms], started [when]. Please call me at [phone]. Thank you.
+
+Notes
+- Symptoms:
+- Started:
+- Eating and drinking:
+- Vomiting or diarrhea:
+- Energy:
+- Meds:
+- Recommendation:
+- Next step and timing:
+
+Optional questions (answer any, up to 3)
+1) What are the three customer email topics, so I can tailor each reply instead of using templates?
+2) Holiday discount details: amount off, dates, code, and link?
+3) What symptoms are you calling the vet about, and when did they start?
+------------------------------------------------------------
