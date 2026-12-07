@@ -1,0 +1,187 @@
+USER: (paste)
+AI (claude-sonnet-5-5, stop: end_turn):
+[Sorter] Your content factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, a blog, or just an idea) and I will turn it into 7 days of content.
+------------------------------------------------------------
+USER: Here is a transcript of a voice memo I recorded this morning: "So the thing I keep telling new dog owners is stop buying the expensive puzzle toys first. What actually tires a dog out is sniffing. Ten minutes of letting your dog sniff the grass on a walk does more than a long run. I learned this the hard way with my beagle, Max. We did an hour at the dog park every day and he still chewed the couch. Then a trainer told me to slow the walks down and let him sniff every tree. Two weeks later, calmer dog, no more couch. Also, feed one meal in a snuffle mat. Cheap, easy, and it buys you twenty quiet minutes." I post on Instagram and X. Make my week of content.
+AI (claude-sonnet-5-5, stop: end_turn):
+[Sorter] Main point: sniffing, not puzzle toys, is what tires a dog out. Found 4 supporting points, 1 story (Max the beagle) and 2 quotable lines.
+[Planner] 7 different angles planned across Instagram and X. No offer in your material, so no offer day.
+[Writer] 7 pieces written.
+[Checker] Compared every piece with your memo line by line. Nothing invented. Details I didn't have are left as [blanks].
+
+---
+
+## YOUR WEEK
+
+| Day | Angle | Format | Goal |
+|---|---|---|---|
+| 1 | Stop buying expensive puzzle toys first | Instagram Reel script | Teach |
+| 2 | Max and the couch: the full story | X thread | Tell a story |
+| 3 | Ten minutes of sniffing beats a long run | Instagram carousel | Teach |
+| 4 | The snuffle mat meal: twenty quiet minutes | X post | Teach |
+| 5 | Slow the walk down, sniff every tree | Instagram photo post | Teach |
+| 6 | An hour at the dog park was not the answer | X post | Start a conversation |
+| 7 | Try it for two weeks | Instagram post | Start a conversation |
+
+---
+
+## DAY 1: Instagram Reel script
+
+**On screen (first 2 seconds):** New dog? Don't buy the expensive puzzle toy yet.
+
+**Say to camera:**
+I keep telling new dog owners the same thing.
+
+Stop buying the expensive puzzle toys first.
+
+What actually tires a dog out is sniffing.
+
+Ten minutes of letting your dog sniff the grass on a walk does more than a long run.
+
+So before you spend a dollar, slow the walk down. Let them sniff.
+
+**On screen (end):** Save this for your next walk.
+
+**Caption:**
+Puzzle toys can wait. Sniffing first. [Add hashtags]
+
+---
+
+## DAY 2: X thread
+
+**1/** An hour at the dog park with my beagle, Max. Every single day.
+
+He still chewed the couch.
+
+Here's what finally changed that. 🧵
+
+**2/** I learned this the hard way.
+
+The hour at the park did not fix it. The couch kept losing.
+
+**3/** Then a trainer told me something simple.
+
+Slow the walks down. Let him sniff every tree.
+
+**4/** So I did. Every tree.
+
+**5/** Two weeks later: calmer dog. No more couch.
+
+**6/** Now I tell every new dog owner the same thing.
+
+What actually tires a dog out is sniffing.
+
+Not the expensive puzzle toys. Sniffing.
+
+---
+
+## DAY 3: Instagram carousel
+
+**Slide 1:** Ten minutes of sniffing beats a long run.
+
+**Slide 2:** What actually tires a dog out is sniffing.
+
+**Slide 3:** On your next walk, let your dog sniff the grass. Ten minutes.
+
+**Slide 4:** That does more than a long run.
+
+**Slide 5:** My beagle, Max, got an hour at the dog park every day. He still chewed the couch.
+
+**Slide 6:** Then we slowed the walks down and let him sniff every tree.
+
+**Slide 7:** Two weeks later: calmer dog. No more couch.
+
+**Slide 8:** Save this for your next walk.
+
+**Caption:**
+Slow down. Let them sniff. It cost me nothing and it changed Max. [Add hashtags]
+
+---
+
+## DAY 4: X post
+
+Before you buy the expensive puzzle toy, try this.
+
+Feed one meal in a snuffle mat.
+
+It's cheap. It's easy. It buys you twenty quiet minutes.
+
+---
+
+## DAY 5: Instagram photo post
+
+**Photo:** [Photo or video of Max sniffing a tree]
+
+**Caption:**
+The best change I made to our walks cost nothing.
+
+A trainer told me to slow down and let Max sniff every tree.
+
+So that's what we do now.
+
+Here's how to try it:
+
+1. Slow the walk down.
+2. Let your dog sniff every tree.
+3. Give the grass ten minutes.
+
+Ten minutes of sniffing does more than a long run.
+
+Max did an hour at the dog park every day and still chewed the couch. After slower walks, he was calmer. No more couch.
+
+Try it on your next walk. [Add hashtags]
+
+---
+
+## DAY 6: X post
+
+An hour at the dog park every day.
+
+My beagle still chewed the couch.
+
+So I'll ask: how long do you walk your dog, and does it actually wear them out?
+
+I'll go first. For us, the hour was not the answer.
+
+---
+
+## DAY 7: Instagram post
+
+**Image or text on screen:** Try this for two weeks.
+
+**Caption:**
+Max took two weeks.
+
+Two weeks after we slowed the walks down, I had a calmer dog and no more chewed couch.
+
+So here is the two week test:
+
+1. Slow your walks down. Let your dog sniff every tree.
+2. Feed one meal in a snuffle mat.
+3. Hold off on the expensive puzzle toys.
+
+What actually tires a dog out is sniffing.
+
+Try it and tell me what changes. I want to hear how it goes. [Add hashtags]
+
+---
+
+## NOTE
+
+**What was checked:** All 5 questions came back PASS. Every piece is built only from your memo, the 7 angles are different, each opening line gives a reason to keep going, and each piece fits its format. Times and amounts are exactly as you said them: ten minutes, an hour, two weeks, twenty quiet minutes.
+
+**What I assumed:**
+- Instagram for Reels, carousels and photo posts, and X for the thread and short posts.
+- You tell the stories in first person, as in your memo.
+- No offer in your memo, so no "point to an offer" day.
+- Hashtags, photos and video are left as [blanks] for you to fill.
+
+**Unclear in your memo (I did not fill these in):** who the trainer was, which puzzle toys you mean, whether Max used a snuffle mat, and why sniffing tires dogs out. I left all of that out.
+
+**Optional questions:**
+1. Can you paste a sample of your writing so I can match your voice more closely?
+2. Do you have photos or video of Max I should plan the posts around?
+3. Is there a link, product or service you want promoted in a future week?
+
+Nothing has been posted. You post it.
+------------------------------------------------------------

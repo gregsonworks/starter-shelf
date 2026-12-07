@@ -1,0 +1,175 @@
+USER: (paste)
+AI (claude-sonnet-5-5, stop: end_turn):
+[Sorter] Your short video factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, or just an idea) and I will turn it into 7 short video scripts.
+------------------------------------------------------------
+USER: My material: I teach beginner home cooks. Three mistakes I see all the time: turning the heat up too high so the outside burns before the inside cooks, crowding the pan so food steams instead of browns, and not salting pasta water. Fix for the first: medium heat and patience. Fix for the second: cook in batches. Fix for the third: the water should taste like the sea.
+AI (claude-sonnet-5-5, stop: end_turn):
+**[Sorter]**
+- Main point: three beginner mistakes, each with a simple fix.
+- Supporting points: (1) heat too high, so the outside burns before the inside cooks. Fix: medium heat and patience. (2) A crowded pan, so food steams instead of browns. Fix: cook in batches. (3) Unsalted pasta water. Fix: the water should taste like the sea.
+- Stories: none given, so story scripts use [blanks] for you to fill.
+- Lines to say out loud: "Medium heat and patience." "Cook in batches." "The water should taste like the sea."
+
+**[Planner]** Seven different angles picked, covering all six kinds. The three mistakes each get more than one video, but each one is approached differently.
+
+**[Scriptwriter]** All 7 scripts written, assuming a 30 to 45 second vertical video.
+
+**[Checker]**
+- a. Built from your material, nothing invented: PASS
+- b. Seven different angles: PASS
+- c. Hooks give a reason to keep watching without over-promising: PASS
+- d. Speakable in your voice: PASS
+- e. One idea each, no filler: PASS
+
+---
+
+## DELIVERY
+
+| Day | Angle | Kind | Hook |
+|---|---|---|---|
+| Mon | The three mistakes at a glance | List | "Three mistakes I see beginner cooks make all the time." |
+| Tue | Fix the heat | How to | "Stop turning the heat up." |
+| Wed | Salting pasta water | Myth vs truth | "Myth: you don't need to salt pasta water." |
+| Thu | Crowded pan vs batches | Before and after | "Before: steamed. After: browned." |
+| Fri | Why food steams | Question and answer | "Why is my food steaming instead of browning?" |
+| Sat | Your own story of the heat mistake | Story | "The outside burned. The inside wasn't cooked." |
+| Sun | The three fixes | List | "Three fixes. Save this before you cook." |
+
+---
+
+### MONDAY: The three mistakes (List)
+
+**HOOK:** "Three mistakes I see beginner cooks make all the time."
+
+**SAY:** "I teach beginner home cooks, and I see the same three mistakes all the time. One: the heat is too high, so the outside burns before the inside cooks. Two: the pan is crowded, so the food steams instead of browning. Three: the pasta water has no salt. Every one has a simple fix, and I'll go through them this week."
+
+**SHOW:**
+1. You to camera, text on screen: "3 beginner mistakes."
+2. Text card: "1. Heat too high."
+3. Text card: "2. Crowded pan."
+4. Text card: "3. No salt in pasta water."
+5. You to camera, saying the last line.
+
+**END:** Follow to get the fix for each one.
+
+**CAPTION:** Three mistakes I see beginner home cooks make all the time. Fixes coming all week.
+
+---
+
+### TUESDAY: Fix the heat (How to)
+
+**HOOK:** "Stop turning the heat up."
+
+**SAY:** "If the outside burns before the inside cooks, your heat is too high. Here's the fix. Turn it down to medium. Then give it time. Medium heat and patience. That's it."
+
+**SHOW:**
+1. You to camera, text: "Heat too high."
+2. Close-up of your hand turning the dial down to medium.
+3. [Your food] in the pan on medium heat.
+4. Text on screen: "Medium heat + patience."
+
+**END:** Try medium heat on the next thing you cook.
+
+**CAPTION:** Outside burning before the inside cooks? Medium heat and patience.
+
+---
+
+### WEDNESDAY: Salting pasta water (Myth vs truth)
+
+**HOOK:** "Myth: you don't need to salt pasta water."
+
+**SAY:** "The myth: salting the pasta water doesn't matter. The truth: not salting it is one of the three mistakes I see all the time. The fix is simple. The water should taste like the sea. Taste it. [Optional: how much salt you add to your pot]."
+
+**SHOW:**
+1. Text "MYTH" over you at the stove.
+2. Text "TRUTH," cut to a pot of water.
+3. You tasting the water from a spoon.
+4. Text on screen: "Taste like the sea."
+
+**END:** Taste your pasta water next time you make pasta.
+
+**CAPTION:** Salt your pasta water. It should taste like the sea.
+
+---
+
+### THURSDAY: Crowded pan vs batches (Before and after)
+
+**HOOK:** "Before: steamed. After: browned."
+
+**SAY:** "Before: the pan is crowded, so the food steams instead of browning. After: I cook in batches. [Optional: name the food you're cooking.] Same pan. Cook in batches."
+
+**SHOW:**
+1. Text "BEFORE." A crowded pan of [your food] cooking.
+2. Close-up of the food steaming in the crowded pan.
+3. Text "AFTER." The same pan with the food cooked in batches.
+4. Close-up of the browned food.
+
+**END:** Next time your pan looks full, cook in batches.
+
+**CAPTION:** Crowded pan, food steams. Cook in batches, food browns.
+
+---
+
+### FRIDAY: Why food steams (Question and answer)
+
+**HOOK:** "Why is my food steaming instead of browning?"
+
+**SAY:** "Here's the question: why is my food steaming instead of browning? Because the pan is crowded. The fix is to cook in batches."
+
+**SHOW:**
+1. Question on screen in big text: "Why is my food steaming instead of browning?"
+2. You to camera answering.
+3. Shot of a crowded pan, text: "Crowded."
+4. Text on screen: "Cook in batches."
+
+**END:** Look at your pan next time you cook and see if it's crowded.
+
+**CAPTION:** Food steaming instead of browning? Your pan is crowded. Cook in batches.
+
+---
+
+### SATURDAY: Your story of the heat mistake (Story)
+
+**HOOK:** "The outside burned. The inside wasn't cooked."
+
+**SAY:** "[Your story: who was cooking, what they were making, and what happened, in one or two lines.] The outside burned before the inside cooked. The heat was too high. The fix: medium heat and patience."
+
+**SHOW:**
+1. [Shot of the food or the moment from your story.]
+2. You to camera telling the story.
+3. Text on screen: "Heat too high."
+4. Text on screen: "Medium heat + patience."
+
+**END:** Tell me in the comments: have you done this?
+
+**CAPTION:** The outside burns before the inside cooks. Medium heat and patience.
+
+---
+
+### SUNDAY: The three fixes (List)
+
+**HOOK:** "Three fixes. Save this before you cook."
+
+**SAY:** "One: medium heat and patience. Two: cook in batches. Three: salt your pasta water until it tastes like the sea. Those are the fixes for the three mistakes I see all the time."
+
+**SHOW:**
+1. You to camera, text: "3 fixes."
+2. Text card: "1. Medium heat and patience."
+3. Text card: "2. Cook in batches."
+4. Text card: "3. Water that tastes like the sea."
+5. You to camera, saying the last line.
+
+**END:** Save this video for the next time you cook.
+
+**CAPTION:** Three fixes for three beginner mistakes. Which one do you need most?
+
+---
+
+**Note**
+- **Checked:** every line against your material. Nothing is added beyond your three mistakes and three fixes. Sunday and Monday may run under 30 seconds, which is fine for short video.
+- **Assumed:** a 30 to 45 second vertical video, no specific platform.
+- **Blanks for you to fill:** your food in the demos (Tue, Thu), the salt amount (Wed, optional), and your story (Sat).
+- **Optional questions:** (1) Which platform are you posting on? (2) How long do you want each video? (3) Do you have a real story from a student or from your own kitchen for Saturday?
+
+Nothing has been posted. You post it.
+------------------------------------------------------------

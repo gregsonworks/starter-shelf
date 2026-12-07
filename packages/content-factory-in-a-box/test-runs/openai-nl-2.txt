@@ -1,0 +1,115 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter] Your newsletter factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old issue, a blog, or just an idea) and I will turn it into 1 main issue and 6 supporting pieces.
+------------------------------------------------------------
+USER: My material, notes for this week's newsletter: I run a small bookkeeping service for freelancers. The biggest mistake freelancers make is mixing personal and business spending in one account. Open a separate business checking account, even if you are a sole proprietor. Second, save every receipt digitally the day you get it, because paper receipts fade. Third, set aside a fixed percentage of every payment for taxes the day it arrives, so tax season is not a shock.
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter]
+Main point: Freelancers get into trouble when they mix personal and business money, and a few simple habits prevent headaches.
+Supporting points (up to 5):
+1) Biggest mistake: mixing personal and business spending in one account.
+2) Fix: open a separate business checking account, even as a sole proprietor.
+3) Save every receipt digitally the day you get it.
+4) Paper receipts fade.
+5) Set aside a fixed percentage of every payment for taxes the day it arrives, so tax season is not a shock.
+Lines worth quoting:
+- “The biggest mistake freelancers make is mixing personal and business spending in one account.”
+- “Save every receipt digitally the day you get it, because paper receipts fade.”
+- “Set aside a fixed percentage of every payment for taxes the day it arrives.”
+
+[Planner]
+Day 1 main issue angle: The three habits that keep freelance bookkeeping clean, starting with separating accounts.
+Day 2 tease angle: Call out the “one account” mistake.
+Day 3 useful point angle: The same day receipt habit, and why.
+Day 4 non opener follow up angle: Tax set aside habit, framed as avoiding a shock.
+Day 5 reader question angle: Ask which of the three is hardest to stick with.
+Day 6 short story/example angle: A simple before and after example of what “mixed spending” looks like (generic, no new facts).
+Day 7 recap angle: One thing to remember, separate the account.
+
+[Writer]
+
+[Checker]
+a) Built only from your material, nothing invented: PASS (kept to your three habits, used [brackets] where a detail might be needed, avoided numbers).
+b) 7 pieces different: PASS
+c) Subject line curiosity without overpromise: PASS
+d) Human voice, not template: PASS
+e) Fits the week slots: PASS
+
+[Delivery]
+
+| Day | Piece | Angle |
+|---|---|---|
+| Day 1 | Main newsletter issue | Three simple habits, lead with separate account |
+| Day 2 | Social tease | The “one account” mistake |
+| Day 3 | Social useful point | Save receipts digitally same day, paper fades |
+| Day 4 | Follow up for non openers | Set aside tax percentage when paid, avoid shock |
+| Day 5 | Reader question | Which habit is hardest |
+| Day 6 | Short story or example | Mixed spending example, why it gets messy |
+| Day 7 | Recap | One thing to remember this week |
+
+DAY 1, MAIN NEWSLETTER ISSUE  
+Subject line: The biggest bookkeeping mistake freelancers make  
+Preview line: Three small habits that keep money clean, receipts saved, and taxes less scary.  
+
+Body:  
+I run a small bookkeeping service for freelancers, and I see the same problem over and over.
+
+The biggest mistake freelancers make is mixing personal and business spending in one account.
+
+If you do nothing else this week, do this: open a separate business checking account, even if you are a sole proprietor.
+
+Then add two more habits that make everything easier later.
+
+First, save every receipt digitally the day you get it. Paper receipts fade.
+
+Second, set aside a fixed percentage of every payment for taxes the day it arrives. Tax season should not be a shock.
+
+That is the whole system. Separate the money, capture the receipts, and park the tax piece right away.
+
+DAY 2, SOCIAL POST TEASE  
+If you are a freelancer, here is the biggest bookkeeping mistake I see: mixing personal and business spending in one account.  
+This week’s newsletter is about three simple habits that clean this up fast.
+
+DAY 3, SOCIAL POST, ONE USEFUL POINT  
+Small habit, big payoff: save every receipt digitally the day you get it.  
+Paper receipts fade, and “I will do it later” turns into “I cannot find it.”
+
+DAY 4, FOLLOW UP EMAIL OR POST FOR NON OPENERS  
+Subject line: Make tax season less of a shock  
+
+Body:  
+Quick follow up in case you missed my note earlier.
+
+One habit makes a big difference: set aside a fixed percentage of every payment for taxes the day it arrives.
+
+When you do it at the moment the money comes in, tax season is not a surprise. It is just a routine.
+
+DAY 5, QUESTION FOR READERS  
+Quick question. Which one is hardest for you to stick with?  
+1) Separate business checking account  
+2) Saving receipts digitally the same day  
+3) Setting aside a percentage for taxes when you get paid  
+Hit reply and tell me which one, and why.
+
+DAY 6, SHORT STORY OR EXAMPLE PIECE  
+Here is what “mixing personal and business spending” looks like in real life.
+
+A freelancer gets paid, and the money lands in the same account as groceries, rent, and weekend plans.
+
+Now business spending and personal spending are tangled together. It is not that anything is “wrong,” it is just messy.
+
+A separate business checking account fixes that at the source. Business money goes in one place, and business spending comes out of one place.
+
+DAY 7, RECAP, THE ONE THING TO REMEMBER  
+One thing to remember this week: do not mix personal and business spending in one account.  
+Open a separate business checking account, even if you are a sole proprietor. Everything else gets easier from there.
+
+Checked: I verified each piece only uses your three habits and the one reason you gave (paper receipts fade, tax season shock).  
+Assumed: No specific tax percentage, tools, apps, or filing rules were provided, so I did not add any.  
+Optional questions (answer if you want next week to be tighter):  
+1) Do you want your tone more blunt, more friendly, or more “coach”?  
+2) Do you want me to include a simple checklist format in Day 1 next time?  
+3) Do you prefer “freelancer” language, or “sole proprietor” and “self employed” language?  
+
+Nothing has been sent. You send it.
+------------------------------------------------------------

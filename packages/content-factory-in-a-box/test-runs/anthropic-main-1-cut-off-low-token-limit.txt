@@ -1,0 +1,136 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Sorter] Your content factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, a blog, or just an idea) and I will turn it into 7 days of content.
+------------------------------------------------------------
+USER: Here is a transcript of a voice memo I recorded this morning: "So the thing I keep telling new dog owners is stop buying the expensive puzzle toys first. What actually tires a dog out is sniffing. Ten minutes of letting your dog sniff the grass on a walk does more than a long run. I learned this the hard way with my beagle, Max. We did an hour at the dog park every day and he still chewed the couch. Then a trainer told me to slow the walks down and let him sniff every tree. Two weeks later, calmer dog, no more couch. Also, feed one meal in a snuffle mat. Cheap, easy, and it buys you twenty quiet minutes." I post on Instagram and X. Make my week of content.
+AI (claude-sonnet-5-5):
+[Sorter] Here is what I found in your memo.
+
+- **Main point:** Stop buying expensive puzzle toys first. Sniffing is what tires a dog out.
+- **Support:**
+  1. "Ten minutes of letting your dog sniff the grass on a walk does more than a long run."
+  2. Max the beagle got an hour at the dog park every day and still chewed the couch.
+  3. A trainer said to slow the walks down and let him sniff every tree.
+  4. Two weeks later: calmer dog, no more couch.
+  5. Feed one meal in a snuffle mat. "Cheap, easy, and it buys you twenty quiet minutes."
+- **Quotable:** "What actually tires a dog out is sniffing." / "Stop buying the expensive puzzle toys first."
+- **Unclear:** Max's age, which trainer, how long the slower walks lasted, and whether you have an offer to point to.
+
+[Planner] Here is the week.
+
+| Day | Angle | Format | Goal |
+|---|---|---|---|
+| 1 | Stop buying puzzle toys first | X post | Teach |
+| 2 | Max and the couch | Instagram carousel | Tell a story |
+| 3 | The 10-minute sniff walk | X thread (4 posts) | Teach |
+| 4 | The snuffle mat meal | Instagram Reel script | Teach |
+| 5 | The puzzle toy confession | X post (question) | Start a conversation |
+| 6 | 3 things I tell new dog owners | Instagram carousel | Teach |
+| 7 | Try it for two weeks | Instagram caption | Point to an offer |
+
+[Writer] Here are the 7 pieces.
+
+---
+
+**DAY 1: X post**
+
+Stop buying the expensive puzzle toys first.
+
+What actually tires a dog out is sniffing.
+
+Ten minutes of letting your dog sniff the grass on a walk does more than a long run.
+
+Start there. Then shop.
+
+---
+
+**DAY 2: Instagram carousel**
+
+**Slide 1:** We did an hour at the dog park every day. My beagle still chewed the couch.
+
+**Slide 2:** Meet Max. [Add a photo of Max.] An hour at the dog park. Every single day.
+
+**Slide 3:** And he still chewed the couch.
+
+**Slide 4:** Then a trainer told me to slow the walks down. Let him sniff every tree.
+
+**Slide 5:** Two weeks later: calmer dog. No more couch.
+
+**Slide 6:** I learned it the hard way. What tires a dog out is sniffing. Send this to a friend with a dog who chews things.
+
+**Caption:** I thought more time at the dog park was the answer. It wasn't. Slowing down was. Has your dog ever surprised you like this? Tell me below.
+
+---
+
+**DAY 3: X thread**
+
+**1/** Ten minutes of sniffing can do more for your dog than a long run. Here is what I learned the hard way. 🧵
+
+**2/** I took my beagle, Max, to the dog park for an hour every day. He still chewed the couch.
+
+**3/** A trainer told me to slow the walks down and let him sniff every tree. Two weeks later, he was calmer and the couch was safe.
+
+**4/** On your next walk, slow down. Let your dog sniff the grass. Give it ten minutes. Then tell me what you see.
+
+---
+
+**DAY 4: Instagram Reel script (about 25 seconds)**
+
+**On screen text:** Twenty quiet minutes.
+
+**Say:** Want twenty quiet minutes? Feed one meal in a snuffle mat.
+
+**Show:** [Pour a meal into your snuffle mat. Show Max eating from it.]
+
+**Say:** It's cheap. It's easy. And it buys you twenty quiet minutes.
+
+**Say:** You don't need the expensive puzzle toy. Start here.
+
+**On screen text:** Save this for later.
+
+**Caption:** One meal. One snuffle mat. Twenty quiet minutes. Cheap, easy, done.
+
+---
+
+**DAY 5: X post (question)**
+
+New dog owners: what was the first thing you bought for your dog?
+
+Was it a puzzle toy? Did it work?
+
+I keep telling people to stop buying the expensive ones first. Tell me I'm wrong.
+
+---
+
+**DAY 6: Instagram carousel**
+
+**Slide 1:** 3 things I keep telling new dog owners.
+
+**Slide 2:** 1. Skip the expensive puzzle toys. At least at first.
+
+**Slide 3:** 2. Let your dog sniff. Ten minutes on a walk does more than a long run.
+
+**Slide 4:** 3. Feed one meal in a snuffle mat. Cheap, easy, twenty quiet minutes.
+
+**Slide 5:** That's it. Save this for when you bring your dog home.
+
+**Caption:** I learned all three the hard way with my beagle, Max. You don't have to. Share this with someone who just got a dog.
+
+---
+
+**DAY 7: Instagram caption**
+
+Max took two weeks.
+
+Two weeks of slower walks. Two weeks of letting him sniff every tree. After that: a calmer dog and no more chewed couch.
+
+So here is my challenge. Try it for two weeks.
+
+Slow your walks down. Let your dog sniff the grass. Feed one meal in a snuffle mat.
+
+I can't promise your dog will do what Max did. But it costs very little to try.
+
+Come back and tell me what changed.
+
+Want more help like this? [Add your offer, link or call
+------------------------------------------------------------

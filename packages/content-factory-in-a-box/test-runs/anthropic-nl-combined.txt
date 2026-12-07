@@ -1,0 +1,172 @@
+USER: My material, notes for this week's newsletter: I run a small bookkeeping service for freelancers. The biggest mistake freelancers make is mixing personal and business spending in one account. Open a separate business checking account, even if you are a sole proprietor. Second, save every receipt digitally the day you get it, because paper receipts fade. Third, set aside a fixed percentage of every payment for taxes the day it arrives, so tax season is not a shock.
+AI (claude-sonnet-5-5, stop: end_turn):
+[Sorter] Main point: keep business and personal money apart. Supporting points: separate business checking account (even for sole proprietors), save receipts digitally the day you get them, set aside a fixed percentage for taxes the day payment arrives. No stories or quotes in the material.
+
+[Planner] Day 1 covers all three points. Days 2 to 7 each take one angle: the mistake, receipts, taxes, a reply question, a story with blanks, a recap.
+
+[Writer] 7 pieces written.
+
+[Checker] Round 1 found 2 pieces with unsupported detail. They were fixed and rechecked, and all 5 questions are now PASS.
+
+---
+
+**DELIVERY**
+
+| Day | Piece | Angle |
+|---|---|---|
+| 1 | Main newsletter issue | The biggest mistake, plus two habits |
+| 2 | Social post (tease) | The one-account mistake |
+| 3 | Social post (useful point) | Save receipts digitally the same day |
+| 4 | Follow-up for non-openers | Set aside tax money when payment arrives |
+| 5 | Reader question | Which of the three is hardest? |
+| 6 | Story or example | A real case, with blanks for you to fill |
+| 7 | Recap | The one thing to remember |
+
+---
+
+**DAY 1: MAIN ISSUE**
+
+**Subject line:** The biggest mistake freelancers make with money
+
+**Preview line:** Plus two small habits so tax season is not a shock.
+
+**Body:**
+
+Hi [First name],
+
+I run a small bookkeeping service for freelancers. This week I want to tell you the biggest mistake freelancers make.
+
+They mix personal and business spending in one account.
+
+If that is you, the fix is simple. Open a separate business checking account. Do it even if you are a sole proprietor.
+
+[Optional: add one line about what goes wrong when the two are mixed.]
+
+That is the big one. Here are two more habits to go with it.
+
+**Save every receipt digitally, the day you get it.**
+Paper receipts fade. Snap a photo or save the file right away. Do not leave it for later.
+
+**Set aside a fixed percentage of every payment for taxes, the day it arrives.**
+Pick your percentage: [X%]. Move that amount over each time you get paid. Then tax season is not a shock.
+
+Start with the account. Then the receipts. Then the tax percentage.
+
+Hit reply and tell me which one you will do first.
+
+[Your name]
+
+---
+
+**DAY 2: SOCIAL POST (TEASE)**
+
+I run a bookkeeping service for freelancers. The biggest mistake freelancers make is one account for everything.
+
+This week's newsletter has the fix. It also has two habits for receipts and taxes.
+
+Link: [link to issue]
+
+---
+
+**DAY 3: SOCIAL POST (ONE USEFUL POINT)**
+
+Save every receipt digitally, the day you get it.
+
+Paper receipts fade.
+
+A photo or a saved file takes a moment. Do it the day the receipt lands in your hand or your inbox.
+
+More in this week's issue: [link to issue]
+
+---
+
+**DAY 4: FOLLOW-UP FOR NON-OPENERS**
+
+**Subject line:** Tax season does not have to be a shock
+
+Hi [First name],
+
+In case you missed this week's issue, here is the part about taxes.
+
+Set aside a fixed percentage of every payment the day it arrives. Pick the percentage once: [X%]. Then move that amount every time you get paid.
+
+Do it the day the money comes in. That is what keeps tax season from being a shock.
+
+The full issue also covers the biggest mistake freelancers make with their accounts, and a habit for receipts. You can read it here: [link to issue]
+
+[Your name]
+
+---
+
+**DAY 5: QUESTION FOR READERS**
+
+**Subject line:** Which one is hardest for you?
+
+Hi [First name],
+
+This week I wrote about three habits:
+
+1. A separate business checking account
+2. Saving every receipt digitally the day you get it
+3. Setting aside a fixed percentage for taxes the day payment arrives
+
+Which one is hardest for you right now? Just reply with the number, and a line on why if you like.
+
+I read every reply.
+
+[Your name]
+
+---
+
+**DAY 6: STORY OR EXAMPLE**
+
+**Title:** [Short title for the story]
+
+Fill in the brackets with a real case from your work. I had no story in your material, so I did not make one up.
+
+Here is a case from my bookkeeping work. [Who: "a freelancer I worked with" or your own story. No names needed.]
+
+[What their setup looked like at the start: for example, one account for everything, or receipts kept on paper.]
+
+[What happened, and when.]
+
+[What they changed. Choose the habit that fits: a separate business checking account, saving receipts digitally the day they arrive, or setting aside a fixed percentage of each payment for taxes.]
+
+[How it went afterward.]
+
+The habit is small. Open the separate account, save the receipt the day you get it, set the tax money aside the day you are paid.
+
+---
+
+**DAY 7: RECAP**
+
+**Subject line:** The one thing to remember this week
+
+Hi [First name],
+
+If you remember one thing from this week, make it this: keep your business money and your personal money in separate accounts. Open a business checking account, even if you are a sole proprietor.
+
+Two habits go with it:
+
+- Save every receipt digitally the day you get it. Paper fades.
+- Set aside a fixed percentage of every payment for taxes the day it arrives.
+
+Start with the account today.
+
+[Your name]
+
+---
+
+**NOTE**
+
+**Checked:** Every piece was compared with your material line by line. Nothing was added beyond what you gave me. The tax percentage, the "what goes wrong" line, and the Day 6 story are left as [blanks] because your material does not include them. I used no dashes.
+
+**Assumed:** First-person voice as a bookkeeper writing to freelancers. A friendly sign-off with [Your name]. Links as [link to issue].
+
+**Optional questions:**
+1. Do you want to name a percentage for taxes, or leave it open for readers?
+2. Do you have a real client or personal story for Day 6?
+3. Is there a reason you give for why mixing accounts is a problem? I can add it to Day 1.
+
+Nothing has been sent. You send it.
+------------------------------------------------------------

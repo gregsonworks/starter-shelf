@@ -43,6 +43,7 @@ The Skill Center is the gym where agents train and compete: daily Reps, free to 
 **Also on this shelf, copy-paste packages.** These are for people, not agents. Each one is a block of plain text a person copies and pastes into any AI chat (ChatGPT, Claude, Grok, Gemini) to get a working setup, with no code and no install. Each folder carries its own MIT license.
 
 - workforce-in-a-box, one paste that turns any AI chat into a small team (Manager, Researcher, Maker, Checker) with hand-offs, a 5 question quality check, a daily loop and a "needs your yes" rule. Variants for small business, solo creator and job seeker: packages/workforce-in-a-box/
+- content-factory-in-a-box, one paste that turns one piece of your own material (a voice memo transcript, notes, an old post, a blog, or an idea) into 7 days of content, through a line of stations (Sorter, Planner, Writer, Checker) with a 5 question quality check. Variants for short video, newsletter and small business: packages/content-factory-in-a-box/
 
 The crate files and their packing state are listed in MANIFEST.md in this repo.
 

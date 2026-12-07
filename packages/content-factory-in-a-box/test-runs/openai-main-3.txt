@@ -1,0 +1,115 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter] Your content factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, a blog, or just an idea) and I will turn it into 7 days of content.
+------------------------------------------------------------
+USER: Here is a transcript of a voice memo I recorded this morning: "So the thing I keep telling new dog owners is stop buying the expensive puzzle toys first. What actually tires a dog out is sniffing. Ten minutes of letting your dog sniff the grass on a walk does more than a long run. I learned this the hard way with my beagle, Max. We did an hour at the dog park every day and he still chewed the couch. Then a trainer told me to slow the walks down and let him sniff every tree. Two weeks later, calmer dog, no more couch. Also, feed one meal in a snuffle mat. Cheap, easy, and it buys you twenty quiet minutes." I post on Instagram and X. Make my week of content.
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter] Pulled main point, supporting points, story beats, and quotable lines. Flagged unclear spots.
+[Planner] Mapped 7 distinct angles into IG and X friendly formats with clear goals.
+[Writer] 7 pieces written.
+[Checker] Reviewed against the 5 checks, sent 1 piece back for de inventing, then rechecked.
+
+## DELIVERY
+
+### 7 day table
+
+| Day | Angle | Format | Goal |
+|---|---|---|---|
+| 1 | Stop buying puzzle toys first, sniffing is the real tire button | X post | Teach |
+| 2 | The beagle, Max, dog park every day and still chewed the couch | Instagram Reel script | Tell a story |
+| 3 | 10 minutes of sniffing beats a long run | X post | Teach |
+| 4 | The trainer tip, slow the walk, let them sniff every tree | Instagram carousel (slide copy) | Teach |
+| 5 | Snuffle mat meal, cheap, easy, buys you twenty quiet minutes | X post | Teach |
+| 6 | Conversation starter, what did you buy first that did not help? | Instagram caption | Start a conversation |
+| 7 | Simple weekly reset, slow walks plus sniffing, plus one snuffle mat meal | X post | Teach |
+
+---
+
+## Day 1 (X post)
+
+Stop buying the expensive puzzle toys first.
+
+What actually tires a dog out is sniffing.
+
+Try this on your next walk: give them time to sniff the grass.
+
+---
+
+## Day 2 (Instagram Reel script)
+
+Hook: I wore my dog out every day and he still chewed my couch.
+
+I learned this the hard way with my beagle, Max.
+
+We did an hour at the dog park every day.
+Still chewed the couch.
+
+Then a trainer told me to slow the walks down.
+Let him sniff every tree.
+
+Two weeks later: calmer dog.
+No more couch.
+
+---
+
+## Day 3 (X post)
+
+Ten minutes of letting your dog sniff the grass on a walk does more than a long run.
+
+If your dog comes home wired, try slowing down instead of speeding up.
+
+---
+
+## Day 4 (Instagram carousel, slide copy)
+
+Slide 1: Your dog might not need a longer walk.
+Slide 2: Mine did an hour at the dog park every day.
+Slide 3: He still chewed the couch.
+Slide 4: A trainer told me: slow the walk down.
+Slide 5: Let them sniff every tree.
+Slide 6: Two weeks later: calmer dog, no more couch.
+
+Caption: If you have been trying to tire your dog out with more and more exercise, try this shift. Slow down and let them sniff.
+
+---
+
+## Day 5 (X post)
+
+One more easy win: feed one meal in a snuffle mat.
+
+Cheap, easy, and it buys you twenty quiet minutes.
+
+---
+
+## Day 6 (Instagram caption)
+
+Confession: I used to think tiring a dog out meant more running.
+
+Now I look at sniffing first.
+
+What did you try first that did not work, dog park, long runs, puzzle toys?
+
+And what finally helped?
+
+---
+
+## Day 7 (X post)
+
+If your dog is still wild after “enough exercise”, try this for two weeks:
+
+Slow your walks down.
+Let them sniff the grass and every tree.
+Feed one meal in a snuffle mat.
+
+---
+
+### Note
+Checked: everything stays inside your memo, angles are different, each has a hook, it reads like a person, formats fit IG and X.
+Assumed: default X style is one short post, default IG formats are Reel script, carousel copy, or caption, no hashtags added.
+Nothing has been posted. You post it.
+
+Optional questions (answer if you want, not required):
+1) Do you want these to sound more like coach tips, or more like personal diary?
+2) Do you want a call to action on IG like “save this” and “share with a new dog owner”?
+3) Do you want me to write a version that is strictly for new puppy owners, or all dogs?
+------------------------------------------------------------

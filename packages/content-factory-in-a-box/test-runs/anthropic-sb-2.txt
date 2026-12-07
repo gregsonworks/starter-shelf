@@ -1,0 +1,86 @@
+USER: (paste)
+AI (claude-sonnet-5-5, stop: end_turn):
+[Sorter] Your small business content factory is ready. Paste something about your business (your services, customer questions, notes, or just an idea) and I will turn it into 7 posts for the week.
+------------------------------------------------------------
+USER: About my business: Sunrise Bakery, a small neighborhood bakery. We bake sourdough every morning. We also make cinnamon rolls on Saturdays only. Customer question we get a lot: do you have gluten free bread? Answer: not yet, but we are testing a gluten free loaf. Behind the scenes: our baker starts at 4 AM. No discounts or prices to mention.
+AI (claude-sonnet-5-5, stop: end_turn):
+**[Sorter]**
+- Business: Sunrise Bakery, a small neighborhood bakery.
+- Products: sourdough baked every morning, and cinnamon rolls on Saturdays only.
+- Common question: "Do you have gluten free bread?" Answer: not yet, but a gluten free loaf is in testing.
+- Behind the scenes: the baker starts at 4 AM.
+- Prices, discounts and dates: none given, so none will appear.
+
+**[Planner]** The week has 3 helpful posts, 2 behind the scenes or customer question posts each way, and 1 product post for Saturday. There are no offers to use, so there are no discount posts. Each post is matched to a photo, short video or text card.
+
+**[Writer]** All 7 posts are written from your material only. There are no hours, prices or promises.
+
+**[Checker]**
+- a. Prices, offers, dates, hours, promises: PASS
+- b. Made-up reviews or stories: PASS
+- c. Healthy mix, 2 offer posts or fewer: PASS
+- d. Clear and enjoyable for a local customer: PASS
+- e. One clear next step per post: PASS
+
+**[Delivery]**
+
+| Day | Post idea | Type |
+|---|---|---|
+| Monday | Sourdough, baked every morning | Helpful |
+| Tuesday | The baker's 4 AM start | Behind the scenes |
+| Wednesday | "Do you have gluten free bread?" | Customer question |
+| Thursday | Cinnamon rolls are Saturdays only | Helpful |
+| Friday | Tell us what you want in a gluten free loaf | Customer question |
+| Saturday | It's cinnamon roll day | Offer (product only, no discount) |
+| Sunday | What we bake at Sunrise | Helpful |
+
+**Monday: Sourdough, baked every morning**
+Good morning from Sunrise Bakery! We bake sourdough every morning. If a loaf is on your list today, stop by and pick one up.
+
+Photo idea: A sourdough loaf on the counter or cooling rack in natural light.
+
+**Tuesday: The baker's 4 AM start**
+Our baker starts at 4 AM. That early start is how we have sourdough baked every morning. Is there anything you'd like to see from behind the counter? Reply and tell us.
+
+Video idea: A short clip of the baker working early in the morning, with a clock showing 4 AM if you can.
+
+**Wednesday: "Do you have gluten free bread?"**
+We get this question a lot: do you have gluten free bread? Not yet, but we are testing a gluten free loaf. Got a question about it? Leave it in the comments and we'll answer.
+
+Text card idea: A simple card with the question in big letters and "Not yet, but we are testing a loaf" underneath.
+
+**Thursday: Cinnamon rolls are Saturdays only**
+Quick heads up for cinnamon roll fans: we make them on Saturdays only. If you want one, plan your visit for Saturday. See you then!
+
+Photo idea: A handwritten sign reading "Cinnamon rolls: Saturdays only" at the counter.
+
+**Friday: Tell us what you want in a gluten free loaf**
+Our gluten free loaf is still in testing, and we'd love your input. If you eat gluten free, what do you look for in a loaf? Reply or comment and let us know.
+
+Photo idea: The test loaf if you have one, or a simple text card with the question.
+
+**Saturday: It's cinnamon roll day**
+It's Saturday, so it's cinnamon roll day at Sunrise Bakery. We make them on Saturdays only. Come by today, and grab a sourdough loaf while you're here.
+
+Photo idea: A tray of cinnamon rolls, or a close-up of a single roll.
+
+**Sunday: What we bake at Sunrise**
+Here's what we bake at Sunrise Bakery:
+- Sourdough, every morning
+- Cinnamon rolls, Saturdays only
+- A gluten free loaf, in testing
+
+Questions about any of it? Send us a message and we'll answer.
+
+Photo idea: A wide shot of the counter, or a simple text card with the three-item list.
+
+**Note**
+- **Checked:** All 5 quality questions came back PASS. I compared each post line by line with your material, and nothing in them is invented.
+- **Assumed:** Since you had no discounts, I made no offer posts. The Saturday post is a product post only. I left out hours, address and the baker's name.
+- **Nothing has been posted. You post it.**
+
+Optional questions:
+1. What are your opening hours and address, if you want them on the posts?
+2. Would you like to name your baker in the behind the scenes posts?
+3. Which platform will you post on (Instagram, Facebook, or both)?
+------------------------------------------------------------

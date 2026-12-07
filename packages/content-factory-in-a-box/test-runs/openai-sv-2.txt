@@ -1,0 +1,160 @@
+USER: (paste)
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter] Your short video factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, or just an idea) and I will turn it into 7 short video scripts.
+------------------------------------------------------------
+USER: My material: I teach beginner home cooks. Three mistakes I see all the time: turning the heat up too high so the outside burns before the inside cooks, crowding the pan so food steams instead of browns, and not salting pasta water. Fix for the first: medium heat and patience. Fix for the second: cook in batches. Fix for the third: the water should taste like the sea.
+AI (gpt-5.2-2025-12-11, stop: stop):
+[Sorter]  
+Main point: Beginner home cooks keep making a few simple mistakes that stop food from cooking well, and the fixes are straightforward.  
+Supporting points (from your material):  
+1) Heat too high, outside burns before inside cooks. Fix: medium heat and patience.  
+2) Crowding the pan, food steams instead of browns. Fix: cook in batches.  
+3) Not salting pasta water. Fix: water should taste like the sea.  
+Lines worth saying out loud:  
+- “Medium heat and patience.”  
+- “If you crowd the pan, it steams instead of browns.”  
+- “Cook in batches.”  
+- “Pasta water should taste like the sea.”  
+Examples, stories: None given. (Will not invent any.)
+
+[Planner] 7 different angles, one per day  
+Day 1: The 3 most common beginner mistakes, quick overview, list  
+Day 2: Burnt outside, raw inside, how to fix it, how to  
+Day 3: Why you are not getting browning, crowding the pan, myth vs truth  
+Day 4: Cook in batches, what that actually looks like, before and after  
+Day 5: Pasta tastes bland, you forgot one thing, question and answer  
+Day 6: “Taste like the sea” explained as a simple check, how to  
+Day 7: Mini self check, which mistake are you making, question and answer
+
+[Scriptwriter] Draft scripts (30 to 45 seconds, vertical)
+
+[Checker] Quality check, Round 1  
+a) Built only from your material, nothing invented: PASS  
+b) 7 angles different: PASS  
+c) Hooks give a reason to keep watching, no overpromise: PASS  
+d) Spoken naturally: PASS  
+e) Fits short video, one idea, no filler: FIX, Day 6 overlaps with Day 5 (both pasta salt), needs a different angle to keep the week varied.
+
+[Scriptwriter] Fix Day 6 to remove overlap  
+New Day 6 angle: The one sentence rule that solves two cooking issues (heat and crowding), list (rule based on your lines, no new facts)
+
+[Checker] Quality check, Round 2  
+a) Built only from your material, nothing invented: PASS  
+b) 7 angles different: PASS  
+c) Hooks strong and honest: PASS  
+d) Natural voice: PASS  
+e) Short video fit, one idea each: PASS
+
+[Deliver] Weekly table (30 to 45 second vertical videos)
+
+| Day | Angle | Kind | Hook |
+|---|---|---|---|
+| 1 | The 3 mistakes I see most in beginner kitchens | List | “If your food keeps coming out wrong, it is probably one of these three mistakes.” |
+| 2 | Outside burns before inside cooks, fix your heat | How to | “Burnt outside, raw inside, here is the fix.” |
+| 3 | Browning vs steaming, stop crowding the pan | Myth vs truth | “If you want browning, crowding the pan is the fastest way to lose it.” |
+| 4 | Cooking in batches, what to do instead | Before and after | “This one change turns steaming into browning, cook in batches.” |
+| 5 | Bland pasta, what did you forget | Question and answer | “Why does your pasta taste bland, even with sauce?” |
+| 6 | One sentence rule for better cooking results | List | “Say this while you cook, medium heat and patience, cook in batches.” |
+| 7 | Quick self check, which mistake are you making | Question and answer | “Which one are you doing, too hot, too crowded, or no salt in the water?” |
+
+### Day 1 script
+HOOK (first 2 seconds): If your food keeps coming out wrong, it is probably one of these three mistakes.  
+SAY: I teach beginner home cooks, and I see the same three mistakes all the time.  
+One, turning the heat up too high, the outside burns before the inside cooks. Fix it with medium heat and patience.  
+Two, crowding the pan, your food steams instead of browns. Fix it by cooking in batches.  
+Three, not salting pasta water. Pasta water should taste like the sea.  
+SHOW (shot by shot):  
+1) You on camera, text on screen: “3 beginner cooking mistakes”  
+2) Hold up 1 finger, text: “Too high heat”  
+3) Quick cut to stove knob, text: “Medium heat, patience”  
+4) Hold up 2 fingers, text: “Crowding the pan”  
+5) Pan shot, text: “Cook in batches”  
+6) Hold up 3 fingers, text: “No salt in pasta water”  
+7) Pot of water shot, text: “Taste like the sea”  
+END (one clear thing to do): Save this and pick one mistake to fix tonight.  
+CAPTION: Three beginner mistakes I see constantly. Medium heat, batches, salty pasta water.
+
+### Day 2 script
+HOOK (first 2 seconds): Burnt outside, raw inside, here is the fix.  
+SAY: If the outside of your food burns before the inside cooks, your heat is too high.  
+The fix is not blasting the burner.  
+Use medium heat and patience.  
+SHOW (shot by shot):  
+1) You to camera, text: “Burnt outside, raw inside”  
+2) Point to stove, text: “Heat too high”  
+3) Hand turns knob down, text: “Medium heat”  
+4) You to camera, text: “Patience”  
+END (one clear thing to do): Next time, try medium heat and wait it out.  
+CAPTION: Stop turning it up. Medium heat and patience.
+
+### Day 3 script
+HOOK (first 2 seconds): If you want browning, crowding the pan is the fastest way to lose it.  
+SAY: Myth: If you pack the pan, you cook faster.  
+Truth: When you crowd the pan, your food steams instead of browns.  
+The fix is simple, cook in batches.  
+SHOW (shot by shot):  
+1) You on camera, text: “Myth vs truth”  
+2) Text: “Myth: More in the pan = faster”  
+3) Pan shot with lots of food, text: “Crowded”  
+4) Text: “Truth: It steams instead of browns”  
+5) You on camera, text: “Fix: Cook in batches”  
+END (one clear thing to do): Comment “batches” if you want a reminder next time you cook.  
+CAPTION: Crowding the pan is why you are not getting browning. Cook in batches.
+
+### Day 4 script
+HOOK (first 2 seconds): This one change turns steaming into browning, cook in batches.  
+SAY: If you keep crowding the pan, your food will steam instead of brown.  
+So do this instead, cook in batches.  
+Less in the pan at one time, more browning.  
+SHOW (shot by shot):  
+1) You on camera, text: “Steaming vs browning”  
+2) Pan shot, text: “Crowded pan = steaming”  
+3) You slide some food out of the pan or gesture “less,” text: “Cook in batches”  
+4) Pan shot with more space, text: “Space in the pan”  
+END (one clear thing to do): Next time, do two batches instead of one crowded pan.  
+CAPTION: Want browning, stop crowding the pan. Cook in batches.
+
+### Day 5 script
+HOOK (first 2 seconds): Why does your pasta taste bland, even with sauce?  
+SAY: If your pasta tastes bland, check this first.  
+Did you salt your pasta water?  
+Your pasta water should taste like the sea.  
+SHOW (shot by shot):  
+1) You to camera, text: “Bland pasta?”  
+2) Point to pot, text: “Did you salt the water?”  
+3) Close shot of salt going in, text: “Taste like the sea”  
+END (one clear thing to do): Try it next time, salt the water until it tastes like the sea.  
+CAPTION: Pasta starts in the pot. Salt the water, taste like the sea.
+
+### Day 6 script
+HOOK (first 2 seconds): Say this while you cook, medium heat and patience, cook in batches.  
+SAY: Here is a simple rule for beginner home cooks.  
+Medium heat and patience.  
+And do not crowd the pan, cook in batches.  
+These two fixes solve two of the most common mistakes I see.  
+SHOW (shot by shot):  
+1) You on camera, text: “Simple cooking rule”  
+2) Text big on screen: “Medium heat + patience”  
+3) Stove knob shot, turning down, text: “Do not crank it”  
+4) Pan shot with space, text: “Cook in batches”  
+END (one clear thing to do): Save this, and say it out loud the next time you turn on the stove.  
+CAPTION: Two phrases to cook better tonight, medium heat and patience, cook in batches.
+
+### Day 7 script
+HOOK (first 2 seconds): Which one are you doing, too hot, too crowded, or no salt in the water?  
+SAY: Quick self check.  
+If the outside burns before the inside cooks, your heat is too high, go medium heat and be patient.  
+If you are not getting browning, you are probably crowding the pan, cook in batches.  
+If your pasta tastes bland, salt the water, it should taste like the sea.  
+SHOW (shot by shot):  
+1) You on camera, text: “Quick self check”  
+2) Text: “Burning outside?”  
+3) Text: “Not browning?”  
+4) Text: “Bland pasta?”  
+5) You on camera, text: “Medium heat, batches, taste like the sea”  
+END (one clear thing to do): Comment which one you are fixing this week, heat, crowding, or pasta water.  
+CAPTION: Pick one fix this week. Medium heat, cook in batches, salt pasta water.
+
+Note: Checked for invented facts, repeated angles, hook honesty, speakability, and short video focus. Assumed 30 to 45 second vertical videos. Nothing has been posted. You post it.  
+Optional questions: What platform is this for, TikTok, Reels, or Shorts? Do you want a more calm teaching tone or more punchy? Do you want on screen text to be sentence case or all caps?
+------------------------------------------------------------

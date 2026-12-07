@@ -1,0 +1,91 @@
+USER: (paste)
+AI (claude-sonnet-5-5):
+[Sorter] Your short video factory is ready. Paste one piece of your own material (a voice memo transcript, notes, an old post, or just an idea) and I will turn it into 7 short video scripts.
+------------------------------------------------------------
+USER: My material: I teach beginner home cooks. Three mistakes I see all the time: turning the heat up too high so the outside burns before the inside cooks, crowding the pan so food steams instead of browns, and not salting pasta water. Fix for the first: medium heat and patience. Fix for the second: cook in batches. Fix for the third: the water should taste like the sea.
+AI (claude-sonnet-5-5):
+[Sorter] Pulled from your material:
+- **Main point:** Three beginner mistakes, each with a simple fix.
+- **Supporting points:**
+  1. High heat burns the outside before the inside cooks. Fix: medium heat and patience.
+  2. A crowded pan steams food instead of browning it. Fix: cook in batches.
+  3. Unsalted pasta water. Fix: the water should taste like the sea.
+- **Line worth saying out loud:** "The water should taste like the sea."
+- **Stories:** None given, so Friday has blanks for you to fill.
+
+[Planner] 7 angles, one per day. Assumed format: 30 to 45 second vertical video.
+
+| Day | Angle | Kind | Hook |
+|---|---|---|---|
+| Mon | Medium heat and patience | How to | "Burnt outside, raw inside? Your heat is too high." |
+| Tue | "More food in the pan is faster" | Myth vs truth | "Myth: pile it all in the pan." |
+| Wed | Salting pasta water | Question and answer | "How much salt goes in pasta water?" |
+| Thu | The three mistakes | List | "3 mistakes almost every beginner cook makes." |
+| Fri | A moment you saw the heat mistake | Story | "I watched [a student or me] burn [dish] in minutes." |
+| Sat | Crowded pan vs batches | Before and after | "Same food. Two pans. Look at the difference." |
+| Sun | All three fixes in one dinner | How to | "Fix all three mistakes in one dinner." |
+
+[Scriptwriter] Scripts
+
+**MONDAY: How to**
+- **HOOK:** Burnt outside, raw inside? Your heat is too high.
+- **SAY:** "Burnt on the outside and still raw in the middle? That's the heat. When it's too high, the outside burns before the inside can cook. Here's the fix. Turn it down to medium. Then wait. Medium heat and patience. That's it."
+- **SHOW:**
+  1. Close up of [food] with a dark outside, cut open to show the raw middle, with text "Too hot".
+  2. You at the stove, turning the dial down to medium.
+  3. Pan on medium heat with [food] cooking, text "Medium heat".
+  4. You, on camera, with text "+ patience".
+- **END:** Next time you cook, start on medium and wait. Don't touch the dial.
+- **CAPTION:** Burnt outside, raw inside? Turn it down to medium and give it time.
+
+**TUESDAY: Myth vs truth**
+- **HOOK:** Myth: pile it all in the pan.
+- **SAY:** "Myth: put all the food in the pan at once. Truth: a crowded pan makes food steam instead of brown. It sits there and gets soggy. The fix is simple. Cook in batches."
+- **SHOW:**
+  1. Text "MYTH" over a pan packed with [food].
+  2. Close up of the crowded pan, food steaming, with text "Steams, doesn't brown".
+  3. Text "TRUTH" with you holding the pan.
+  4. Food going in as a smaller batch, text "Batches".
+- **END:** Tonight, split your food into two batches. Watch what happens.
+- **CAPTION:** A crowded pan steams your food. Cook in batches so it browns.
+
+**WEDNESDAY: Question and answer**
+- **HOOK:** How much salt goes in pasta water?
+- **SAY:** "I get asked this all the time. How much salt goes in the pasta water? Here's my answer. The water should taste like the sea. Taste it before the pasta goes in. Don't skip it."
+- **SHOW:**
+  1. Text on screen as a viewer question: "How much salt in pasta water?"
+  2. You at the pot, adding salt.
+  3. You tasting the water from a spoon, text "Taste like the sea".
+  4. Pasta going into the pot.
+- **END:** Taste your pasta water before the pasta goes in.
+- **CAPTION:** Pasta water should taste like the sea. Taste it first.
+
+**THURSDAY: List**
+- **HOOK:** 3 mistakes almost every beginner cook makes.
+- **SAY:** "I teach beginner home cooks, and I see the same three mistakes all the time. One: heat too high, so the outside burns before the inside cooks. Two: a crowded pan, so food steams instead of browns. Three: unsalted pasta water. All three are easy to fix."
+- **SHOW:**
+  1. Text "3 beginner mistakes" over you at the counter.
+  2. Number 1 on screen with a burnt [food].
+  3. Number 2 on screen with a crowded pan.
+  4. Number 3 on screen with a pot of pasta water.
+  5. You to camera, smiling.
+- **END:** Comment which one you do. I'll cover the fix for each this week.
+- **CAPTION:** Too much heat, a crowded pan, unsalted pasta water. Which one is you?
+
+**FRIDAY: Story** (needs your detail)
+- **HOOK:** I watched [a student, or you] burn [dish] in minutes.
+- **SAY:** "[When and where this happened.] [Who] was cooking [dish]. The heat was way up. [What happened, in one line.] The outside burned before the inside cooked. I see this all the time. The fix was medium heat and patience. [What happened next, in one line.]"
+- **SHOW:**
+  1. You to camera, telling the opening line.
+  2. [Photo or clip of the burnt dish, if you have one.]
+  3. Dial turned down to medium.
+  4. [The result, if you have it.]
+- **END:** Tell me your worst burnt dinner in the comments.
+- **CAPTION:** [One line about the moment.] Medium heat and patience fixed it.
+
+**SATURDAY: Before and after**
+- **HOOK:** Same food. Two pans. Look at the difference.
+- **SAY:** "Before: everything crammed into one pan. It steams and it doesn't brown. After: the same food in batches, with room in the pan. Cook in batches. That's the whole fix."
+- **SHOW:**
+  1. Split screen. Left: "Before", a crowded pan of [food]. Right: "After",
+------------------------------------------------------------
