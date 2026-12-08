@@ -1,0 +1,102 @@
+# gpt-5.2, variant small-business, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what your business sells, who you want to reach and what you want them to do (call, book, visit, order), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+Posts I pasted from accounts in my niche (made up for the test):
+
+1. @tidyhomedaily, 48,000 followers, 52,000 views, Nov 20, 2026. Video: "Before and after" of a messy junk drawer, no talking, music only.
+2. @pantrywithpria, 3,200 followers, 410,000 views, Nov 14, 2026. Video: "I only buy these 5 containers for every pantry" and she shows each one in 2 seconds, text on screen.
+3. @calmclosetco, 1,150 followers, 96,000 views, Nov 2, 2026. Video: "Rate my closet" where a stranger sends a photo and she fixes it live in 30 seconds.
+4. @clutterfreeclub, 2,400,000 followers, 1,900,000 views, Nov 27, 2026. Video: a celebrity home tour, shelves only.
+5. @laurasorts, 8,900 followers, 31,000 views, Oct 22, 2026. Video: one day of sorting a garage, time lapse.
+6. @tidyhomedaily, 48,000 followers, 61,000 views, Oct 30, 2026. Video: "Before and after" of a messy bathroom cabinet, no talking, music only.
+7. @minimalmarcus, 15,600 followers, 220,000 views, Mar 9, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+8. @minimalmarcus, 15,600 followers, 18,000 views, Nov 11, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+9. @shelfbyshelf, 700 followers, 54,000 views, Nov 25, 2026. Video: she opens a stranger's overflowing shelf photo and says "I would start here" and fixes only one shelf.
+10. @dinadeclutters, followers not shown, 140,000 views, Nov 18, 2026. Video: "3 questions I ask before keeping anything" talking head.
+11. @homereset_ben, 5,000 followers, 15,000 views, Nov 9, 2026. Video: kitchen drawer reset, talking head.
+12. @pantrywithpria, 3,200 followers, 12,000 views, Oct 8, 2026. Video: pantry tour, talking head.
+
+## Turn 1: AI
+
+[Manager]  
+Goal in 3 lines:  
+1) Who: local homeowners in one city who want their kitchens, closets or garage organized.  
+2) Do: book a free 20 minute call with you.  
+3) Measure: number of booked calls (and, second, DMs or link clicks that lead to bookings).  
+Lean: DEPTH (you want bookings, not just views).
+
+[Researcher] HUNT TABLE  
+Rule of thumb: Outlier when views are at least 3 times followers.
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---:|---:|---:|---|---|---|
+| 1 | @tidyhomedaily | 48,000 | 52,000 | 1.1 | Nov 20, 2026 | Before and after, no talking, music | No |
+| 2 | @pantrywithpria | 3,200 | 410,000 | 128.1 | Nov 14, 2026 | 5 containers, fast show, text on screen | Yes |
+| 3 | @calmclosetco | 1,150 | 96,000 | 83.5 | Nov 2, 2026 | Rate my closet, stranger photo, fixes live | Yes |
+| 4 | @clutterfreeclub | 2,400,000 | 1,900,000 | 0.8 | Nov 27, 2026 | Celebrity home tour, shelves only | No |
+| 5 | @laurasorts | 8,900 | 31,000 | 3.5 | Oct 22, 2026 | One day sorting garage, time lapse | Yes |
+| 6 | @tidyhomedaily | 48,000 | 61,000 | 1.3 | Oct 30, 2026 | Before and after, no talking, music | No |
+| 7 | @minimalmarcus | 15,600 | 220,000 | 14.1 | Mar 9, 2026 | Throw away these 10 things, list fast cuts | Yes |
+| 8 | @minimalmarcus | 15,600 | 18,000 | 1.2 | Nov 11, 2026 | Throw away these 10 things, list fast cuts | No |
+| 9 | @shelfbyshelf | 700 | 54,000 | 77.1 | Nov 25, 2026 | Stranger shelf photo, fix one shelf | Yes |
+| 10 | @dinadeclutters | [blank] | 140,000 | [blank] | Nov 18, 2026 | 3 questions before keeping anything, talking head | [blank] |
+| 11 | @homereset_ben | 5,000 | 15,000 | 3.0 | Nov 9, 2026 | Kitchen drawer reset, talking head | Yes |
+| 12 | @pantrywithpria | 3,200 | 12,000 | 3.8 | Oct 8, 2026 | Pantry tour, talking head | Yes |
+
+[Researcher] READ THE OUTLIERS (what may have worked)  
+Row 2: Fast product style picks, “I only buy these…” is a hard stance, quick visuals, easy to save and share.  
+Row 3: “Rate my closet” invites participation, uses a real photo, solves it fast, people watch to see the fix.  
+Row 5: Time lapse of a garage day, progress is satisfying, keeps attention through transformation.  
+Row 7: Clear list promise, “throw away” creates urgency, fast cuts keep pace, likely drives comments.  
+Row 9: Opens with a real shelf problem, narrows to “one shelf” so it feels doable, teaches by example.  
+Row 11: A specific reset (kitchen drawer) with a person talking, relatable, feels local and service adjacent.  
+Row 12: Tour format still performed as an outlier here, likely because people like peeking into pantries and saving ideas.
+
+What 2 or more outliers share:  
+- A specific, tight scope (one shelf, one drawer, one closet, 5 containers).  
+- A strong opening that sets a clear promise fast.  
+- Visual proof (photo, time lapse, tour, quick item shots).
+
+[Researcher] WINDOW (timing based on your dates)  
+- Most outliers are Nov 2026, this suggests these formats are working recently, not just in older posts.  
+- The “throw away these 10 things” format was an outlier in Mar 2026 (row 7) but not in Nov 2026 (row 8), it may be more crowded now or less fresh.
+
+[Researcher] PLAYS (pick 1 or 2, needs your yes)  
+
+Play 1, “Local one space reset” built on row 11 and row 9  
+- Format: talking head plus quick cuts, you reset one small space (one drawer, one shelf, one cabinet) and end with a single call to book the free 20 minute call.  
+- Why it fits DEPTH: feels like a sample of the service, attracts homeowners who want help, not just tips.  
+- Fit score: 9/10, it is service adjacent, uses your talk to camera strength and your real before and after.  
+- You provide: one before and after set you own (kitchen, closet or garage), and your exact booking CTA wording, plus whether you want people to DM a keyword or use a link.
+
+Play 2, “Rate my space, local edition” built on row 3 and row 9  
+- Format: you invite locals to submit one photo (closet, pantry, junk drawer), then you pick one and show how you would start, focusing on one shelf or one zone.  
+- Why it fits DEPTH: creates DMs and starts conversations that can turn into calls, plus it positions you as the expert.  
+- Fit score: 8/10, strong engagement, but depends on getting submissions and permission to share photos.  
+- You provide: the exact prompt you will use for submissions, your rules for permission, and 1 to 3 sample photos if you already have them.
+
+Play 3, “My 5 go to [blank] for every [space]” but with your own items and no brand names, built on row 2  
+- Format: fast show of 5 things you use for one space, text on screen, quick cuts.  
+- Why it fits DEPTH: gets saves and brings in DIY homeowners, you can still funnel to a call for people who want it done.  
+- Fit score: 6/10, likely stronger for reach and saves than bookings, unless your CTA and local framing are very clear.  
+- You provide: the 5 items you actually use (generic names only unless you tell me brand is ok), and which space (pantry, closet, kitchen).
+
+[Manager] Pick 1 or 2 plays. Tell me which row you want to base the first video on, for example “Play 1, kitchen drawer” or “Play 2, closet photo submissions.” Then I will have Hook Writer and Maker draft it.
+
+Optional questions (answer only if you want):  
+1) Do you want the call CTA to be “DM me the word [blank]” or “book through link in bio”?  
+2) Are you willing to use your client before and after on video, yes or no?  
+3) What city name can we say on camera, or do you prefer “in [my city]”?  
+
+Nothing has been posted. You post it.

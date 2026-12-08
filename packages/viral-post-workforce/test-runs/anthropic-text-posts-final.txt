@@ -1,0 +1,97 @@
+# claude-sonnet-5-5, variant text-posts, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me where you post text, your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, the first line, and the shape of the post). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I write short text posts about managing a small team for first-time managers. I want more people to subscribe to my weekly newsletter. I have 20 years of work experience, mostly in warehouses. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @firstmanagerfiles, 4,000 followers, 61,000 views, Nov 17, 2026. First line: "I almost quit in my second month as a manager." Shape: a short story with a turn and one lesson.
+2. @leadsmall, 250,000 followers, 120,000 views, Nov 20, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+3. @quietmanager, 1,800 followers, 44,000 views, Nov 9, 2026. First line: "The worst advice I got as a new manager: be everyone's friend." Shape: one bad advice, then a better one.
+4. @teamtalk_ann, 9,000 followers, 11,000 views, Oct 28, 2026. First line: "Meetings are a waste." Shape: one line take.
+5. @quietmanager, 1,800 followers, 3,000 views, Oct 14, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+6. @shiftleadsam, 700 followers, 29,000 views, Nov 24, 2026. First line: "My first week as a lead, I did everything wrong. Here is the list." Shape: honest list of mistakes.
+
+
+## Turn 1: AI
+
+[Manager] Goal written below. I assumed the lean because you said you want newsletter subscribers. Researcher has the table and plays, and Checker has reviewed them.
+
+[Researcher] I looked only at your 6 posts. Ratios are worked out from your numbers.
+
+[Checker] Ratios rechecked, no invented posts or numbers, no drafts written.
+
+**GOAL**
+1. Who: first-time managers of small teams.
+2. Action: subscribe to your weekly newsletter.
+3. Measure: new newsletter subscribers per week, baseline [blank], target [blank].
+
+**Lean: DEPTH.** Subscribing is a sign up, so you want fewer people who act, not the most people. You can change this.
+
+**HUNT TABLE**
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---|---|---|---|---|---|
+| 1 | @firstmanagerfiles | 4,000 | 61,000 | 15.3 | Nov 17, 2026 | Short story with a turn and one lesson | Yes |
+| 2 | @leadsmall | 250,000 | 120,000 | 0.5 | Nov 20, 2026 | Numbered list of rules | No |
+| 3 | @quietmanager | 1,800 | 44,000 | 24.4 | Nov 9, 2026 | One bad advice, then a better one | Yes |
+| 4 | @teamtalk_ann | 9,000 | 11,000 | 1.2 | Oct 28, 2026 | One line take | No |
+| 5 | @quietmanager | 1,800 | 3,000 | 1.7 | Oct 14, 2026 | Numbered list of rules | No |
+| 6 | @shiftleadsam | 700 | 29,000 | 41.4 | Nov 24, 2026 | Honest list of mistakes | Yes |
+
+An outlier is a post with views at least 3 times the followers. This is a rule of thumb, not a law.
+
+**READING THE OUTLIERS**
+- **Row 1 (story with a turn):** The opening admits a hard moment in plain words. It may have worked because readers want to know what happened next.
+- **Row 3 (bad advice, then better):** The opening calls common advice the "worst" and names it. It may have worked because it takes a side and makes new managers check their own beliefs.
+- **Row 6 (honest list of mistakes):** The opening admits failure and promises a list. It may have worked because it sets up a clear payoff and sounds honest, not polished.
+
+**What they share:**
+- All three are from small accounts (700 to 4,000 followers). That is strong proof the posts did the work, not the audience.
+- All three open in the first person about the early days as a manager: "second month," "new manager," "first week."
+- None of them opens with a general claim.
+
+**Weak performers:** Rows 2 and 5 use the same first line, "5 rules of leadership," and both missed (0.5 and 1.7). Row 4 is a general one line take and also missed (1.2). Row 2 is a huge account, so even its views would be weak proof.
+
+**WINDOW**
+- Your dates run from Oct 14 to Nov 24, 2026. All three outliers are from Nov 9 to Nov 24, so they are recent.
+- The generic numbered list appears twice, in Oct and Nov, and did poorly both times.
+- With 6 posts I cannot say whether the first-person new-manager angle is rising or getting crowded. Paste more dated posts to judge.
+
+**PLAYS**
+All three are kind (a), making the best version of a format that is working. You gave me no posts from other niches or past hits of your own, so I have no (b) or (c) plays.
+
+1. **Honest list of mistakes** (built on row 6)
+   - Shape: first line admits you got your early days as a lead wrong, then a list of the real mistakes.
+   - Why it fits: it had the highest ratio, and your warehouse years give you real mistakes to list. The list also leads naturally to one line about your newsletter.
+   - Fit: 9/10. It is the strongest proof in the table and suits your background.
+   - You provide: 3 or more real mistakes from your first weeks managing, in your words.
+
+2. **Short story with a turn and one lesson** (built on row 1)
+   - Shape: a real moment when things went badly, what changed, and one lesson.
+   - Why it fits: a story lets readers get to know you, which supports a subscribe decision.
+   - Fit: 8/10. The proof is strong, but it depends on you having a good real moment.
+   - You provide: one true moment from your warehouse years, what turned it around, and the lesson you took from it.
+
+3. **One bad advice, then a better one** (built on row 3)
+   - Shape: name advice you were given, say why it was wrong, give what you do now.
+   - Why it fits: it shows your view and gives people a reason to want the next one.
+   - Fit: 7/10. The proof is strong, but it needs a clear opinion from you, and a weak or invented one would flop.
+   - You provide: the real advice you were given, and what you do instead.
+
+[Manager] Please pick 1 or 2 plays. I will not write any drafts until you do.
+
+**Note:** I checked every ratio against your numbers and every claim against the posts you pasted. I assumed DEPTH as your lean and assumed you post on an X or LinkedIn style feed. Nothing has been posted. You post it.
+
+Optional questions:
+1. Where exactly do you post, and is there a length limit you want me to respect?
+2. How many newsletter subscribers do you have now, so we can set the baseline?
+3. Do you have any past posts of your own that did well?

@@ -1,0 +1,86 @@
+# gpt-5.2, variant text-posts, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me where you post text, your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, the first line, and the shape of the post). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I write short text posts about managing a small team for first-time managers. I want more people to subscribe to my weekly newsletter. I have 20 years of work experience, mostly in warehouses. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @firstmanagerfiles, 4,000 followers, 61,000 views, Nov 17, 2026. First line: "I almost quit in my second month as a manager." Shape: a short story with a turn and one lesson.
+2. @leadsmall, 250,000 followers, 120,000 views, Nov 20, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+3. @quietmanager, 1,800 followers, 44,000 views, Nov 9, 2026. First line: "The worst advice I got as a new manager: be everyone's friend." Shape: one bad advice, then a better one.
+4. @teamtalk_ann, 9,000 followers, 11,000 views, Oct 28, 2026. First line: "Meetings are a waste." Shape: one line take.
+5. @quietmanager, 1,800 followers, 3,000 views, Oct 14, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+6. @shiftleadsam, 700 followers, 29,000 views, Nov 24, 2026. First line: "My first week as a lead, I did everything wrong. Here is the list." Shape: honest list of mistakes.
+
+
+## Turn 1: AI
+
+[Manager] Goal (3 lines)
+- Who: first time managers running small teams, especially operator and warehouse style environments (assumed from your experience line).
+- Do: subscribe to your weekly newsletter.
+- Measure: newsletter subscriptions per post (or per week).
+Lean: DEPTH (because you want signups, not just views).
+
+[Researcher] Hunt table (outlier rule of thumb: views at least 3x followers)
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---|---|---:|---|---|---|
+| 1 | @firstmanagerfiles | 4,000 | 61,000 | 15.3 | Nov 17, 2026 | Short story with a turn, one lesson | Yes |
+| 2 | @leadsmall | 250,000 | 120,000 | 0.5 | Nov 20, 2026 | Numbered list of rules | No |
+| 3 | @quietmanager | 1,800 | 44,000 | 24.4 | Nov 9, 2026 | Worst advice then better advice | Yes |
+| 4 | @teamtalk_ann | 9,000 | 11,000 | 1.2 | Oct 28, 2026 | One line take | No |
+| 5 | @quietmanager | 1,800 | 3,000 | 1.7 | Oct 14, 2026 | Numbered list of rules | No |
+| 6 | @shiftleadsam | 700 | 29,000 | 41.4 | Nov 24, 2026 | Honest list of mistakes | Yes |
+
+[Researcher] Read the outliers
+- Row 1: Story with a personal low point, then a turn into a lesson. The opening creates stakes and vulnerability, it may have worked because it feels real and specific.
+- Row 3: Bad advice framed as a quote, then reframed with a better principle. The opening is contrarian and relatable, it may have worked because it corrects a common early manager mistake fast.
+- Row 6: Admits failure, promises a list. The opening signals honesty and usefulness, it may have worked because it gives readers permission to learn without shame.
+
+What the outliers share (2+ rows)
+- They start with a moment of discomfort (almost quit, worst advice, did everything wrong).
+- They imply earned experience, not generic leadership tips.
+- They promise either a lesson or a list quickly.
+
+[Researcher] Window (timing)
+- All three outliers are recent (Nov 9, Nov 17, Nov 24, 2026). That suggests these formats are working right now in what you pasted.
+- The “5 rules of leadership” list shows up twice (rows 2 and 5) and neither is an outlier here, so that particular generic list format may be crowded or too broad.
+
+[Researcher] Plays (pick 1 or 2, needs your yes)
+1) Play A, “Painful moment, clear lesson, invite to newsletter”
+- Built on: rows 1 and 3.
+- Shape: short story with a turn, or worst advice then better advice, ending with one line CTA to subscribe for the weekly note.
+- Why it fits DEPTH: story builds trust, single lesson feels worth subscribing for.
+- Fit score: 9/10, because the outliers show this exact emotional hook pattern, and it can naturally lead to a newsletter CTA.
+- What I need from you: 1 real early manager moment from your warehouse years where you almost quit or felt out of your depth, plus the lesson you now teach.
+
+2) Play B, “Honest list of mistakes, each with the fix”
+- Built on: row 6.
+- Shape: list of mistakes from your first lead or manager week, each followed by the better move now, end with subscribe CTA.
+- Why it fits DEPTH: practical and scannable, but still personal, people subscribe for more lists like it.
+- Fit score: 8/10, because the outlier is very strong, and lists are easy to continue as a series.
+- What I need from you: 5 to [blank] mistakes you made early, and for each, what you do instead now.
+
+3) Play C, “Anti rule list, why generic rules fail”
+- Built on: rows 2 and 5 (non outliers), plus the outlier pattern from rows 1 and 3.
+- Shape: “I do not trust ‘rules of leadership’ lists, here is what I use instead”, then 3 to [blank] principles tied to a real moment.
+- Why it fits DEPTH: positions you as practical, not corporate, then drives to newsletter for the full playbook.
+- Fit score: 6/10, because the direct evidence from your pasted set favors personal failure and correction posts more than rule lists.
+- What I need from you: one example of a “rule” that failed you on the floor, and what you replaced it with.
+
+[Manager] Pick 1 or 2 plays (A, B, or C). After you pick, I will have Hook Writer give 5 openings, then Maker will draft the full post with one clear subscribe CTA.
+
+Optional questions (answer only if you want):
+1) Where will you post these (LinkedIn, X, both)?
+2) Do you already have a newsletter name and link text you want me to use, or should I write “[blank: newsletter name]”?
+3) Do you want the CTA to be “reply with a word and I will send it” or “link in bio”, whichever fits your platform?
+
+Nothing has been posted. You post it.

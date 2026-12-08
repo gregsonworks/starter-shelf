@@ -1,0 +1,75 @@
+# gpt-4o-mini, variant solo-creator, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what you post about, who you want to reach and what small action you want from them (follow, subscribe, join a list), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I post short videos about learning to cook on a budget, under my own name. I want more people to follow me. I am a beginner cook who cooks for one person. I film at home with my phone. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @budgetbites_jo, 2,100 followers, 88,000 views, Nov 19, 2026. Video: "Dinner for one under 3 dollars" with the receipt shown on screen.
+2. @pansandplans, 410,000 followers, 300,000 views, Nov 21, 2026. Video: sheet pan chicken, no talking.
+3. @cooklikeanoob, 900 followers, 41,000 views, Nov 5, 2026. Video: she burns the rice, says what went wrong and tries again.
+4. @fridgeforage, 12,000 followers, 9,000 views, Oct 15, 2026. Video: "What I made from what was left in my fridge".
+5. @budgetbites_jo, 2,100 followers, 5,500 views, Oct 2, 2026. Video: grocery haul, talking head.
+6. @onepotpete, 6,300 followers, 25,000 views, Nov 12, 2026. Video: one pot pasta in 12 minutes, timer on screen.
+
+
+## Turn 1: AI
+
+[Manager] Your goal is to reach more followers by posting short videos about learning to cook on a budget. The lean is REACH (many people see it, lightly). Now I will run the Hunt step on the posts you provided.
+
+| # | Account         | Followers | Views  | Views divided by followers | Date        | Format                               | Outlier? |
+|---|-----------------|-----------|--------|----------------------------|-------------|--------------------------------------|----------|
+| 1 | @budgetbites_jo | 2,100     | 88,000 | 41.9                       | Nov 19, 2026| Video: "Dinner for one under 3 dollars" | Yes      |
+| 2 | @pansandplans   | 410,000   | 300,000| 0.7                        | Nov 21, 2026| Video: sheet pan chicken, no talking | No       |
+| 3 | @cooklikeanoob  | 900       | 41,000 | 45.6                       | Nov 5, 2026 | Video: she burns the rice, says what went wrong and tries again | Yes      |
+| 4 | @fridgeforage   | 12,000    | 9,000  | 0.8                        | Oct 15, 2026| Video: "What I made from what was left in my fridge" | No       |
+| 5 | @budgetbites_jo | 2,100     | 5,500  | 2.6                        | Oct 2, 2026 | Video: grocery haul, talking head    | No       |
+| 6 | @onepotpete     | 6,300     | 25,000 | 4.0                        | Nov 12, 2026| Video: one pot pasta in 12 minutes, timer on screen | No       |
+
+### Outliers Found
+1. **Row 1**: @budgetbites_jo - Video showing a budget dinner with receipt.
+2. **Row 3**: @cooklikeanoob - Video of burning rice, recapping the mistake and retrying.
+
+### Analysis of Outliers
+1. The format for both outliers involves either showing the cooking process clearly, or sharing a relatable mishap with the learning experience. 
+2. The opening lines capture viewers through tangible, relatable content (budget cooking and kitchen failures).
+3. Both outliers include educational elements, which may have attracted views from viewers seeking to learn and engage.
+
+### Shared Traits
+- Both posts feature a personal story or experience that connects with the audience (budgeting and cooking mishaps).
+- They offer practical lessons, which resonate with beginner cooks, making them relatable.
+
+---
+
+Now I will suggest up to three plays for your content based on the outliers:
+
+### Plays
+1. **Play 1**:
+   - **Format**: Story-based video, similar to @budgetbites_jo (Row 1).
+   - **Why it fits your goal**: Relatable content that teaches budget cooking can attract new followers.
+   - **Fit Score**: 9/10 - High engagement potential through practical advice and relatable storytelling.
+   - **Need to Provide**: Specific budget meal ideas and your personal experience cooking them.
+
+2. **Play 2**:
+   - **Format**: Educational mishap recap, inspired by @cooklikeanoob (Row 3).
+   - **Why it fits your goal**: Shows vulnerability and learning, encouraging engagement from viewers who appreciate honesty in cooking.
+   - **Fit Score**: 8/10 - Appeals to beginner cooks who may encounter similar challenges.
+   - **Need to Provide**: A specific cooking mistake you’ve made, what you learned, and how you improved.
+
+3. **Play 3**:
+   - **Format**: Quick tips video on cooking for one, such as meal prep ideas or affordable recipes.
+   - **Why it fits your goal**: Quick tips can attract viewers looking for efficient cooking solutions.
+   - **Fit Score**: 7/10 - Offers immediate value and practicality.
+   - **Need to Provide**: A list of tips or a specific recipe that fits the budget.
+
+---
+
+Please pick 1 or 2 of these plays for further development. Your choice means the "needs your yes" step.

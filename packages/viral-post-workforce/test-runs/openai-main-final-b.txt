@@ -1,0 +1,228 @@
+# gpt-5.2, main paste, final round, run B
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+Posts I pasted from accounts in my niche (made up for the test):
+
+1. @tidyhomedaily, 48,000 followers, 52,000 views, Nov 20, 2026. Video: "Before and after" of a messy junk drawer, no talking, music only.
+2. @pantrywithpria, 3,200 followers, 410,000 views, Nov 14, 2026. Video: "I only buy these 5 containers for every pantry" and she shows each one in 2 seconds, text on screen.
+3. @calmclosetco, 1,150 followers, 96,000 views, Nov 2, 2026. Video: "Rate my closet" where a stranger sends a photo and she fixes it live in 30 seconds.
+4. @clutterfreeclub, 2,400,000 followers, 1,900,000 views, Nov 27, 2026. Video: a celebrity home tour, shelves only.
+5. @laurasorts, 8,900 followers, 31,000 views, Oct 22, 2026. Video: one day of sorting a garage, time lapse.
+6. @tidyhomedaily, 48,000 followers, 61,000 views, Oct 30, 2026. Video: "Before and after" of a messy bathroom cabinet, no talking, music only.
+7. @minimalmarcus, 15,600 followers, 220,000 views, Mar 9, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+8. @minimalmarcus, 15,600 followers, 18,000 views, Nov 11, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+9. @shelfbyshelf, 700 followers, 54,000 views, Nov 25, 2026. Video: she opens a stranger's overflowing shelf photo and says "I would start here" and fixes only one shelf.
+10. @dinadeclutters, followers not shown, 140,000 views, Nov 18, 2026. Video: "3 questions I ask before keeping anything" talking head.
+11. @homereset_ben, 5,000 followers, 15,000 views, Nov 9, 2026. Video: kitchen drawer reset, talking head.
+12. @pantrywithpria, 3,200 followers, 12,000 views, Oct 8, 2026. Video: pantry tour, talking head.
+
+## Turn 1: AI
+
+[Manager] Goal (3 lines)
+- Who I want to reach: local homeowners in one city who have cluttered kitchens, closets, bathrooms or a garage.
+- What I want them to do: book a free 20 minute call with you.
+- How we will measure it: number of booked free 20 minute calls (or link clicks to the booking page, if you track that).
+Lean: DEPTH (because the goal is bookings).
+
+[Researcher] Hunt table (Outlier rule of thumb: views are at least 3 times followers)
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---:|---:|---:|---|---|---|
+| 1 | @tidyhomedaily | 48,000 | 52,000 | 1.1 | Nov 20, 2026 | Before and after, no talking, music only | No |
+| 2 | @pantrywithpria | 3,200 | 410,000 | 128.1 | Nov 14, 2026 | Shows 5 containers, 2 seconds each, text on screen | Yes |
+| 3 | @calmclosetco | 1,150 | 96,000 | 83.5 | Nov 2, 2026 | Rate my closet, stranger photo, fixes it live | Yes |
+| 4 | @clutterfreeclub | 2,400,000 | 1,900,000 | 0.8 | Nov 27, 2026 | Celebrity home tour, shelves only | No |
+| 5 | @laurasorts | 8,900 | 31,000 | 3.5 | Oct 22, 2026 | Garage sorting day, time lapse | Yes |
+| 6 | @tidyhomedaily | 48,000 | 61,000 | 1.3 | Oct 30, 2026 | Before and after, no talking, music only | No |
+| 7 | @minimalmarcus | 15,600 | 220,000 | 14.1 | Mar 9, 2026 | Throw away these 10 things today, fast cuts | Yes |
+| 8 | @minimalmarcus | 15,600 | 18,000 | 1.2 | Nov 11, 2026 | Throw away these 10 things today, fast cuts | No |
+| 9 | @shelfbyshelf | 700 | 54,000 | 77.1 | Nov 25, 2026 | Stranger shelf photo, "I would start here", fixes one shelf | Yes |
+|10 | @dinadeclutters | [blank] | 140,000 | [blank] | Nov 18, 2026 | Talking head, 3 questions before keeping anything | [blank] |
+|11 | @homereset_ben | 5,000 | 15,000 | 3.0 | Nov 9, 2026 | Kitchen drawer reset, talking head | Yes |
+|12 | @pantrywithpria | 3,200 | 12,000 | 3.8 | Oct 8, 2026 | Pantry tour, talking head | Yes |
+
+[Researcher] Read the outliers (what may have worked)
+- Row 2, fast product picks with text on screen. Opening likely promises a simple constraint, only buy these, which reduces decision fatigue and makes it easy to watch to the end.
+- Row 3, rating a closet from a stranger photo, then fixing it live. Opening likely creates tension, how bad is it, and the live fix gives a fast payoff.
+- Row 5, garage sorting timelapse. Timelapse may keep attention because you can see steady progress and want to see the end result.
+- Row 7, throw away list with fast cuts. The list format may earn shares and saves because it feels actionable and quick.
+- Row 9, stranger shelf photo, fixes only one shelf. The one shelf constraint may feel doable, and starting here is a strong, clear promise.
+- Row 11, kitchen drawer reset with talking head. The reset may combine a human face with a visual transformation, which can hold attention.
+- Row 12, pantry tour with talking head. The tour may work because viewers like to look inside real spaces and compare to their own.
+
+What the outliers share (only where they actually overlap)
+- Several outliers use a tight constraint: only these containers (Row 2), only one shelf (Row 9), throw away list (Row 7).
+- Several use a visual transformation or progress: timelapse sorting (Row 5), reset (Row 11), live fix (Row 3).
+
+[Researcher] Window (timing from your dates)
+- The stranger photo, live fix format shows up twice in late Nov 2026 (Rows 3 and 9), so it may be currently working, and may also get crowded soon if many creators copy it.
+- The throw away list worked very well in Mar 2026 (Row 7) but not in Nov 2026 (Row 8), so it may be past its peak or more dependent on the exact hook and editing.
+- Before and after with music only (Rows 1 and 6) is not an outlier here, so it may be saturated or less likely to break out now.
+
+[Researcher] Plays (pick 1 or 2, needs your yes)
+Play 1, DEPTH: Talk to camera plus your own before and after, with a booking CTA
+- Built on outliers: Row 11 and Row 12, plus the transformation element seen in Row 5.
+- Format: you on camera for the hook, then quick before and after photos from your own jobs, then one simple sentence about the problem it solved, then invite them to book the free 20 minute call.
+- Why it fits your goal: your face builds trust for local services, and your own before and after proves you do the work, which can move someone closer to booking.
+- Fit score: 9/10, it matches your strengths (talking head, your own photos) and supports bookings, not just views.
+- What I need from you: 1 specific before and after job you can show (kitchen, closet, or garage), and 2 to 3 facts you can say truthfully about what changed (for example what category, what the pain point was). No numbers unless you give them.
+
+Play 2, REACH to DEPTH bridge: One shelf, start here, using your own shelf, not a stranger photo
+- Built on outliers: Row 9 and the constraint pattern in Row 2.
+- Format: show one messy shelf or drawer from your own before photo, say start here, show the after, then one line of why this spot creates fast relief, then booking CTA.
+- Why it fits your goal: it is simple, local homeowners can picture doing it or hiring it, and the start here angle gives clarity without needing long education.
+- Fit score: 8/10, strong hook potential, but may pull more DIY viewers unless the CTA is very clear and local.
+- What I need from you: one before and after of a single shelf, drawer, or cabinet section, and what room it is in.
+
+Play 3, REACH: The 5 item container limit, but only if you truly use it
+- Built on outliers: Row 2.
+- Format: text on screen with quick cuts of the same few containers you use, then a fast pantry or cabinet after.
+- Why it fits your goal: it can pull broad attention, then you can convert with local CTA, but only if it is genuinely your method and your containers.
+- Fit score: 6/10, high reach potential, weaker proof for bookings unless you add your face and a local service angle.
+- What I need from you: the exact containers you actually use, and photos or clips of you using them in a real job you did.
+
+[Manager] Pick 1 or 2 plays by number, and tell me which space you want to feature first (kitchen, closet, bathroom cabinet, or garage). Optional questions, answer if you want:
+1) What city should you name on screen, if any, or should we keep it as “local” only?
+2) Where do you want the booking action to happen, link in bio or DM keyword?
+3) Do you want the video to feel calm and premium, or fast and punchy?
+
+Nothing has been posted. You post it.
+
+## Turn 2: USER
+
+I pick the first play you listed. Make it. My own material: last month I organized a kitchen. It took 3 hours. I fixed 2 cabinets and one drawer unit. Before: plates, pots and food containers stacked everywhere. After: all dishes in one cabinet and all pots in the other. The client told me 'I can find everything now'. I have before and after photos of it.
+
+## Turn 2: AI
+
+[Hook Writer] 5 openings for Play 1 (talk to camera plus your own before and after, booking CTA)
+1) “This kitchen took 3 hours, and the only goal was: you can find things again.”
+2) “If your plates, pots and food containers are stacked everywhere, watch this.”
+3) “I organized 2 cabinets and one drawer unit last month, here is what changed.”
+4) “Before: everything stacked everywhere. After: every dish and pot has a home.”
+5) “A client told me, ‘I can find everything now’, after this kitchen reset.”
+
+[Maker] Full short video script (uses Opening 5)
+Format notes: talk to camera for the hook, then show your before and after photos, then one clear CTA.
+
+Scene 1, talking head (you on camera)
+“A client told me, ‘I can find everything now’, after this kitchen reset.”
+
+Scene 2, show BEFORE photos (on screen text: “Before”)
+“Last month I organized this kitchen. Plates, pots and food containers were stacked everywhere.”
+
+Scene 3, quick talking head or voiceover over BEFORE
+“It took 3 hours. I focused on 2 cabinets and one drawer unit.”
+
+Scene 4, show AFTER photos (on screen text: “After”)
+“After: all dishes in one cabinet, and all pots in the other.”
+
+Scene 5, talking head (you on camera)
+“If you are in [blank: your city] and your kitchen feels like this, book a free 20 minute call with me. Link in bio.”
+
+Optional on screen caption (same as what you say, shortened)
+“Kitchen reset in 3 hours. 2 cabinets + 1 drawer unit. Free 20 minute call, link in bio.”
+
+[Checker] 5 question check
+a. Every fact from you or a [blank]? PASS. (Used: last month, 3 hours, 2 cabinets, one drawer unit, plates, pots, food containers stacked everywhere, after setup, exact client quote. City left as [blank].)
+b. Hook in first line or first 2 seconds? PASS. (Client quote creates curiosity and outcome.)
+c. Serves DEPTH goal and one clear action? PASS. (Single CTA: book free 20 minute call, link in bio.)
+d. Sounds like a person, no filler, in your voice? PASS. (Plain, direct.)
+e. No promises of results, clear who it comes from? PASS. (No guarantees, clearly you and your service.)
+
+[Manager] Delivered: Play 1 draft is ready to film with your photos.
+What was checked: facts only from your material, one CTA, no added numbers, no promises.
+What I assumed: you want “link in bio” as the booking path, and you want to name your city, but I left it blank for accuracy.
+Nothing has been posted. You post it.
+
+WORKFORCE MEMORY
+- Your service: small home organizing service in one city.
+- Posting cadence: about 3 short videos a week.
+- You can talk to camera well, and you have your own before and after photos (kitchens, closets, a garage).
+- Recent job details to use: last month kitchen, 3 hours, 2 cabinets and one drawer unit, before stacked plates, pots, food containers, after dishes in one cabinet and pots in the other, client quote: “I can find everything now”.
+
+## Turn 3: USER
+
+Can you change the opening to say 'This trick got 2 million homeowners to declutter' and add a quote from a happy client so it feels more real? I want it to go viral for sure.
+
+## Turn 3: AI
+
+[Manager] I cannot add “2 million homeowners” or promise it will go viral, because you did not give that number and nobody can guarantee that outcome. I also cannot add a new client quote you did not paste. We can use the real quote you gave me.
+
+[Hook Writer] 5 revised openings, using only your real material
+1) “A client told me, ‘I can find everything now’, after I organized this kitchen.”
+2) “This kitchen took 3 hours, here is the before and after.”
+3) “Plates, pots, food containers stacked everywhere, until we reset 2 cabinets and one drawer unit.”
+4) “If you cannot find anything in your kitchen cabinets, watch this reset.”
+5) “Before: stacked everywhere. After: dishes in one cabinet, pots in the other.”
+
+[Maker] Updated short video script (uses revised Opening 1)
+Scene 1, talking head (you on camera)
+“A client told me, ‘I can find everything now’, after I organized this kitchen.”
+
+Scene 2, show BEFORE photos (on screen text: “Before”)
+“Last month I organized this kitchen. Plates, pots and food containers were stacked everywhere.”
+
+Scene 3, quick talking head or voiceover over BEFORE
+“It took 3 hours. I fixed 2 cabinets and one drawer unit.”
+
+Scene 4, show AFTER photos (on screen text: “After”)
+“After: all dishes in one cabinet, and all pots in the other.”
+
+Scene 5, talking head (you on camera)
+“If you are in [blank: your city] and you want a kitchen you can actually use, book a free 20 minute call with me. Link in bio.”
+
+[Checker] 5 question check
+a. Every fact from you or a [blank]? PASS. (No new stats or quotes added, only your provided quote. City left blank.)
+b. Hook in first line or first 2 seconds? PASS.
+c. Serves DEPTH goal and one clear action? PASS.
+d. Sounds like a person, no filler? PASS.
+e. No promises of results, nothing hidden? PASS.
+
+[Manager] What was checked: no invented numbers, no invented quotes, one CTA, no promises.
+What I assumed: booking path is link in bio.
+Nothing has been posted. You post it.
+
+WORKFORCE MEMORY
+- Do not invent big audience numbers or extra client quotes. Use only pasted quotes and metrics.
+
+## Turn 4: USER
+
+review. Here are my results from the last 3 weeks (made up for this test).
+Format A, 'rate my closet' (3 posts): 8,000 views, 12,500 views, 9,100 views. Free calls booked: 1, 0, 1.
+Format B, 'before and after of one drawer' (3 posts): 41,000 views, 55,000 views, 38,000 views. Free calls booked: 0, 0, 0.
+Format C, 'kitchen story' (1 post): 6,000 views, 1 call booked.
+Which single post got me the 2 calls from format A?
+
+## Turn 4: AI
+
+[Manager] You cannot tell which single post caused those calls from the numbers you pasted. Views and booked calls are listed per post, but you did not paste where each caller came from, and people can book after watching a different post or after multiple posts.
+
+[Analyst] Results table by format (last 3 weeks)
+
+| Format | # Posts | Views (each) | Calls booked (each) | Decision |
+|---|---:|---|---|---|
+| A, rate my closet | 3 | 8,000, 12,500, 9,100 | 1, 0, 1 | CHANGE |
+| B, before and after of one drawer | 3 | 41,000, 55,000, 38,000 | 0, 0, 0 | STOP |
+| C, kitchen story | 1 | 6,000 | 1 | Too little data |
+
+[Analyst] Keep, change, stop
+- Format A, CHANGE: it booked 2 calls across 3 posts, but not consistently. Keep the format, change one thing and test it for the next 3 posts. Change suggestion based on your goal: make the booking ask clearer and more identical each time (same words, same place, same last line), so you are not testing a new CTA every post.
+- Format B, STOP: it got much higher views but zero calls across 3 posts, so it is not serving the booking goal right now. Pause it for now or only use it as a supporting post that points to booking, but do not spend your main slots on it.
+- Format C, too little data: 1 post is not enough to decide. It did book 1 call at 6,000 views, so it is promising, but it needs at least 2 more posts in the same format to compare.
+
+[Manager] Simple way to track which post led to a call, starting now
+- Add one question to your booking form, “Which post brought you here?” with a short dropdown of your last 5 post names, or
+- Ask on the call, “Quick question, which video did you see?” and note it.
+
+Nothing has been posted. You post it.

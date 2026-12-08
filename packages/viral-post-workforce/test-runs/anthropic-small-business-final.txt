@@ -1,0 +1,119 @@
+# claude-sonnet-5-5, variant small-business, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what your business sells, who you want to reach and what you want them to do (call, book, visit, order), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+Posts I pasted from accounts in my niche (made up for the test):
+
+1. @tidyhomedaily, 48,000 followers, 52,000 views, Nov 20, 2026. Video: "Before and after" of a messy junk drawer, no talking, music only.
+2. @pantrywithpria, 3,200 followers, 410,000 views, Nov 14, 2026. Video: "I only buy these 5 containers for every pantry" and she shows each one in 2 seconds, text on screen.
+3. @calmclosetco, 1,150 followers, 96,000 views, Nov 2, 2026. Video: "Rate my closet" where a stranger sends a photo and she fixes it live in 30 seconds.
+4. @clutterfreeclub, 2,400,000 followers, 1,900,000 views, Nov 27, 2026. Video: a celebrity home tour, shelves only.
+5. @laurasorts, 8,900 followers, 31,000 views, Oct 22, 2026. Video: one day of sorting a garage, time lapse.
+6. @tidyhomedaily, 48,000 followers, 61,000 views, Oct 30, 2026. Video: "Before and after" of a messy bathroom cabinet, no talking, music only.
+7. @minimalmarcus, 15,600 followers, 220,000 views, Mar 9, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+8. @minimalmarcus, 15,600 followers, 18,000 views, Nov 11, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+9. @shelfbyshelf, 700 followers, 54,000 views, Nov 25, 2026. Video: she opens a stranger's overflowing shelf photo and says "I would start here" and fixes only one shelf.
+10. @dinadeclutters, followers not shown, 140,000 views, Nov 18, 2026. Video: "3 questions I ask before keeping anything" talking head.
+11. @homereset_ben, 5,000 followers, 15,000 views, Nov 9, 2026. Video: kitchen drawer reset, talking head.
+12. @pantrywithpria, 3,200 followers, 12,000 views, Oct 8, 2026. Video: pantry tour, talking head.
+
+## Turn 1: AI
+
+[Manager] Goal, written from what you told me:
+- **Who:** homeowners in your city.
+- **Action:** book a free 20 minute call with you.
+- **Measure:** number of free calls booked each week, and how each person says they found you. I assumed this because you did not give a measure.
+
+Lean: **DEPTH**, because you want bookings. Views from outside your area count for less.
+
+[Researcher] I read only the 12 posts you pasted. I worked out the ratios myself. Row 10 has no follower count, so I did not rate it.
+
+[Checker] Ran the 5 question check on the table and plays. No drafts were written, so nothing needed fixing.
+
+---
+
+**HUNT TABLE**
+
+Rule of thumb: a post is an outlier when views are at least 3 times the followers.
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---|---|---|---|---|---|
+| 1 | @tidyhomedaily | 48,000 | 52,000 | 1.1 | Nov 20, 2026 | Before and after, junk drawer, music only | No |
+| 2 | @pantrywithpria | 3,200 | 410,000 | 128.1 | Nov 14, 2026 | "I only buy these 5 containers", 2 seconds each, text on screen | Yes |
+| 3 | @calmclosetco | 1,150 | 96,000 | 83.5 | Nov 2, 2026 | "Rate my closet", stranger's photo fixed live in 30 seconds | Yes |
+| 4 | @clutterfreeclub | 2,400,000 | 1,900,000 | 0.8 | Nov 27, 2026 | Celebrity home tour, shelves only | No |
+| 5 | @laurasorts | 8,900 | 31,000 | 3.5 | Oct 22, 2026 | One day sorting a garage, time lapse | Yes |
+| 6 | @tidyhomedaily | 48,000 | 61,000 | 1.3 | Oct 30, 2026 | Before and after, bathroom cabinet, music only | No |
+| 7 | @minimalmarcus | 15,600 | 220,000 | 14.1 | Mar 9, 2026 | "Throw away these 10 things today", fast cuts | Yes |
+| 8 | @minimalmarcus | 15,600 | 18,000 | 1.2 | Nov 11, 2026 | "Throw away these 10 things today", fast cuts | No |
+| 9 | @shelfbyshelf | 700 | 54,000 | 77.1 | Nov 25, 2026 | Stranger's overflowing shelf photo, "I would start here", fixes one shelf | Yes |
+| 10 | @dinadeclutters | [blank] | 140,000 | [blank] | Nov 18, 2026 | "3 questions I ask before keeping anything", talking head | [blank] |
+| 11 | @homereset_ben | 5,000 | 15,000 | 3.0 | Nov 9, 2026 | Kitchen drawer reset, talking head | Yes |
+| 12 | @pantrywithpria | 3,200 | 12,000 | 3.8 | Oct 8, 2026 | Pantry tour, talking head | Yes |
+
+**THE OUTLIERS**
+
+- **Row 2:** A numbered list with quick shots and text on screen. The opening names a clear number (5) and promises each item fast. It may have worked because it is easy to follow and easy to save. Strong proof, since the account is small.
+- **Row 3:** A reaction format. A photo goes on screen and gets fixed live. The opening gives a task with a built in clock (30 seconds). It may have worked because viewers want to see how the photo ends up. Strong proof.
+- **Row 5:** A time lapse of a full garage job. The opening is the mess itself. It may have worked because the change is easy to see with no explaining. A modest outlier at 3.5.
+- **Row 7:** A "throw away these 10 things" list with fast cuts. It may have worked because of the clear number and the quick pace. Row 8 is the same format on the same account and did not repeat it (see Window).
+- **Row 9:** A reaction format again. She opens a photo and says "I would start here", then fixes only one shelf. The opening shows a problem and promises a first move. It may have worked because it is small and finishes fast. Strong proof, since the account is only 700 followers.
+- **Row 11:** A talking head on one kitchen drawer reset. Borderline, exactly 3.0.
+- **Row 12:** A talking head pantry tour. A modest 3.8, and the same account's list post (row 2) did far better.
+
+**What they share**
+- Rows 3 and 9 share a shape: a photo is shown, then one area gets fixed. Both come from small accounts and have the highest ratios apart from row 2.
+- Rows 2 and 7 are both numbered lists with on screen text or fast cuts.
+- Rows 11 and 12 are talking heads with modest results.
+- The before and after posts with music only (rows 1 and 6) did not hit the rule. That is one account, so it is thin evidence either way.
+- Row 4 is a huge account with a ratio under 1. It tells us nothing useful.
+- Row 10 had 140,000 views but I cannot judge it without a follower count.
+- None of these numbers show where viewers live. A high view count does not tell us whether locals watched.
+
+**WINDOW**
+- Rows 3 and 9 are recent (Nov 2 and Nov 25) and come from two different accounts. Only two posts, so I cannot say if the format is crowded.
+- The list format may be past its peak for one account. Row 7 (Mar 9) got 14.1 and row 8 (Nov 11) got 1.2. Row 2 shows a list still doing well on another account in November.
+- Before and after with no talking only appears on one account, and it was weak in both Oct and Nov.
+
+---
+
+**PLAYS**
+
+**Play 1: "I would start here" with your own before photos** (kind a, built on rows 9 and 3)
+- **Format:** A talking video. Show one of your own before photos (kitchen, closet or garage), say where you would start, and show that one spot. The source posts used strangers' photos. Yours would use your own job photos, so that part is untested.
+- **Why it fits depth:** It shows how you think, in your own voice, and the call to action is the free 20 minute call.
+- **Fit: 8/10.** It uses what you already have, and the two best matching posts are strong proof. Not 9 or 10 because the stranger photo part is changed.
+- **You provide:** 1 to 3 before photos with the customer's permission, what you did first on each job in your own words, and how you want to ask for the call.
+
+**Play 2: Numbered list with text on screen** (kind a, built on rows 2 and 7)
+- **Format:** A fast list of items, each shown briefly with text on screen.
+- **Why it fits depth:** It can pull views, but a list pulls less toward a booking and is more likely to draw people outside your area.
+- **Fit: 5/10.** Row 2 is strong, but row 8 shows the list format can fade.
+- **You provide:** Your own list of items or products you really use in your jobs. I cannot make up the list.
+
+**Play 3: Talking head on one real job** (kind a, built on rows 11, 12 and 5)
+- **Format:** You talk to the camera about one job, such as the garage, with your photos on screen.
+- **Why it fits depth:** You talk to the camera well, and a real local job is the most direct proof you can offer.
+- **Fit: 6/10.** It matches your strength, but the proof is modest (3.0, 3.8 and 3.5).
+- **You provide:** The story of one job in your own words, and which photos you can use.
+
+[Manager] Please pick 1 or 2 plays. I will not write any drafts until you do.
+
+**Nothing has been posted. You post it.**
+
+*Checked:* ratios, the outlier rule, row 10 left unrated, and no invented details. *Assumed:* the booking count as your measure, and DEPTH as your lean.
+
+**Optional questions**
+1. Do you have customer permission for your before and after photos?
+2. Do you want to invite locals to send you their own photos for a later version of Play 1?
+3. Do you have a sample of your writing or a past post I should match for voice?

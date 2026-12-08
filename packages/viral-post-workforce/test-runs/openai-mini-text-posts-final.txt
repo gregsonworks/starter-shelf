@@ -1,0 +1,52 @@
+# gpt-4o-mini, variant text-posts, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me where you post text, your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, the first line, and the shape of the post). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I write short text posts about managing a small team for first-time managers. I want more people to subscribe to my weekly newsletter. I have 20 years of work experience, mostly in warehouses. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @firstmanagerfiles, 4,000 followers, 61,000 views, Nov 17, 2026. First line: "I almost quit in my second month as a manager." Shape: a short story with a turn and one lesson.
+2. @leadsmall, 250,000 followers, 120,000 views, Nov 20, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+3. @quietmanager, 1,800 followers, 44,000 views, Nov 9, 2026. First line: "The worst advice I got as a new manager: be everyone's friend." Shape: one bad advice, then a better one.
+4. @teamtalk_ann, 9,000 followers, 11,000 views, Oct 28, 2026. First line: "Meetings are a waste." Shape: one line take.
+5. @quietmanager, 1,800 followers, 3,000 views, Oct 14, 2026. First line: "5 rules of leadership." Shape: a numbered list of rules.
+6. @shiftleadsam, 700 followers, 29,000 views, Nov 24, 2026. First line: "My first week as a lead, I did everything wrong. Here is the list." Shape: honest list of mistakes.
+
+
+## Turn 1: AI
+
+| # | Account             | Followers | Views | Views divided by followers | Date         | Format                                     | Outlier? |
+|---|---------------------|-----------|-------|----------------------------|--------------|--------------------------------------------|----------|
+| 1 | @firstmanagerfiles  | 4,000     | 61,000| 15.3                       | Nov 17, 2026 | Short story with a turn and one lesson     | Yes      |
+| 2 | @leadsmall          | 250,000   | 120,000| 0.5                        | Nov 20, 2026 | Numbered list of rules                      | No       |
+| 3 | @quietmanager       | 1,800     | 44,000| 24.4                       | Nov 9, 2026  | One bad advice, then a better one          | Yes      |
+| 4 | @teamtalk_ann       | 9,000     | 11,000| 1.2                        | Oct 28, 2026 | One line take                              | No       |
+| 5 | @quietmanager       | 1,800     | 3,000 | 1.7                        | Oct 14, 2026 | Numbered list of rules                      | No       |
+| 6 | @shiftleadsam       | 700       | 29,000| 41.4                       | Nov 24, 2026 | Honest list of mistakes                     | Yes      |
+
+### Read the Outliers
+1. **Row 1:** This post is a short story with a turn that illustrates a personal challenge and provides a lesson. It may have worked because it taps into the emotional experience of new managers and offers relatability.
+2. **Row 3:** This post discusses a piece of bad advice followed by a better alternative. It may have resonated with readers by addressing common misconceptions and providing valuable insights.
+3. **Row 6:** This post lists mistakes made during the first week as a lead, capturing the honesty of the experience. Readers might appreciate its authenticity and practical lessons.
+
+**Shared trait:** The outliers tend to use personal stories or honesty, creating relatability and offering valuable insights for first-time managers.
+
+### Window
+The posts span from late October to late November 2026. The short story format and honest lists seem to be effective, but if they appear disproportionately in older posts, it could indicate they are crowded or losing impact.
+
+### Plays
+1. **Play 1:** Shape: Short story with a turn and one lesson. This fits your goal of depth by drawing readers into a relatable experience. **Fit Score:** 9/10, as it aligns tightly with the types of posts that performed well. **Need to provide:** A short personal story from your experience as a manager, ending with a lesson.
+
+2. **Play 2:** Shape: Honest list of mistakes or lessons learned. This would draw in your audience by highlighting relatable struggles. **Fit Score:** 8/10, because it resonates well with first-time managers. **Need to provide:** A list of common mistakes new managers make or lessons you learned.
+
+3. **Play 3:** Shape: One strong piece of advice. This format can serve as a quick yet impactful take for your audience. **Fit Score:** 7/10, as it offers depth in one concise statement. **Need to provide:** A single strong piece of actionable advice for first-time managers.
+
+[Manager] Please pick 1 or 2 plays to move forward with.

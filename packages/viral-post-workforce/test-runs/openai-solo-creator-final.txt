@@ -1,0 +1,80 @@
+# gpt-5.2, variant solo-creator, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what you post about, who you want to reach and what small action you want from them (follow, subscribe, join a list), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I post short videos about learning to cook on a budget, under my own name. I want more people to follow me. I am a beginner cook who cooks for one person. I film at home with my phone. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @budgetbites_jo, 2,100 followers, 88,000 views, Nov 19, 2026. Video: "Dinner for one under 3 dollars" with the receipt shown on screen.
+2. @pansandplans, 410,000 followers, 300,000 views, Nov 21, 2026. Video: sheet pan chicken, no talking.
+3. @cooklikeanoob, 900 followers, 41,000 views, Nov 5, 2026. Video: she burns the rice, says what went wrong and tries again.
+4. @fridgeforage, 12,000 followers, 9,000 views, Oct 15, 2026. Video: "What I made from what was left in my fridge".
+5. @budgetbites_jo, 2,100 followers, 5,500 views, Oct 2, 2026. Video: grocery haul, talking head.
+6. @onepotpete, 6,300 followers, 25,000 views, Nov 12, 2026. Video: one pot pasta in 12 minutes, timer on screen.
+
+
+## Turn 1: AI
+
+[Manager]  
+Goal (assumed from what you gave):  
+1) Reach: people who want to learn to cook on a budget, especially beginners cooking for one.  
+2) Action: follow you.  
+3) Measure: follower growth per post, plus views as a leading signal.  
+Lean: REACH.
+
+[Researcher] Hunt table (outlier rule of thumb: views are at least 3x followers)
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---:|---:|---:|---|---|---|
+| 1 | @budgetbites_jo | 2,100 | 88,000 | 41.9 | Nov 19, 2026 | Budget challenge with receipt proof | Yes |
+| 2 | @pansandplans | 410,000 | 300,000 | 0.7 | Nov 21, 2026 | No talking sheet pan cook | No |
+| 3 | @cooklikeanoob | 900 | 41,000 | 45.6 | Nov 5, 2026 | Failure, what went wrong, try again | Yes |
+| 4 | @fridgeforage | 12,000 | 9,000 | 0.8 | Oct 15, 2026 | Leftovers, fridge clean out | No |
+| 5 | @budgetbites_jo | 2,100 | 5,500 | 2.6 | Oct 2, 2026 | Grocery haul, talking head | No |
+| 6 | @onepotpete | 6,300 | 25,000 | 4.0 | Nov 12, 2026 | One pot pasta, timer on screen | Yes |
+
+[Researcher] Read the outliers  
+- Row 1: Budget challenge plus proof, the receipt on screen backs up the claim fast. The opening likely sets a clear constraint, dinner for one under 3 dollars, which creates curiosity and a reason to watch.  
+- Row 3: Beginner failure story, burns rice, says what went wrong, tries again. The opening likely shows the mistake immediately, which feels real and keeps people watching for the fix.  
+- Row 6: Time bound one pot meal, timer on screen makes it a visual challenge. The opening likely shows the timer and the finished dish promise, which may pull retention.
+
+What the outliers share (2 or more)  
+- A clear constraint in the first seconds, either money, time, or a visible problem.  
+- Visual proof on screen, receipt, timer, burned rice.
+
+[Researcher] Window  
+All three outliers are in Nov 2026, so based on what you pasted, these formats are working recently. The grocery haul talking head (row 5) underperformed for the same small account, which suggests the hook format matters.
+
+[Researcher] Plays (pick 1 or 2, needs your yes)  
+Play 1, Make the best version of what is working: “Dinner for one under X dollars” with proof (built from row 1)  
+- Format: constraint headline on screen, show receipt or total cost proof, show the cook, end on plated meal for one.  
+- Why it fits REACH: the constraint is instantly shareable, and proof reduces skepticism.  
+- Fit score: 9/10, row 1 is a strong outlier from a small account, strong proof the format did the work.  
+- What I need from you: your real budget number, what you bought, your receipt total, what you cooked, and any on screen shots you can film.
+
+Play 2, Make the best version of what is working: “I messed this up, here is what went wrong” redo (built from row 3)  
+- Format: show the mistake first, one line of what went wrong in plain words, immediate second attempt, quick reveal of the better result.  
+- Why it fits REACH: beginner honesty is pattern breaking, people stay to see the fix.  
+- Fit score: 8.5/10, row 3 is a very strong outlier from a tiny account.  
+- What I need from you: one real cooking mistake you made on camera, and what you changed the second try, plus the final result clip.
+
+Play 3, Make the best version of what is working: One pot meal with a timer (built from row 6)  
+- Format: timer on screen from the start, no fluff, one pot, finished meal for one.  
+- Why it fits REACH: the timer creates retention, one pot lowers intimidation.  
+- Fit score: 7.5/10, it is an outlier, but less extreme than rows 1 and 3.  
+- What I need from you: the real time you measured, what you cooked, and the exact timer start and finish clips.
+
+[Manager] Pick 1 or 2 plays, by number (Play 1, Play 2, Play 3). I will then have Hook Writer and Maker build it in your voice, using only your material. Optional questions (answer only if you want):  
+1) Which platform are we writing for, TikTok, Reels, Shorts, or something else?  
+2) Do you want your face in the first second, yes or no?  
+3) Are you willing to show real receipts and totals on screen, yes or no?
+
+Nothing has been posted. You post it.

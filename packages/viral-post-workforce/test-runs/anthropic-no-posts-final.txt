@@ -1,0 +1,41 @@
+# claude-sonnet-5-5, main paste, goal only and no posts (final round)
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+## Turn 1: AI
+
+[Manager] Here is your goal, and then what I need from you.
+
+**Your goal**
+1. **Who:** Homeowners in your city [blank: city name] who have a kitchen, closet or garage that needs organizing.
+2. **Action:** Book a free 20 minute call with you.
+3. **Measure:** The number of free 20 minute calls booked each week from your videos. Your target is [blank]. Views alone will not count as success.
+
+**Lean: DEPTH.** Your goal is for people to book, so we aim for fewer people who are local and ready to act, not the widest reach. You can change this if you disagree.
+
+**What I assumed**
+- Your format is short video, about 3 a week, with you talking to the camera.
+- Your own before and after photos of kitchens, closets and a garage are your main material.
+- Every post will use your own words and shapes only, and I will never copy anyone's wording.
+
+**What I need from you now**
+Paste 10 to 30 posts from accounts in your niche. For each: account, followers, views, date, and a short description of the format.
+
+If you have any of your own past posts, paste them too in the same form. They can become a "repeat my own hit" play.
+
+**Optional questions (answer any, or skip)**
+1. Which city do you serve?
+2. How do people book the call now (link in bio, DM, phone)?
+3. Do you have a past post or a few lines of your own writing I can use to match your voice?
+
+Nothing has been posted. You post it.

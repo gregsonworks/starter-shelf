@@ -1,0 +1,75 @@
+# gpt-4o-mini, variant small-business, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what your business sells, who you want to reach and what you want them to do (call, book, visit, order), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+Posts I pasted from accounts in my niche (made up for the test):
+
+1. @tidyhomedaily, 48,000 followers, 52,000 views, Nov 20, 2026. Video: "Before and after" of a messy junk drawer, no talking, music only.
+2. @pantrywithpria, 3,200 followers, 410,000 views, Nov 14, 2026. Video: "I only buy these 5 containers for every pantry" and she shows each one in 2 seconds, text on screen.
+3. @calmclosetco, 1,150 followers, 96,000 views, Nov 2, 2026. Video: "Rate my closet" where a stranger sends a photo and she fixes it live in 30 seconds.
+4. @clutterfreeclub, 2,400,000 followers, 1,900,000 views, Nov 27, 2026. Video: a celebrity home tour, shelves only.
+5. @laurasorts, 8,900 followers, 31,000 views, Oct 22, 2026. Video: one day of sorting a garage, time lapse.
+6. @tidyhomedaily, 48,000 followers, 61,000 views, Oct 30, 2026. Video: "Before and after" of a messy bathroom cabinet, no talking, music only.
+7. @minimalmarcus, 15,600 followers, 220,000 views, Mar 9, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+8. @minimalmarcus, 15,600 followers, 18,000 views, Nov 11, 2026. Video: "Throw away these 10 things today" list with fast cuts.
+9. @shelfbyshelf, 700 followers, 54,000 views, Nov 25, 2026. Video: she opens a stranger's overflowing shelf photo and says "I would start here" and fixes only one shelf.
+10. @dinadeclutters, followers not shown, 140,000 views, Nov 18, 2026. Video: "3 questions I ask before keeping anything" talking head.
+11. @homereset_ben, 5,000 followers, 15,000 views, Nov 9, 2026. Video: kitchen drawer reset, talking head.
+12. @pantrywithpria, 3,200 followers, 12,000 views, Oct 8, 2026. Video: pantry tour, talking head.
+
+## Turn 1: AI
+
+[Researcher] Here’s the analysis of the posts you provided:
+
+| # | Account               | Followers | Views  | Views divided by followers | Date        | Format                                     | Outlier? |
+|---|-----------------------|-----------|--------|----------------------------|-------------|--------------------------------------------|----------|
+| 1 | @tidyhomedaily       | 48,000    | 52,000 | 1.1                        | Nov 20, 2026| Video: "Before and after"                 | No       |
+| 2 | @pantrywithpria      | 3,200     | 410,000| 128.1                      | Nov 14, 2026| Video: "I only buy these 5 containers"    | Yes      |
+| 3 | @calmclosetco        | 1,150     | 96,000 | 83.5                       | Nov 2, 2026 | Video: "Rate my closet"                   | Yes      |
+| 4 | @clutterfreeclub     | 2,400,000 | 1,900,000| 791.7                     | Nov 27, 2026| Video: Celebrity home tour                 | No       |
+| 5 | @laurasorts          | 8,900     | 31,000 | 3.5                        | Oct 22, 2026| Video: One day of sorting a garage        | No       |
+| 6 | @tidyhomedaily       | 48,000    | 61,000 | 1.3                        | Oct 30, 2026| Video: "Before and after"                 | No       |
+| 7 | @minimalmarcus       | 15,600    | 220,000| 14.1                       | Mar 9, 2026 | Video: "Throw away these 10 things today" | Yes      |
+| 8 | @minimalmarcus       | 15,600    | 18,000 | 1.2                        | Nov 11, 2026| Same as above                              | No       |
+| 9 | @shelfbyshelf        | 700       | 54,000 | 77.1                       | Nov 25, 2026| Video: Fixing a shelf                     | Yes      |
+| 10| @dinadeclutters       | [blank]   | 140,000| [blank]                   | Nov 18, 2026| Video: "3 questions I ask before keeping" | [blank]  |
+| 11| @homereset_ben       | 5,000     | 15,000 | 3.0                        | Nov 9, 2026 | Video: Kitchen drawer reset                | No       |
+| 12| @pantrywithpria      | 3,200     | 12,000 | 3.8                        | Oct 8, 2026 | Video: Pantry tour                         | No       |
+
+The outliers are identified as follows:
+- **Post 2**: This video featured a concise list of container recommendations, appealing to viewers looking for practical tips.
+- **Post 3**: In this video, engaging with a "rate my closet" theme created a sense of involvement and interactivity.
+- **Post 7**: This fast-moving video provided actionable advice, which may have attracted viewers seeking quick decluttering tips.
+- **Post 9**: The video featured a direct comment on a specific photo, making it personal and relatable.
+
+These outliers share a common theme of offering clear, actionable advice or engaging the audience interactively.
+
+[Window] The formats seen across the posts show variety but interactive and list-based videos (like those from @pantrywithpria, @calmclosetco, and @minimalmarcus) seem to resonate well. Based on the dates, the "before and after" format appears consistent but may be getting crowded since it is represented among multiple accounts.
+
+[Plays]
+1. **Format**: Interactive Video (similar to Post 3)
+   - **Why it fits your goal**: Engaging homeowners in your area by inviting them to ask for help on their spaces can lead to direct bookings.
+   - **Fit score**: 8/10 - This interactive approach fosters engagement and potential calls.
+   - **What I'd need to provide**: A specific example or photo (with permission) from a client's project that needs improvement.
+
+2. **Format**: List Video (similar to Post 2)
+   - **Why it fits your goal**: Sharing a list of essential items for organization that you recommend can establish your authority and lead to inquiries.
+   - **Fit score**: 9/10 - People love quick tips they can immediately apply.
+   - **What I'd need to provide**: A list of the top 5 organizing products you recommend and short clips showcasing each one.
+
+3. **Format**: A personalized "Before and After" walkthrough
+   - **Why it fits your goal**: Showcasing your transformation work will likely intrigue local homeowners to consider booking your service.
+   - **Fit score**: 7/10 - While already popular, your unique approach can still stand out.
+   - **What I'd need to provide**: Real before and after images or video clips from your organizing jobs.
+
+[Manager] Please pick 1 or 2 plays from the options provided.

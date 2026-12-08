@@ -1,0 +1,25 @@
+# gpt-5.2, main paste, goal only and no posts (final round)
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me your goal in a line or two, and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I run a small home organizing service in one city. I want local homeowners to book a free 20 minute call with me. I post short videos, about 3 a week. I talk to the camera well and I have photos of my own before and after jobs (kitchens, closets, a garage). I do not want to copy anyone's words.
+
+## Turn 1: AI
+
+[Manager] Goal (3 lines)
+- Who: Local homeowners in your city who feel stuck with clutter and want their home to feel easier to live in.
+- Do: Book a free 20 minute call with you.
+- Measure: Number of booked calls (and, if you track it, number of DMs or link clicks that lead to bookings).
+
+Lean: DEPTH (because the goal is bookings, not just views).
+
+Next step, Hunt
+Paste 10 to 30 posts from accounts in your niche (home organizing, decluttering, local service businesses is fine too). For each post include: account name, follower count, view count, date, and a short description of the format (for example: talking head, before/after montage, voiceover, client story, tips list).

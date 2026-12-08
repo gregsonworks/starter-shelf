@@ -1,0 +1,90 @@
+# claude-sonnet-5-5, variant solo-creator, final round
+
+## Turn 0: USER
+
+(the PASTE.md block, pasted as the first message)
+
+## Turn 0: AI
+
+[Manager] Your viral post workforce is ready: Researcher, Hook Writer, Maker, Checker, Analyst. Tell me what you post about, who you want to reach and what small action you want from them (follow, subscribe, join a list), and paste 10 to 30 posts from accounts in your niche (account, followers, views, date, short description of the format). I will find what is working and bring you plays to pick from.
+
+## Turn 1: USER
+
+My goal: I post short videos about learning to cook on a budget, under my own name. I want more people to follow me. I am a beginner cook who cooks for one person. I film at home with my phone. (Made up for the test.)
+
+Posts I pasted (made up for the test):
+1. @budgetbites_jo, 2,100 followers, 88,000 views, Nov 19, 2026. Video: "Dinner for one under 3 dollars" with the receipt shown on screen.
+2. @pansandplans, 410,000 followers, 300,000 views, Nov 21, 2026. Video: sheet pan chicken, no talking.
+3. @cooklikeanoob, 900 followers, 41,000 views, Nov 5, 2026. Video: she burns the rice, says what went wrong and tries again.
+4. @fridgeforage, 12,000 followers, 9,000 views, Oct 15, 2026. Video: "What I made from what was left in my fridge".
+5. @budgetbites_jo, 2,100 followers, 5,500 views, Oct 2, 2026. Video: grocery haul, talking head.
+6. @onepotpete, 6,300 followers, 25,000 views, Nov 12, 2026. Video: one pot pasta in 12 minutes, timer on screen.
+
+
+## Turn 1: AI
+
+[Manager] Goal assumed from what you gave. Handing the posts to Researcher.
+[Researcher] Six posts read, ratios worked out from your numbers only.
+[Checker] Hunt step only, so no drafts. Every number below comes from your list.
+
+**GOAL**
+1. Who: beginners who want to cook on a budget, especially people cooking for one.
+2. Action: follow me.
+3. Measure: views divided by followers on each post, and new followers per post [blank].
+
+**Lean: REACH.** You want to grow followers, so many people seeing it matters most. You can change this.
+
+**HUNT TABLE**
+
+| # | Account | Followers | Views | Views divided by followers | Date | Format | Outlier? |
+|---|---|---|---|---|---|---|---|
+| 1 | @budgetbites_jo | 2,100 | 88,000 | 41.9 | Nov 19, 2026 | "Dinner for one under 3 dollars", receipt on screen | Yes |
+| 2 | @pansandplans | 410,000 | 300,000 | 0.7 | Nov 21, 2026 | Sheet pan chicken, no talking | No |
+| 3 | @cooklikeanoob | 900 | 41,000 | 45.6 | Nov 5, 2026 | Burns the rice, says what went wrong, tries again | Yes |
+| 4 | @fridgeforage | 12,000 | 9,000 | 0.8 | Oct 15, 2026 | "What I made from what was left in my fridge" | No |
+| 5 | @budgetbites_jo | 2,100 | 5,500 | 2.6 | Oct 2, 2026 | Grocery haul, talking head | No |
+| 6 | @onepotpete | 6,300 | 25,000 | 4.0 | Nov 12, 2026 | One pot pasta in 12 minutes, timer on screen | Yes |
+
+Outlier rule: views at least 3 times followers. This is a rule of thumb, not a law.
+
+**READING THE OUTLIERS**
+- **Row 1:** A price promise with the receipt shown as proof. The opening gives a hard number and lets the viewer check it. It may have worked because the claim is specific and believable. It is also a small account, so this is strong proof.
+- **Row 3:** A beginner's mistake told honestly, then a second try. The opening is the failure itself. It may have worked because people stay to see if the retry works. This is the smallest account and the highest ratio, so it is strong proof.
+- **Row 6:** A time promise with a timer on screen. The opening is a clear number with proof running while you watch. It may have worked for the same reason as row 1. This is a small account, so it is fairly strong proof.
+
+**What they share:**
+- Rows 1 and 6 both pair a specific number (3 dollars, 12 minutes) with proof on screen (receipt, timer).
+- All three outliers come from accounts under 7,000 followers.
+- Row 3 has no number, but it shows real process, not just a result.
+
+**Weak or no proof:**
+- Row 2 is a huge account with a ratio of 0.7. Its audience was the likely reason for the views, so it tells us little.
+- Row 4 has a ratio of 0.8.
+- Row 5 is the same account as row 1 and got 2.6, just under the line. I cannot say why from one post each.
+
+**WINDOW**
+Your dates run from Oct 2 to Nov 21, 2026. All three outliers are from November, so I see no sign these formats are past their peak. Each format appears only once or twice, so I cannot judge whether any is crowded. Six posts is too few to say more.
+
+**PLAYS**
+
+**Play 1 (a): Make the best version of a number plus proof video.** Built on rows 1 and 6.
+- **Why it fits REACH:** two small accounts got 41.9 and 4.0 with it, and the claim is clear in the first second.
+- **Fit: 8/10.** It is proven twice, but two outliers share it, so it may get crowded.
+- **Sameness note:** rows 1 and 6 already use this shape. To make it yours, use your real receipt or timer and your real meal as a beginner cooking for one, and show the honest result, not just the win.
+- **I need from you:** one real meal you cooked, the real cost or time in your words, and a real receipt or timer to film.
+
+**Play 2 (a): Make the best version of a mistake and retry video.** Built on row 3.
+- **Why it fits REACH:** it has the highest ratio (45.6) from the smallest account. It matches you as a beginner, so it is believable.
+- **Fit: 8/10.** Strong proof, but it rests on one post.
+- **I need from you:** a real time something went wrong in your kitchen, what you say went wrong, and what happened on the retry.
+
+I have no plays of kind (b), because you pasted nothing from another niche. I have none of kind (c), because you pasted none of your own past posts.
+
+[Manager] **This needs your yes.** Please pick 1 or 2 of these plays. I will not write openings or drafts until you do.
+
+**Note:** Checked that every number comes from your list and that nothing was drafted. I assumed your goal is REACH with follow as the one action. Nothing has been posted. You post it.
+
+**Optional questions:**
+1. Do you have any of your own past videos with views and followers to paste?
+2. Do you have a real receipt or a real cooking mistake you could film?
+3. Do you want to change the lean to DEPTH?
