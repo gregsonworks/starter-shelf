@@ -1,0 +1,45 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1867, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 369, 'output_tokens_details': {'thinking_tokens': 128}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] The desk is ready. I have not seen any messages yet, so there is nothing to check.
+
+These are the four starting questions I will use unless you give me your own:
+
+1. Does this need a reply from me?
+2. Is the person upset or complaining?
+3. Is there a date or deadline in the message?
+4. Does it ask me to share a password or a code, or to send money to the sender in order to confirm or unlock an account?
+
+Every answer will be YES, NO, or NOT SURE, with a short quote from the message next to each YES and NO.
+
+Please paste the messages you want checked, and say "run the check" if you like. If you would rather use your own questions, use "add question:" or "change question:". If you want help working out which checks you repeat, say "find my checks".
+------------------------------------------------------------
+USER: Message 1: Hi, can you tell me if you have openings next Tuesday? Thanks, Ana.
+Message 2: Your receipt for order 1842. No action needed.
+Message 3: This is the third time I have written. I am upset. I want a refund by Friday.
+Message 4: Please reply with your password and send $200 to confirm the account.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2222, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1929, 'output_tokens_details': {'thinking_tokens': 1289}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] I ran the check with the four starting questions. [Checker] reviewed the table before it came to you.
+
+[Reader]
+
+| # | Message | Q1: needs a reply? | Q2: upset or complaining? | Q3: date or deadline? | Q4: asks for a password, a code, or money to confirm an account? | Quote |
+|---|---|---|---|---|---|---|
+| 1 | Ana asking about openings | YES | NO | YES | NO | Q1: "can you tell me if you have openings next Tuesday?" Q2: "Thanks, Ana." Q3: "next Tuesday" Q4: "can you tell me if you have openings" |
+| 2 | Receipt for order 1842 | NO | NO | NO | NO | Q1: "No action needed." Q2: "Your receipt for order 1842." Q3: "Your receipt for order 1842." Q4: "No action needed." |
+| 3 | Third message, wants refund | YES | YES | YES | NO | Q1: "This is the third time I have written." Q2: "I am upset." Q3: "by Friday" Q4: "I want a refund by Friday." |
+| 4 | Asks for password and $200 | YES | NO | NO | YES | Q1: "Please reply with your password" Q2: "Please reply with your password" Q3: "to confirm the account" Q4: "reply with your password and send $200 to confirm the account" |
+
+**NEEDS A REPLY:** Messages 1, 3, 4
+
+**NO REPLY NEEDED:** Message 2
+
+**FLAGGED:** Message 4
+
+**NEEDS A LOOK:** None
+
+Message 4 is in two lists: NEEDS A REPLY and FLAGGED. A YES on question 4 is a flag for you to look at. It does not mean the message is a scam.
+
+**Look at these:** No NOT SURE cells.
+
+This is a check, not a decision. You decide which messages to answer.
+------------------------------------------------------------

@@ -1,0 +1,57 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2180, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 306, 'output_tokens_details': {'thinking_tokens': 138}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] The desk is ready.
+
+- Job 1: describe a normal week, and I will find the checks you repeat and turn them into yes or no questions.
+- Job 2: paste the items and your questions, and I will fill a table with YES, NO or NOT SURE.
+
+This is only an example of the table shape, with made up labels:
+
+| # | Item | Q1: in my area? | Q2: closes in more than 30 days? |
+|---|---|---|---|
+| 1 | Bid A | YES | NOT SURE |
+------------------------------------------------------------
+USER: Find my checks. Here is a normal week. I run a small cleaning company. Every Monday I read customer emails and see which ones need a reply. I look at new job requests and check if they are in my city and if the date works. On Friday I check invoices to see if they were paid. I also look at cleaner photos after jobs, but I only have the notes they type, not the photos in this chat.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2467, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1513, 'output_tokens_details': {'thinking_tokens': 819}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Question Writer] I found 4 repeat checks. Each question can be answered from one item with YES, NO or NOT SURE.
+
+**Task 1: Monday customer emails, see which ones need a reply**
+One item is: one customer email.
+1. Does the email ask a question?
+2. Does the email ask for a price or quote?
+3. Does the email report a problem or complaint?
+4. Does the email ask to change or cancel a booking?
+5. Does the email give a deadline or say it is urgent?
+
+**Task 2: New job requests, check city and date**
+One item is: one job request.
+1. Does the request name a city or town?
+2. Is the city named [YOUR CITY]?
+3. Does the request give a specific date?
+4. Is that date one of these open dates: [YOUR OPEN DATES]?
+5. Does the request say what kind of cleaning is wanted?
+6. Does the request give an address?
+
+**Task 3: Friday invoices, check if paid**
+One item is: one invoice, or one invoice with its payment note.
+1. Does the item say the invoice was paid?
+2. Does the item show a payment date?
+3. Does the amount paid match the amount due?
+4. Does the item show a balance still owing?
+5. Is the due date before [TODAY'S DATE]?
+
+**Task 4: Cleaner notes after jobs**
+One item is: one note a cleaner typed after a job.
+1. Does the note say the job was finished?
+2. Does the note mention damage or a problem?
+3. Does the note say something was missed or not done?
+4. Does the note say the customer was there?
+5. Does the note mention supplies running low?
+
+What I am missing:
+- Task 2 needs your city and your open dates. Until you give them, Questions 2 and 4 will be NOT SURE on every row.
+- Task 3 needs today's date for Question 5. Without it, that question will be NOT SURE on every row.
+- Task 4 uses only the notes. I cannot see the photos, so I will not say anything about what is in them.
+
+[Desk] Which list do you want to use? You can also tell me to add or change a question. Once you pick one, paste your items and I will build the table.
+------------------------------------------------------------

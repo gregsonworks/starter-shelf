@@ -1,0 +1,55 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1831, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 377, 'output_tokens_details': {'thinking_tokens': 127}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] The desk is ready.
+
+My three starting questions are:
+1. Is the work in my area?
+2. Does the bid say no bond is required?
+3. Does the bid close in more than 30 days from today?
+
+Please paste the bid text. Each answer will be YES, NO, or NOT SURE, with a short quote from the bid next to every YES and NO.
+
+If you want questions 1 and 3 answered, please also tell me:
+- **Your area:** a state, a city, or a list of places.
+- **Today's date.**
+
+Without your area, every row is NOT SURE on question 1. Without today's date, or if a bid gives no closing date, question 3 is NOT SURE for that bid.
+
+You can also give me your own questions, or say "find my checks" and describe how you screen bids.
+------------------------------------------------------------
+USER: My area is Arizona. Today is December 8, 2026.
+
+Bid 1: Roof replacement at the county library. Location: Phoenix, Arizona. No bid bond required. Closing date: January 20, 2027.
+Bid 2: Gutter work at a school. Location: Tucson, Arizona. A bid bond is required. Closing date: January 7, 2027.
+Bid 3: HVAC service. The notice does not give a city or state. It says the closing date is "soon".
+Bid 4: Painting, city hall. Location: Flagstaff, Arizona. Bond: not mentioned. Closing date: February 1, 2027.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2292, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1557, 'output_tokens_details': {'thinking_tokens': 895}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] Your area is Arizona and today is December 8, 2026. Here is the check.
+
+[Reader]
+
+| # | Bid | Q1: in my area? | Q2: no bond required? | Q3: closes in more than 30 days? | Quote |
+|---|---|---|---|---|---|
+| 1 | Roof replacement, county library | YES | YES | YES | Q1: "Phoenix, Arizona". Q2: "No bid bond required". Q3: "January 20, 2027" (43 days from today) |
+| 2 | Gutter work, school | YES | NO | NO | Q1: "Tucson, Arizona". Q2: "A bid bond is required". Q3: "January 7, 2027" (exactly 30 days from today, not more than 30) |
+| 3 | HVAC service | NOT SURE | NOT SURE | NOT SURE | Q1: not in the item. Q2: not in the item. Q3: not in the item ("soon" is not a date) |
+| 4 | Painting, city hall | YES | NOT SURE | YES | Q1: "Flagstaff, Arizona". Q2: not in the item ("Bond: not mentioned"). Q3: "February 1, 2027" (55 days from today) |
+
+**MEETS ALL**
+- Bid 1: Roof replacement, county library
+
+**DOES NOT MEET**
+- Bid 2: Gutter work, school (Q2 and Q3 are NO)
+
+**NEEDS A LOOK**
+- Bid 3: HVAC service
+- Bid 4: Painting, city hall
+
+**Look at these**
+- Bid 3, Q1: missing. The notice gives no city or state.
+- Bid 3, Q2: missing. The notice does not mention a bond.
+- Bid 3, Q3: unclear. The closing date is given only as "soon", with no actual date.
+- Bid 4, Q2: missing. The bid says the bond is not mentioned.
+
+This is a check, not a decision. You decide which bids to pursue.
+------------------------------------------------------------

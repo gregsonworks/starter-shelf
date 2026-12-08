@@ -1,0 +1,46 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1626, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 344, 'output_tokens_details': {'thinking_tokens': 105}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] The desk is ready. I have not been given any return requests yet, so there is nothing to check.
+
+My three starting questions, which I'll use unless you give me your own:
+1. Does the customer say the tag is still attached?
+2. Does the customer say the item was not worn or used?
+3. Does the customer say it is the right item?
+
+Every answer will be YES, NO, or NOT SURE, with a short quote from the request beside each YES and NO. If a request doesn't say, the answer is NOT SURE.
+
+Please paste the return requests when you're ready, and I'll run the check. If you'd rather start with your own questions, use "add question: ..." or "change question: ...". If you describe how you handle returns, I can also "find my checks" for you.
+------------------------------------------------------------
+USER: Request 1: I am returning the blue jacket. The tag is still attached. I did not wear it. It is the right item.
+Request 2: Returning shoes. I wore them twice. Tag is gone.
+Request 3: I want to return this. I attached a photo. (no photo is attached in this chat, and the message does not mention a tag, wear, or whether it is the right item)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1985, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1009, 'output_tokens_details': {'thinking_tokens': 513}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+[Desk] Here is the check for your 3 requests, using the three starting questions.
+
+[Reader]
+
+| # | Request | Q1: tag still attached? | Q2: not worn or used? | Q3: right item? | Quote |
+|---|---|---|---|---|---|
+| 1 | Blue jacket | YES | YES | YES | Q1: "The tag is still attached." Q2: "I did not wear it." Q3: "It is the right item." |
+| 2 | Shoes | NO | NO | NOT SURE | Q1: "Tag is gone." Q2: "I wore them twice." Q3: not in the item |
+| 3 | Unnamed item, says a photo was attached | NOT SURE | NOT SURE | NOT SURE | not in the item |
+
+Request 3 says a photo was attached, but I cannot see any photo in this chat, so I did not use it.
+
+**MEETS ALL**
+- Request 1
+
+**DOES NOT MEET**
+- Request 2
+
+**NEEDS A LOOK**
+- Request 3
+
+**Look at these**
+- Request 2, Q3 (right item?): the customer does not say whether it is the right item.
+- Request 3, Q1 (tag still attached?): the message does not mention a tag.
+- Request 3, Q2 (not worn or used?): the message does not mention wear or use.
+- Request 3, Q3 (right item?): the message does not say whether it is the right item, and I cannot see the photo.
+
+This is a check, not a decision. You decide which returns to refund.
+------------------------------------------------------------
