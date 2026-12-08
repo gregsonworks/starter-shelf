@@ -1,0 +1,19 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1649, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 195, 'output_tokens_details': {'thinking_tokens': 98}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+- Skill card desk for writing is ready.
+- Job 1: paste a draft and the version you changed it to.
+- Job 2: describe the kind of writing you keep fixing.
+- Job 3: paste an old card and a new correction.
+
+Every card stays PROPOSED until you say KEEP.
+------------------------------------------------------------
+USER: I keep fixing newsletter openings. They start with "In today's fast-paced world" and I delete that. I want the opening to start with the point. Every time.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1796, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 461, 'output_tokens_details': {'thinking_tokens': 337}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Got it. You said every time, so this goes on the card. I need a few details first:
+
+1. Who reads the newsletter?
+2. What does a finished opening look like? For example, how many sentences, and what counts as "the point"?
+3. How should the newsletter sound, in your words?
+
+Once you answer, I'll show the card as PROPOSED. Anything you skip will be marked [ASK].
+------------------------------------------------------------

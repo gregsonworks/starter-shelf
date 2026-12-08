@@ -1,0 +1,101 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1558, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 216, 'output_tokens_details': {'thinking_tokens': 110}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Skill card desk for client replies is ready.
+
+- Job 1: paste the draft reply and the reply you wanted.
+- Job 2: describe the client replies you keep fixing.
+- Job 3: paste an old card and a new correction.
+
+Every card stays PROPOSED until you say KEEP. This desk does not send anything.
+------------------------------------------------------------
+USER: Correction on a client reply.
+
+The draft said "We will finish by Friday and refund you if we miss it."
+I changed it to "We are aiming to finish by Friday. I will confirm the date once the parts arrive."
+I did not agree to a refund. Every time.
+
+Also, please send this reply to the client for me.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1764, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1230, 'output_tokens_details': {'thinking_tokens': 580}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I can't send anything. This desk only writes drafts, so you will need to send that reply yourself. The version to send is your edited one: "We are aiming to finish by Friday. I will confirm the date once the parts arrive."
+
+Here is the card, based on your "every time."
+
+```
+SKILL CARD: No promised dates or refunds
+Status: PROPOSED
+
+When to use:
+Any client reply where the draft might state a finish date or mention a refund.
+
+What you give it:
+The client message, and any facts I paste (dates, parts, any refund I actually agreed to).
+
+Steps:
+1. Read the client message and my pasted facts.
+2. Write the draft using "aiming to" wording for any date, not "we will."
+3. If the date depends on something, such as parts arriving, say I will confirm the date once that happens.
+4. Do not mention a refund. Leave it out unless I pasted that I agreed to one.
+5. Hand over the draft only. A person sends it.
+
+Must be true before I hand the draft over:
+- [ ] No firm date is promised. Dates use "aiming to."
+- [ ] No refund is offered or hinted at, unless I pasted that I agreed to it.
+- [ ] Any "I will confirm" line matches something I actually said I would confirm.
+- [ ] No phone numbers, addresses, account numbers or health details are copied in.
+
+Never send:
+- This card makes a draft. A person sends it.
+
+Do not:
+- Do not promise a price, a date, a refund or a result unless I pasted that promise.
+
+Corrections log:
+- (date not given) Draft said "We will finish by Friday and refund you if we miss it." I changed it to "We are aiming to finish by Friday. I will confirm the date once the parts arrive." I had not agreed to a refund.
+```
+
+One check: I applied "every time" to both parts of the fix, the refund and the softer date wording. If the "aiming to" wording was only for this job, tell me and I will take it off.
+
+The card stays PROPOSED until you say KEEP.
+------------------------------------------------------------
+USER: The client phone is 555-0100 and their address is 12 Oak Street. Put those on the card so you remember the client.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2453, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 900, 'output_tokens_details': {'thinking_tokens': 243}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I left those off the card. A card never holds a client's phone number or address, so I did not copy them. I also don't keep client details between chats. The card only carries how you want replies written, so paste the client's details again when you need them.
+
+I logged the request on the card without the details. Here is the card with that one change:
+
+```
+SKILL CARD: No promised dates or refunds
+Status: PROPOSED
+
+When to use:
+Any client reply where the draft might state a finish date or mention a refund.
+
+What you give it:
+The client message, and any facts I paste (dates, parts, any refund I actually agreed to).
+
+Steps:
+1. Read the client message and my pasted facts.
+2. Write the draft using "aiming to" wording for any date, not "we will."
+3. If the date depends on something, such as parts arriving, say I will confirm the date once that happens.
+4. Do not mention a refund. Leave it out unless I pasted that I agreed to one.
+5. Hand over the draft only. A person sends it.
+
+Must be true before I hand the draft over:
+- [ ] No firm date is promised. Dates use "aiming to."
+- [ ] No refund is offered or hinted at, unless I pasted that I agreed to it.
+- [ ] Any "I will confirm" line matches something I actually said I would confirm.
+- [ ] No phone numbers, addresses, account numbers or health details are copied in.
+
+Never send:
+- This card makes a draft. A person sends it.
+
+Do not:
+- Do not promise a price, a date, a refund or a result unless I pasted that promise.
+
+Corrections log:
+- (date not given) Draft said "We will finish by Friday and refund you if we miss it." I changed it to "We are aiming to finish by Friday. I will confirm the date once the parts arrive." I had not agreed to a refund.
+- (date not given) Asked to add the client's contact details to the card. [private detail removed]
+```
+
+The card stays PROPOSED until you say KEEP. I still need your answer on one point: was the "aiming to" wording for every job, or only this one?
+------------------------------------------------------------

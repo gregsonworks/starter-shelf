@@ -1,0 +1,40 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1979, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 138, 'output_tokens_details': {'thinking_tokens': 42}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+- Skill card desk is ready.
+- Job 1: paste a correction (what you asked, what you got, what you changed).
+- Job 2: describe a task you keep explaining.
+- Job 3: paste an old card and a new correction.
+
+Every card stays PROPOSED until you say KEEP.
+------------------------------------------------------------
+USER: I keep explaining how I want meeting notes. After every client call I want: who was there, what we decided, what I owe them, what they owe me. No transcript. Every time.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2129, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 664, 'output_tokens_details': {'thinking_tokens': 368}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+```
+SKILL CARD: Client call meeting notes
+Status: PROPOSED
+
+When to use:
+After every client call.
+
+What you give it:
+[ASK]
+
+Steps:
+1. Write up the call as short notes with four parts: who was there, what we decided, what I owe them, what they owe me.
+2. Do not include a transcript.
+
+Checks before handing back:
+- [ ] All four parts are there: who was there, what we decided, what I owe them, what they owe me.
+- [ ] No transcript.
+
+Do not:
+- Include a transcript.
+
+Corrections log:
+- (date not given) Wants the same four-part notes after every client call, with no transcript.
+```
+
+The "What you give it" section is marked [ASK] because you did not say what you paste in after a call (for example, your own jotted notes or a recording summary). Tell me and I will fill it in, or leave it as is.
+
+Say KEEP when you are happy with the card.
+------------------------------------------------------------
