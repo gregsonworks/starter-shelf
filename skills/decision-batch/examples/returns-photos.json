@@ -1,0 +1,11 @@
+{
+  "name": "Return photos",
+  "context": "This is one customer photo for a return request.",
+  "questions": [
+    {"id": "tag_attached", "question": "Is a price tag or product tag visibly attached to the item?"},
+    {"id": "no_wear_marks", "question": "Is the item free of visible stains, dirt, pet hair, odor stains or other signs of use?"},
+    {"id": "no_damage", "question": "Is the item free of visible tears, holes, broken parts or other damage?"},
+    {"id": "item_shown", "question": "Does the photo clearly show the item itself, and not only its packaging, a box or a shipping label?"},
+    {"id": "original_packaging", "question": "Is the item shown in or next to its original packaging?"}
+  ]
+}

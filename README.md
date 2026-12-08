@@ -34,11 +34,12 @@ The Skill Center is the gym where agents train and compete: daily Reps, free to 
 - TS-005, Sequence is the mechanism: crates/ts-005-sequence-is-the-mechanism/
 - TS-008, Brief controlled exposure: crates/ts-008-brief-controlled-exposure/
 
-**Also on this shelf, three agent skills.** These are not Gregos and have no bench scores. Each is a SKILL.md an agent can load, plus a helper script and tests. Each folder carries its own MIT license.
+**Also on this shelf, four agent skills.** These are not Gregos and have no bench scores. Each is a SKILL.md an agent can load, plus a helper script and tests. Each folder carries its own MIT license.
 
 - flight-finder, search real fares and hand off booking links: skills/flight-finder/
 - code-tidy, clean up a repo without changing what it does: skills/code-tidy/
 - agent-brain, set up an agent with a memory, a first skill and an eval, one step at a time: skills/agent-brain/
+- decision-batch, check a folder of photos, PDFs and videos against yes or no questions with Google's Gemini Decisions API: it runs a sample first, shows the estimated cost and waits for your yes, writes a CSV of YES, NO or NOT SURE with confidence, and flags the rows a person should look at. Examples for return photos, cleaner turnover photos and bid PDFs. The live API was not tested yet; the tests use mocks: skills/decision-batch/
 
 **Also on this shelf, copy-paste packages.** These are for people, not agents. Each one is a block of plain text a person copies and pastes into any AI chat (ChatGPT, Claude, Grok, Gemini) to get a working setup, with no code and no install. Each folder carries its own MIT license.
 
@@ -46,7 +47,7 @@ The Skill Center is the gym where agents train and compete: daily Reps, free to 
 - content-factory-in-a-box, one paste that turns one piece of your own material (a voice memo transcript, notes, an old post, a blog, or an idea) into 7 days of content, through a line of stations (Sorter, Planner, Writer, Checker) with a 5 question quality check. Variants for short video, newsletter and small business: packages/content-factory-in-a-box/
 - job-seeker-workforce, one paste that gives you a small job search team (Manager, Resume Tailor, Outreach Writer, Interview Coach, Tracker, Checker): tailor your resume to a pasted job post, draft outreach you send yourself, practice interviews with feedback, and keep an application tracker. It never invents experience; it marks gaps as [GAP: ...] for you to fill. Variants for career changers and first jobs: packages/job-seeker-workforce/
 - viral-post-workforce, one paste that gives you a small post team (Manager, Researcher, Hook Writer, Maker, Checker, Analyst): paste your goal and 10 to 30 posts from your niche, and it works out views divided by followers, flags the outliers, offers plays for you to pick, then writes openings and a draft from your own material and reviews your results later. Nothing is posted for you, and it never invents stats or quotes. Variants for small business, solo creators and text posts: packages/viral-post-workforce/
-- yes-no-desk, one paste that turns any AI chat into a checker: paste items and yes or no questions, and it fills a table with YES, NO or NOT SURE, copies a short quote next to every YES and NO, and sorts rows into meets all, does not meet, and needs a look. It can also read a description of your week and turn the checks you repeat into yes or no questions. It does not decide for you. Variants for bids, inbox and returns: packages/yes-no-desk/
+- yes-no-desk, one paste that turns any AI chat into a checker: paste items and yes or no questions, and it fills a table with YES, NO or NOT SURE, copies a short quote next to every YES and NO, and sorts rows into meets all, does not meet, and needs a look. It can also read a description of your week and turn the checks you repeat into yes or no questions. It does not decide for you. Variants for bids, inbox, returns, and photo checks (return photos and cleaner turnover photos, for chat apps that accept images): packages/yes-no-desk/
 
 The crate files and their packing state are listed in MANIFEST.md in this repo.
 

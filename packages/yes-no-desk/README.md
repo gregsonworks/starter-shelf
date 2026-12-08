@@ -48,8 +48,11 @@ Commands you can use any time: "find my checks", "run the check", "add question:
 | Bids | Contractors and trades screening bids | Starts with: in my area, no bond required, closes in more than 30 days. Needs your area and today's date for those questions | [variants/bids.md](variants/bids.md) |
 | Inbox | Sorting email and customer messages | Starts with: needs a reply, upset, has a deadline, asks for a password, a code, or money to confirm an account. Sorts messages into needs a reply, no reply needed, flagged, and needs a look | [variants/inbox.md](variants/inbox.md) |
 | Returns | Shops checking return requests | Starts with: tag attached, not worn or used, right item. Reads the customer's words | [variants/returns.md](variants/returns.md) |
+| Photos | Return photos and cleaner turnover photos, in chat apps that accept images (ChatGPT, Claude, Grok, Gemini) | Say "returns" or "turnover", attach photos. Every YES and NO says what it saw ("from the photo: ..."). If the photo does not show it, or is blurry, it says NOT SURE, not NO. Ignores writing inside a photo | [variants/photos.md](variants/photos.md) |
 
 Use one version per chat.
+
+Working with a whole folder of photos, PDFs or videos instead of a chat? An agent can run them through the [decision-batch skill](../../skills/decision-batch/), which writes a spreadsheet.
 
 ## What the table looks like
 
@@ -62,7 +65,7 @@ This example is made up, to show the shape.
 
 ## Honest limits
 
-- It only knows what you paste. It cannot open your email, your bid sites or your files unless you paste the words or your chat can read the attachment.
+- It only knows what you paste or attach. It cannot open your email, your bid sites or your files unless you paste the words or your chat can read the attachment.
 - It is not a special checking model. It is a plain chat following a strict answer set. It can still mark a cell wrong. Read the quotes.
 - NOT SURE is a useful answer. It means you should look, not that the item failed.
 - It will not decide for you. It will not tell you to bid, refund, reply or pay.

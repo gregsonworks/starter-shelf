@@ -1,0 +1,12 @@
+{
+  "name": "Bid PDFs",
+  "context": "This is one bid notice. Today's date is {today}.",
+  "questions": [
+    {"id": "in_my_state", "question": "Is the work location in {state}?"},
+    {"id": "no_bond_required", "question": "Does the notice say that no bid bond or performance bond is required?",
+     "yes_means": "The notice clearly says no bond is required.",
+     "no_means": "A bond is required, or the notice does not say."},
+    {"id": "closes_after_30_days", "question": "Does the notice give a closing or due date that is later than {cutoff_30d}?"},
+    {"id": "is_roofing", "question": "Is the main work roofing, roof repair or roof replacement?"}
+  ]
+}

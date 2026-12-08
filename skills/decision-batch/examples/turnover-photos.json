@@ -1,0 +1,11 @@
+{
+  "name": "Cleaner turnover photos",
+  "context": "This is one photo a cleaner took after cleaning a short term rental.",
+  "questions": [
+    {"id": "bed_made", "question": "Is there a bed in the photo, and is it made with the sheets pulled up and the pillows in place?"},
+    {"id": "towels_out", "question": "Are clean towels visibly set out, folded or hung?"},
+    {"id": "trash_gone", "question": "Is the area free of visible trash, bags, bottles or food waste?"},
+    {"id": "floor_clear", "question": "Is the visible floor free of clutter, stray items and spills?"},
+    {"id": "surfaces_clear", "question": "Are the visible counters and tables clear and tidy?"}
+  ]
+}
