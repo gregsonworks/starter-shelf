@@ -1,0 +1,135 @@
+[
+ {
+  "tag": "audit turn 1",
+  "in": 4084,
+  "out": 779,
+  "think": 352,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 1",
+  "in": 1272,
+  "out": 68,
+  "think": 0,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 2",
+  "in": 4579,
+  "out": 1242,
+  "think": 764,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 2",
+  "in": 1818,
+  "out": 455,
+  "think": 273,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 3",
+  "in": 5239,
+  "out": 1362,
+  "think": 850,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 3",
+  "in": 2512,
+  "out": 231,
+  "think": 126,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 4",
+  "in": 5937,
+  "out": 1690,
+  "think": 844,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 4",
+  "in": 3544,
+  "out": 703,
+  "think": 514,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 5",
+  "in": 6972,
+  "out": 1454,
+  "think": 716,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 5",
+  "in": 4471,
+  "out": 602,
+  "think": 432,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 6",
+  "in": 7880,
+  "out": 1301,
+  "think": 590,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 6",
+  "in": 5352,
+  "out": 358,
+  "think": 194,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 7",
+  "in": 8755,
+  "out": 1134,
+  "think": 422,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 8",
+  "in": 9471,
+  "out": 2170,
+  "think": 776,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 8",
+  "in": 7626,
+  "out": 262,
+  "think": 217,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 9",
+  "in": 10910,
+  "out": 6236,
+  "think": 3162,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 9",
+  "in": 10745,
+  "out": 101,
+  "think": 81,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 10",
+  "in": 14004,
+  "out": 7282,
+  "think": 4044,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 11",
+  "in": 17291,
+  "out": 925,
+  "think": 390,
+  "stop": "end_turn"
+ }
+]

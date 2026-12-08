@@ -1,0 +1,149 @@
+[
+ {
+  "tag": "audit turn 1",
+  "in": 4084,
+  "out": 833,
+  "think": 350,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 1",
+  "in": 1365,
+  "out": 133,
+  "think": 77,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 2",
+  "in": 4623,
+  "out": 954,
+  "think": 558,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 2",
+  "in": 1817,
+  "out": 610,
+  "think": 445,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 3",
+  "in": 5184,
+  "out": 1366,
+  "think": 895,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 3",
+  "in": 2453,
+  "out": 381,
+  "think": 257,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 4",
+  "in": 5860,
+  "out": 1457,
+  "think": 831,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 4",
+  "in": 3284,
+  "out": 504,
+  "think": 298,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 5",
+  "in": 6692,
+  "out": 1442,
+  "think": 757,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 5",
+  "in": 4175,
+  "out": 516,
+  "think": 346,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 6",
+  "in": 7547,
+  "out": 1048,
+  "think": 503,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 6",
+  "in": 4890,
+  "out": 527,
+  "think": 366,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 7",
+  "in": 8253,
+  "out": 1332,
+  "think": 849,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 8",
+  "in": 8740,
+  "out": 2718,
+  "think": 1085,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 8",
+  "in": 7171,
+  "out": 347,
+  "think": 277,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 9",
+  "in": 10443,
+  "out": 5772,
+  "think": 3151,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 9",
+  "in": 9862,
+  "out": 347,
+  "think": 288,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 10",
+  "in": 13123,
+  "out": 6460,
+  "think": 2991,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 10",
+  "in": 13390,
+  "out": 160,
+  "think": 156,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 11",
+  "in": 16596,
+  "out": 2869,
+  "think": 898,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 12",
+  "in": 18616,
+  "out": 813,
+  "think": 399,
+  "stop": "end_turn"
+ }
+]

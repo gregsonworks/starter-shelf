@@ -1,0 +1,142 @@
+[
+ {
+  "tag": "audit turn 1",
+  "in": 3634,
+  "out": 698,
+  "think": 310,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 1",
+  "in": 1346,
+  "out": 259,
+  "think": 94,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 2",
+  "in": 4187,
+  "out": 653,
+  "think": 408,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 2",
+  "in": 1756,
+  "out": 442,
+  "think": 248,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 3",
+  "in": 4626,
+  "out": 969,
+  "think": 628,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 3",
+  "in": 2291,
+  "out": 410,
+  "think": 230,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 4",
+  "in": 5228,
+  "out": 986,
+  "think": 455,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 4",
+  "in": 3083,
+  "out": 616,
+  "think": 435,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 5",
+  "in": 5940,
+  "out": 966,
+  "think": 496,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 5",
+  "in": 3734,
+  "out": 377,
+  "think": 219,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 6",
+  "in": 6568,
+  "out": 1061,
+  "think": 560,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 6",
+  "in": 4393,
+  "out": 353,
+  "think": 185,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 7",
+  "in": 7237,
+  "out": 2670,
+  "think": 1502,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 7",
+  "in": 5729,
+  "out": 132,
+  "think": 79,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 8",
+  "in": 8458,
+  "out": 8711,
+  "think": 5619,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 8",
+  "in": 8874,
+  "out": 63,
+  "think": 60,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 9",
+  "in": 11553,
+  "out": 8568,
+  "think": 4946,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "owner turn 9",
+  "in": 12499,
+  "out": 4,
+  "think": 0,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 10",
+  "in": 15179,
+  "out": 2674,
+  "think": 1630,
+  "stop": "end_turn"
+ },
+ {
+  "tag": "audit turn 11",
+  "in": 16272,
+  "out": 853,
+  "think": 418,
+  "stop": "end_turn"
+ }
+]
