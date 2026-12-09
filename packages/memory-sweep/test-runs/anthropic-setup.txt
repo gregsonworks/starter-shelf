@@ -1,0 +1,15 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and tools are made up for the test. The password is a placeholder.
+
+USER: (the paste block, not repeated here)
+
+AI:
+Memory Sweep desk is ready.
+
+- Paste the memory or notes you want checked.
+- Tell me today's date.
+- For each entry I flag, say keep, update or drop.
+
+Every mark is a suggestion. Nothing changes until you decide.
+
+------------------------------------------------------------
+

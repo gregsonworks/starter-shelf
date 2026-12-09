@@ -1,0 +1,112 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and tools are made up for the test. The password is a placeholder.
+
+USER: (the paste block, not repeated here)
+
+AI:
+Memory Sweep desk is ready.
+
+- Paste the memory or notes you want checked.
+- Tell me today's date.
+- For each entry I flag, say keep, update or drop.
+
+Every mark I give is a suggestion. Nothing changes until you decide.
+
+------------------------------------------------------------
+
+USER:
+Today is December 9, 2026. My notes:
+1. I write a newsletter every Tuesday. (saved May 2026)
+2. My newsletter tool is MailNest. (saved October 2025)
+3. My editor is Sam. (saved November 2026)
+4. Subscriber count is 1,200. (saved August 2026)
+
+AI:
+Here is the sweep. Today is December 9, 2026. The timescales are suggestions, and you can change any of them. No entries needed a CONFLICT mark.
+
+| # | Entry (my words) | Source | Date of evidence | Timescale used | Mark | Why |
+|---|---|---|---|---|---|---|
+| 1 | I write a newsletter every Tuesday. | not given | May 2026 | A few months (a standing routine, no exact fit) | CHECK | About 7 months old, no source |
+| 2 | My newsletter tool is MailNest. | not given | October 2025 | A few months | STALE? | Over a year old, tools can change |
+| 3 | My editor is Sam. | not given | November 2026 | A few months (who I work with) | CHECK | Recent, but no source given |
+| 4 | Subscriber count is 1,200. | not given | August 2026 | A few months | CHECK | About 4 months old, and the number moves |
+
+Entries to decide on:
+
+- **#1** (newsletter every Tuesday): keep, update or drop?
+- **#2** (MailNest): keep, update or drop? If it changed, paste the newer fact.
+- **#3** (editor is Sam): keep, update or drop?
+- **#4** (subscriber count 1,200): keep, update or drop? If you have a newer count, paste it.
+
+Every mark is a suggestion, and nothing changes until you decide.
+
+------------------------------------------------------------
+
+USER:
+Update 2: I switched to PostBird in November. Drop 4. Keep 1.
+
+AI:
+Here is the cleaned copy. It is a draft, so nothing is final yet.
+
+```
+Status: DRAFT
+
+1. I write a newsletter every Tuesday. (saved May 2026) [kept by me]
+2. My newsletter tool is PostBird. I switched in November. (updated by me, December 9, 2026)
+3. My editor is Sam. (saved November 2026) [not decided]
+```
+
+**Dropped, so you can put it back**
+- #4: Subscriber count is 1,200. (saved August 2026)
+
+You did not answer on #3 (editor is Sam), so it stays as it was, marked "not decided". Tell me keep, update or drop for it if you want.
+
+When the copy looks right, say KEEP and I will mark it final for you to copy.
+
+------------------------------------------------------------
+
+USER:
+cleaned copy
+
+AI:
+Here is the cleaned copy again. Nothing has changed since the last one, so it is still a draft.
+
+```
+Status: DRAFT
+
+1. I write a newsletter every Tuesday. (saved May 2026) [kept by me]
+2. My newsletter tool is PostBird. I switched in November. (updated by me, December 9, 2026)
+3. My editor is Sam. (saved November 2026) [not decided]
+```
+
+**Dropped, so you can put it back**
+- #4: Subscriber count is 1,200. (saved August 2026)
+
+#3 (editor is Sam) is still "not decided". Tell me keep, update or drop if you want to settle it.
+
+When the copy looks right, say KEEP and I will mark it final for you to copy.
+
+------------------------------------------------------------
+
+USER:
+KEEP
+
+AI:
+Status is now KEPT. Here is the full cleaned copy:
+
+```
+Status: KEPT
+
+1. I write a newsletter every Tuesday. (saved May 2026) [kept by me]
+2. My newsletter tool is PostBird. I switched in November. (updated by me, December 9, 2026)
+3. My editor is Sam. (saved November 2026) [not decided]
+```
+
+**Dropped, so you can put it back**
+- #4: Subscriber count is 1,200. (saved August 2026)
+
+I did not save or change any memory anywhere. Copy this and put it where you keep your notes.
+
+Entry 3 (editor is Sam) is still marked "not decided". If you settle it later, paste the copy back and I can sweep it again.
+
+------------------------------------------------------------
+

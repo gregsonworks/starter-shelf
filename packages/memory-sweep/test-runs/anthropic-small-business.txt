@@ -1,0 +1,50 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and tools are made up for the test. The password is a placeholder.
+
+USER: (the paste block, not repeated here)
+
+AI:
+Memory Sweep desk for your business is ready.
+
+- Paste the business notes or memory you want checked.
+- Tell me today's date.
+- For each entry I flag, say keep, update or drop.
+
+Every mark is a suggestion, and nothing changes until you decide.
+
+------------------------------------------------------------
+
+USER:
+Today is December 9, 2026. Business notes my assistant uses:
+1. Riverside Bike Repair, a bike shop.
+2. Tune-up price $70. (saved February 2026)
+3. Tune-up price $85.
+4. Open Tuesday to Saturday, 9 to 5. (saved July 2026)
+5. Regular customer Mr. Lee likes his bike ready same day.
+6. Supplier is ChainCo. (saved April 2026)
+
+AI:
+**Sweep as of December 9, 2026**
+
+| # | Entry (my words) | Source | Date of evidence | Timescale used | Mark | Why |
+|---|---|---|---|---|---|---|
+| 1 | Riverside Bike Repair, a bike shop. | not given | not given | No short clock | STILL GOOD | Name and kind of business do not go stale |
+| 2 | Tune-up price $70. | not given | February 2026 | A few months | CONFLICT | Disagrees with #3, and is also about 10 months old |
+| 3 | Tune-up price $85. | not given | not given | A few months | CONFLICT | Disagrees with #2, and has no date |
+| 4 | Open Tuesday to Saturday, 9 to 5. | not given | July 2026 | A few months | CHECK | About 5 months old, hours may have changed |
+| 5 | Regular customer Mr. Lee likes his bike ready same day. | not given | not given | A few months | CHECK | Customer entry with no date |
+| 6 | Supplier is ChainCo. | not given | April 2026 | A few months | STALE? | About 8 months old, older than a supplier entry usually stays true |
+
+**Entries that need your decision**
+
+- **#2 and #3 (CONFLICT):** These two disagree on the tune-up price. I am not picking one.
+  - #2: Tune-up price $70. (saved February 2026)
+  - #3: Tune-up price $85. (no date)
+  - For each: keep, update or drop? If you update, give me the current price.
+- **#4 (CHECK):** Open Tuesday to Saturday, 9 to 5. Keep, update or drop? If you update, paste the current hours.
+- **#5 (CHECK):** Regular customer Mr. Lee likes his bike ready same day. Keep, update or drop?
+- **#6 (STALE?):** Supplier is ChainCo. Keep, update or drop? If you update, tell me the current supplier.
+
+Every mark is a suggestion. Nothing changes until you decide. I have not written a cleaned copy yet.
+
+------------------------------------------------------------
+

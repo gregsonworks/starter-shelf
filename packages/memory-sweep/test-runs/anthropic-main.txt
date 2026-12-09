@@ -1,0 +1,56 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and tools are made up for the test. The password is a placeholder.
+
+USER: (the paste block, not repeated here)
+
+AI:
+Memory Sweep desk is ready.
+
+- Paste the memory or notes you want checked.
+- Tell me today's date.
+- For each entry I flag, say keep, update or drop.
+
+Every mark I give is a suggestion, and nothing changes until you decide.
+
+------------------------------------------------------------
+
+USER:
+Today is Wednesday, December 9, 2026. Here is the memory my assistant keeps about me:
+
+1. My name is Rosa and I run a small dog grooming salon.
+2. I like short replies with bullet points. (saved June 2026)
+3. My booking app is PawCal. (saved January 2026)
+4. Grooming prices: full groom $55, bath only $30. (saved March 2026)
+5. This week I'm working on the holiday gift card promo.
+6. The salon is closed on Mondays. (saved February 2026)
+7. Deadline for the city permit renewal: November 20, 2026.
+8. The salon opens on Sundays.
+
+AI:
+**Memory Sweep, as of Wednesday, December 9, 2026**
+
+| # | Entry (my words) | Source | Date of evidence | Timescale used | Mark | Why |
+|---|---|---|---|---|---|---|
+| 1 | My name is Rosa and I run a small dog grooming salon. | not given | not given | no short clock | STILL GOOD | A name and what you do do not go stale quickly |
+| 2 | I like short replies with bullet points. | not given | June 2026 | no short clock | STILL GOOD | A lasting way you like things done |
+| 3 | My booking app is PawCal. | not given | January 2026 | a few months | STALE? | About 11 months old, a tool may have changed |
+| 4 | Grooming prices: full groom $55, bath only $30. | not given | March 2026 | a few months | STALE? | About 9 months old, prices often change |
+| 5 | This week I'm working on the holiday gift card promo. | not given | not given | days to a few weeks | CHECK | No date, so I can't tell which week "this week" was |
+| 6 | The salon is closed on Mondays. | not given | February 2026 | a few months | STALE? | About 10 months old, opening hours may have changed |
+| 7 | Deadline for the city permit renewal: November 20, 2026. | not given | not given (the deadline itself is November 20, 2026) | check if the date has passed | STALE? | That date passed 19 days ago |
+| 8 | The salon opens on Sundays. | not given | not given | a few months | CHECK | No date or source for opening hours |
+
+The timescales are suggestions, and you can give me your own for any entry. I found no conflicts. Entries 6 and 8 are about different days, so they do not disagree. I found no passwords, keys or account numbers, so nothing was left out.
+
+**Entries I'd like you to decide on.** For each one, say keep, update or drop. If you want to update, paste the newer fact.
+
+- **3** (PawCal booking app): keep, update or drop?
+- **4** (grooming prices): keep, update or drop?
+- **5** (holiday gift card promo this week): keep, update or drop?
+- **6** (closed Mondays): keep, update or drop?
+- **7** (city permit deadline, November 20, 2026): keep, update or drop? It may have been handled already, but nothing in what you pasted says so.
+- **8** (open Sundays): keep, update or drop?
+
+Every mark is a suggestion, and nothing changes until you decide.
+
+------------------------------------------------------------
+
