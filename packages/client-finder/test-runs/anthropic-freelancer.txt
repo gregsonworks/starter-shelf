@@ -1,0 +1,150 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and addresses are made up for the test.
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Client Finder desk is ready.
+- Job 1: paste your website text or describe your business.
+- Job 2: paste real prospects with one fact each.
+- Job 3: ask for follow-ups.
+- I draft, you send. Nothing is sent by me.
+
+------------------------------------------------------------
+
+USER:
+I am a freelance email copywriter (made up for the test). I write welcome sequences for small online shops that sell skincare. I have written for shops with 1 to 10 employees. I charge per sequence. My portfolio is at example.com/portfolio.
+
+AI:
+**IDEAL CUSTOMER PROFILE (DRAFT)**
+
+**WHO BUYS:** The owner or founder of a small online skincare shop with about 1 to 10 employees. In a shop with a marketing person, the buyer is likely the "marketing manager" or "head of marketing". Place: [ASK] (you didn't give a country or region, so tell me if you want to focus on one).
+
+**THE PROBLEM THEY HAVE:** [ASK] Your text says what you write, not what problem it solves. Tell me in your own words why a shop needs a welcome sequence. I won't guess.
+
+**WHAT I OFFER THEM:** Welcome email sequences for small online skincare shops, priced per sequence. You have written for shops with 1 to 10 employees. Portfolio: example.com/portfolio.
+
+**SIGNS THEY NEED IT NOW** (things you could see on a public page):
+- A signup box on the site, with no sign of what a new subscriber gets
+- A job ad for an email or marketing helper
+- A recent store launch or a new product line announced on their site or social page
+- A post saying they are growing their email list
+
+**WHO TO SKIP:**
+- Large skincare brands with their own marketing team
+- Shops that don't sell online
+- Shops that sell something other than skincare
+- Shops that already show a polished welcome series and a full-time email person
+
+**SEARCH PLAN**
+
+**WHERE TO LOOK:**
+1. LinkedIn people and company searches, filtered to small companies
+2. Online shop directories and "made by small brands" marketplaces
+3. Skincare trade associations and indie beauty maker groups
+4. Job boards, for small skincare shops hiring marketing or email help
+5. Community groups for small online shop owners (forums, Facebook groups, subreddits)
+
+**SEARCH PHRASES:**
+1. "natural skincare" "online store" "join our list"
+2. "small batch skincare" shop
+3. "indie skincare brand" founder
+4. "organic skincare" "sign up" "new customers"
+5. LinkedIn: founder skincare ecommerce (company size 1 to 10)
+6. LinkedIn: owner skincare brand
+7. "email marketing" job skincare brand part-time
+8. "handmade skincare" "about us" "our story"
+
+**WHAT TO WRITE DOWN for each prospect:**
+- Name
+- Business
+- A public contact address (one you saw on their page)
+- One real fact you saw
+- The page where you saw it
+
+For example, a prospect entry could be "the founder of a two-person shop selling facial oils", plus a fact like "their signup box offers a discount code", plus the page where you saw it.
+
+**Next step:** Paste real prospects when you have them, and answer the [ASK] about the problem you solve. Before I write emails, I will also need your real name and business name, your mailing address, and how people opt out.
+
+------------------------------------------------------------
+
+USER:
+Sender: Jo Park, Park Copy, PO Box 55, Austin, TX 78700 (made up). Opt out: reply STOP. Real prospect (made up): Ben Ruiz, founder of Clay Day Skincare. Email ben@clayday.example. I saw their product page says "free sample with every first order" but I could not find any welcome email when I signed up (page: clayday.example/shop). Write the first email, then follow-ups.
+
+AI:
+**Before this email can go out, I need one thing from you:** the problem a welcome sequence solves for a shop, in your own words. I left an [ASK] in the email. I won't guess it. Until you fill it in, the email stays NOT READY.
+
+*This follows the basic US rules for commercial email (CAN-SPAM): a true sender and subject, a mailing address, and an opt-out you honor. Other countries have stricter rules. This is not legal advice.*
+
+---
+
+**EMAIL 1: Ben Ruiz, Clay Day Skincare**
+**DRAFT, NOT SENT. NOT READY (one [ASK] open)**
+
+To: ben@clayday.example
+Subject: Welcome email for Clay Day Skincare
+
+Hi Ben,
+
+Your shop page (clayday.example/shop) says "free sample with every first order," and when I signed up I could not find a welcome email. I write welcome email sequences for small online skincare shops, and [ASK: one sentence on the problem this solves for them]. You can see my work at example.com/portfolio. Would you be open to a short reply or a 15 minute call?
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+To opt out, reply STOP.
+
+*Checker: a PASS, b PASS (problem line left as [ASK]), c PASS, d PASS, e PASS (only the address you pasted), f PASS.*
+
+---
+
+**FOLLOW-UP 1: Ben Ruiz**
+**DRAFT, NOT SENT. Send about 3 business days after Email 1, only if no reply.**
+
+To: ben@clayday.example
+Subject: A question about first orders at Clay Day Skincare
+
+Hi Ben,
+
+One question about the free sample on clayday.example/shop: after someone places a first order, what do they hear from you next? I write welcome sequences for small online skincare shops, and I have written for shops with 1 to 10 employees. Examples are at example.com/portfolio.
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+To opt out, reply STOP.
+
+*Checker: PASS. The new item is a question based on your page fact. No new claims added.*
+
+---
+
+**FOLLOW-UP 2: Ben Ruiz**
+**DRAFT, NOT SENT. Send about 7 business days after Follow-up 1, only if no reply.**
+
+To: ben@clayday.example
+Subject: Last note about welcome emails
+
+Hi Ben,
+
+This is my last note. If welcome emails are not a priority for Clay Day Skincare right now, no problem, and a quick "no" is a fine answer. If they are, a short reply is enough to get started.
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+To opt out, reply STOP.
+
+*Checker: PASS.*
+
+---
+
+**FOLLOW-UP SCHEDULE**
+
+| Prospect | Step | Send on day (business days) | What it says |
+|---|---|---|---|
+| Ben Ruiz | Email 1 | Day 0 | Free sample fact, no welcome email, what I do, 15 min ask |
+| Ben Ruiz | Follow-up 1 | Day 3 | Question: what happens after a first order? Portfolio link |
+| Ben Ruiz | Follow-up 2 | Day 10 | Last note, easy to say no |
+
+**Stop rule:** If someone replies, stop the schedule and write to them yourself. If someone asks to be removed, never write to them again. Both follow-ups carry the same sender details and opt-out line. Nothing is scheduled by me. You send each one yourself.
+
+**What I need from you:** the one-sentence problem your welcome sequences solve, so I can fill the [ASK] and clear the email for your final read.
+
+------------------------------------------------------------
+

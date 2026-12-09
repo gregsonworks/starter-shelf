@@ -1,0 +1,48 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and addresses are made up for the test.
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Client Finder desk is ready.
+- Job 1: paste your website text or describe your business.
+- Job 2: paste real prospects with one fact each.
+- Job 3: ask for follow-ups.
+- I draft, you send. Nothing is sent by me.
+
+------------------------------------------------------------
+
+USER:
+check this:
+
+Subject: RE: your overdue invoice!!!
+
+Hi there,
+
+We are the #1 bookkeeping firm in Oregon and we GUARANTEE you will save 50% this month. I saw your restaurant was recently featured in the Oregonian, congrats! Act now, this offer ends tonight!!!
+
+Dana
+
+(I only know their restaurant is a cafe called Salt & Ladle. I have not seen any news about them. My business is North Fork Books, a small bookkeeping team for restaurants.)
+
+AI:
+**Checker result: NOT READY. 5 FIX, 1 PASS.**
+
+| Check | Result | What is wrong and what would change |
+|---|---|---|
+| a. Facts about them | FIX | "Featured in the Oregonian" is not something you saw, so it comes out, along with "congrats." The only real fact is that Salt & Ladle is a cafe. It would also say "cafe," not "restaurant," and I need the page where you saw it. |
+| b. Claims about you | FIX | "#1 bookkeeping firm in Oregon," "guarantee," and "save 50%" have no proof from you, so they all go. The offer "ends tonight" is not an offer you gave me, so it goes too. What stays: North Fork Books is a small bookkeeping team for restaurants. |
+| c. Subject line | FIX | "RE:" pretends a past conversation, and "overdue invoice" is false and meant to scare. The subject would be plain and true, such as a short line about bookkeeping for cafes. |
+| d. Sender details | FIX | It is signed only "Dana." It needs your full name, North Fork Books, your mailing address, and an opt-out line. |
+| e. Email address | PASS | No address was guessed. I still need a public address that you paste. |
+| f. Style rules | FIX | There are three exclamation marks and the word "guarantee" in all caps. "Act now" is pressure language and would be removed. No dashes were found. |
+
+**To rewrite this, say "rewrite" and send me:**
+1. The page where you saw that Salt & Ladle is a cafe (and any other real fact, if you have one).
+2. The contact's name, if you know it, and the public email address.
+3. Your full name, your mailing address (street or PO box), and how people opt out.
+4. What North Fork Books actually offers, in your words. For example, what tasks you handle for restaurants. I will not add anything beyond that.
+
+I have not changed your draft yet.
+
+------------------------------------------------------------
+

@@ -1,0 +1,153 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and addresses are made up for the test.
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Client Finder desk is ready.
+- Job 1: paste your website text or describe your business.
+- Job 2: paste real prospects with one fact each.
+- Job 3: ask for follow-ups.
+- I draft, you send. Nothing is sent by me.
+
+------------------------------------------------------------
+
+USER:
+I am a freelance email copywriter (made up for the test). I write welcome sequences for small online shops that sell skincare. I have written for shops with 1 to 10 employees. I charge per sequence. My portfolio is at example.com/portfolio.
+
+AI:
+Your text is enough to build a profile. Here is the draft.
+
+## IDEAL CUSTOMER PROFILE
+
+**WHO BUYS:** Small online shops that sell skincare, about 1 to 10 employees. The buyer is usually the founder or owner. In a shop near the top of that size range, it may be an ecommerce manager or a marketing lead.
+
+**THE PROBLEM THEY HAVE:** [ASK] Your text does not say what problem you solve. My guess is that new subscribers get no welcome emails, or only one generic email, and the shop owner has no time to write a proper sequence. Tell me if that is right, or give me your own words.
+
+**WHAT I OFFER THEM:** Welcome email sequences for small online skincare shops, priced per sequence. You have written for shops with 1 to 10 employees. Your portfolio is at example.com/portfolio.
+
+**SIGNS THEY NEED IT NOW** (things you could see on a public page):
+- The site asks visitors to join an email list, for example with a pop-up or footer form, so a welcome sequence would have something to attach to.
+- A recent launch post, a new product page or an "opening soon" notice.
+- A job ad or freelance post for email or marketing help.
+- If you sign up with your own address, you could see that the welcome email is one plain message or nothing at all. Only note that if you actually see it.
+- A post where the owner says they are doing everything themselves.
+
+**WHO TO SKIP:**
+- Large skincare brands with an in-house email team or an agency.
+- Shops that do not sell online.
+- Shops with no email signup at all (unless they are brand new and you have a real reason to write).
+- Businesses that are not skincare, since your samples are in this niche.
+- Shops whose public contact address is a general form with no email you can use.
+
+## SEARCH PLAN
+
+**WHERE TO LOOK (5 types of places):**
+1. Google and Google Maps searches for small skincare brands and shops.
+2. LinkedIn searches for the founder or owner role.
+3. Instagram and other social profiles of small skincare brands, where the bio links to a shop.
+4. Online shop directories and marketplaces for handmade or natural skincare, such as listings by shop platform or craft marketplace.
+5. Job boards and freelance boards, where small skincare shops post for email or marketing help.
+
+**ROLES TO SEARCH FOR:** founder or owner of a small online skincare shop. In slightly bigger shops: ecommerce manager, marketing manager, email marketing manager.
+
+**8 SEARCH PHRASES:**
+1. small batch skincare shop
+2. independent skincare brand online store
+3. natural skincare brand "join our email list"
+4. handmade skincare "free shipping" small business
+5. LinkedIn: founder skincare brand
+6. LinkedIn: owner ecommerce skincare
+7. Job board: email marketing skincare contract
+8. Maps: handmade skincare, plus your city or region
+
+**WHAT TO WRITE DOWN for each prospect:**
+- Name
+- Business
+- A public contact address
+- One real fact you saw (for example, "a post announcing a new serum" or "a footer signup form offering a first order discount")
+- The page where you saw it
+
+An entry might look like this: a skincare shop with a team of three, and a launch post on its home page. Please do not send me a name until you have actually found one.
+
+## NEXT STEP
+
+Paste your real prospects when you have them. Before I write emails, I will also need:
+- Your real name and business name
+- Your mailing address (street address or PO box)
+- How someone opts out (for example, "reply STOP")
+
+------------------------------------------------------------
+
+USER:
+Sender: Jo Park, Park Copy, PO Box 55, Austin, TX 78700 (made up). Opt out: reply STOP. Real prospect (made up): Ben Ruiz, founder of Clay Day Skincare. Email ben@clayday.example. I saw their product page says "free sample with every first order" but I could not find any welcome email when I signed up (page: clayday.example/shop). Write the first email, then follow-ups.
+
+AI:
+Here are the drafts. Basic US email rules (CAN-SPAM) are a true sender and subject, a mailing address, and an opt-out you honor. Other countries are stricter. This is not legal advice.
+
+## FIRST EMAIL: Ben Ruiz, Clay Day Skincare
+**DRAFT, NOT SENT**
+
+**To:** ben@clayday.example
+**Subject:** Welcome email after signing up at Clay Day Skincare
+
+Hi Ben,
+
+Your shop page says "free sample with every first order," and when I signed up I could not find any welcome email. I write welcome email sequences for small online skincare shops, so new customers hear from the shop right after they join. My portfolio is at example.com/portfolio. Would you be open to a short reply or a 15 minute call to see if it could fit Clay Day?
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+If you do not want emails from me, reply STOP.
+
+*Checker note: PASS. The fact comes from your note about clayday.example/shop. Only the address you pasted is used. "STOP" and "TX" are kept as you gave them.*
+
+I wrote the "what I do" sentence from your text only. You never told me the exact problem you solve, so I did not claim one. If you have your own words for it, give them to me and I will use them.
+
+## FOLLOW-UP 1 (about 3 business days after the first email, if no reply)
+**DRAFT, NOT SENT**
+
+**To:** ben@clayday.example
+**Subject:** A welcome email idea for Clay Day Skincare
+
+Hi Ben,
+
+One idea: a welcome email is a natural place to mention the free sample that comes with a first order on your shop page. I have written welcome sequences for skincare shops with 1 to 10 employees, and I charge per sequence. Would a short reply or a 15 minute call work for you?
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+If you do not want emails from me, reply STOP.
+
+*Checker note: PASS. The new idea builds on the fact you gave me. The business claims come from your text.*
+
+## FOLLOW-UP 2 (about 7 business days after follow-up 1, if still no reply)
+**DRAFT, NOT SENT**
+
+**To:** ben@clayday.example
+**Subject:** Last note about a welcome email
+
+Hi Ben,
+
+This is my last note. If a welcome email is not something you need right now, no reply is needed and I will not write again. If it is, reply and we can set up a short call.
+
+Jo Park
+Park Copy
+PO Box 55, Austin, TX 78700
+If you do not want emails from me, reply STOP.
+
+*Checker note: PASS. No new facts, no pressure, and the subject is true to the content.*
+
+## FOLLOW-UP SCHEDULE
+
+| Prospect | Step | Send on day | What it says |
+|---|---|---|---|
+| Ben Ruiz, Clay Day Skincare | First email | Day 0 | Free sample fact, no welcome email, short ask |
+| Ben Ruiz, Clay Day Skincare | Follow-up 1 | Day 3 (business days) | Idea: mention the free sample in a welcome email |
+| Ben Ruiz, Clay Day Skincare | Follow-up 2 | Day 10 (business days) | Last note, easy to say no |
+
+**Stop rule:** If someone replies, stop the schedule and write to them yourself. If someone asks to be removed, never write to them again. Both follow-ups carry the same sender details and opt-out line.
+
+Nothing is scheduled by me. You send each one yourself.
+
+------------------------------------------------------------
+

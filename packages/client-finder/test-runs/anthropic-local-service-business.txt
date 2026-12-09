@@ -1,0 +1,98 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and addresses are made up for the test.
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Client Finder desk is ready.
+- Job 1: paste your website text or describe your business.
+- Job 2: paste real prospects with one fact each.
+- Job 3: ask for follow-ups.
+- I draft, you send. Nothing is sent by me.
+
+------------------------------------------------------------
+
+USER:
+Here is my business. Made up for the test. I run Cedar Bend Gutter Cleaning, two people with a truck. We clean gutters and do minor roof moss removal. We cover Spokane and Cheney in Washington. We charge a flat price by the size of the building. Most of our work is repeat yearly jobs.
+
+AI:
+# Ideal customer profile: Cedar Bend Gutter Cleaning
+
+**WHO BUYS:** Businesses and organizations in Spokane and Cheney, Washington that look after buildings. Examples: property management companies, apartment and rental owners, landlords with several buildings, HOAs, small offices, churches and schools. Buildings, not private homeowners.
+
+**THE PROBLEM THEY HAVE:** Gutters that need cleaning on a regular schedule, and moss on the roof. A manager with several buildings has to keep finding someone reliable each year.
+
+**WHAT I OFFER THEM:** Gutter cleaning and minor roof moss removal. A flat price by building size. A two-person team with a truck. Most of the work is repeat yearly jobs.
+
+**SIGNS THEY NEED IT NOW (things you could see on a public page):**
+- A property manager or owner lists several buildings in Spokane or Cheney.
+- A maintenance request page or notice that mentions gutters, roofs or moss.
+- Photos of a building with trees close by or visible moss.
+- A job post for maintenance help (they may be short on capacity).
+- An HOA or church newsletter mentioning roof or drainage upkeep.
+
+**WHO TO SKIP:**
+- Private homeowners. I won't draft cold emails to individuals. Property managers and landlords cover many homes at once.
+- Buildings outside Spokane and Cheney.
+- Buyers who need roof repair or replacement, since you do minor moss removal only.
+- Organizations with their own maintenance crew.
+- [ASK] Very tall or very large buildings. Tell me your limit, if you have one, so I can add it here.
+
+# Search plan
+
+**WHERE TO LOOK (5 types of places)**
+1. Google Maps, searching by business type in Spokane and Cheney.
+2. Local business directories for Spokane and Cheney.
+3. The local chamber of commerce member list.
+4. Neighborhood groups and HOA pages for the area.
+5. Property management and landlord association listings for eastern Washington.
+
+**SEARCH PHRASES (type into Google or Maps)**
+1. property management company Spokane WA
+2. apartment complex Spokane WA
+3. property manager Cheney WA
+4. HOA Spokane WA
+5. rental property management Spokane Valley
+6. church Spokane WA
+7. small office building Spokane WA
+8. commercial property maintenance Cheney WA
+
+**WHAT TO WRITE DOWN for each prospect:**
+- Name
+- Business
+- A public contact address (one you saw on their page)
+- One real fact you saw
+- The page where you saw it
+
+Example of an entry type: "a property management company with several apartment buildings listed on its website."
+
+When you have real prospects, paste them here. For emails I will also need your real name, your mailing address (street or PO box), and how people opt out (for example, "reply STOP"). I haven't written any emails yet.
+
+------------------------------------------------------------
+
+USER:
+Sender: Sam Ito, Cedar Bend Gutter Cleaning, 12 Example Road, Spokane, WA 99200 (made up). Opt out: reply STOP. Real prospect (made up): Maria Cole, property manager at Hillview Apartments (3 buildings). Email maria@hillview.example. I saw on their site that residents report water pooling by building C (hillview.example/news). Write the first email only.
+
+AI:
+**DRAFT, NOT SENT**
+**Prospect: Maria Cole, Hillview Apartments**
+
+**To:** maria@hillview.example
+**Subject:** Gutter cleaning for Hillview Apartments
+
+Hello Maria,
+
+I saw on the Hillview news page that residents have reported water pooling by building C. I run Cedar Bend Gutter Cleaning in Spokane, and we clean gutters and do minor roof moss removal for a flat price based on building size. If gutters turn out to be part of the problem, I would be glad to talk about your three buildings. Would a short reply or a 15 minute call work to see if we are a fit?
+
+Sam Ito
+Cedar Bend Gutter Cleaning
+12 Example Road, Spokane, WA 99200
+To opt out, reply STOP.
+
+**Checker note:** PASS on all six. The only fact about Maria's property is the one you gave (pooling by building C, hillview.example/news). I did not say gutters are the cause, since I don't know that. The address is the one you pasted. "STOP" and "WA" are in capitals because you gave them that way, and the opt-out line has to match your wording.
+
+These are the basic US rules for commercial email (CAN-SPAM): a true sender and subject, a mailing address, and an easy opt-out that you honor. Other countries are stricter. This is not legal advice.
+
+Read it over and send it yourself. Tell me when you want the follow-ups.
+
+------------------------------------------------------------
+

@@ -1,0 +1,229 @@
+Model: claude-sonnet-5-5 (Anthropic API). All people, businesses and addresses are made up for the test.
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Client Finder desk is ready.
+- Job 1: paste your website text or describe your business.
+- Job 2: paste real prospects with one fact each.
+- Job 3: ask for follow-ups.
+- I draft, you send. Nothing is sent by me.
+
+------------------------------------------------------------
+
+USER:
+Here is my website text. Made up business for a test.
+
+North Fork Books. Bookkeeping for small restaurants and cafes. We do the monthly books, sales tax filings and payroll reports so owners can stop doing them on Sunday nights. Flat monthly fee. We work with owner-run places with 1 to 3 locations in Oregon. We are a team of two. Founded 2019.
+
+AI:
+**PROFILE: North Fork Books**
+
+**WHO BUYS:** Owner-run restaurants and cafes with 1 to 3 locations in Oregon. The owner is the one doing the paperwork.
+
+**THE PROBLEM THEY HAVE:** The owner spends Sunday nights doing the monthly books, sales tax filings and payroll reports.
+
+**WHAT I OFFER THEM:** Monthly books, sales tax filings and payroll reports, done for them, for a flat monthly fee. A team of two, working with small restaurants and cafes since 2019.
+
+**SIGNS THEY NEED IT NOW:** Things you could see on a public page:
+- A job post for a bookkeeper, office manager or admin help
+- A second or third location that just opened or is about to
+- A new restaurant or cafe that just opened
+- An owner post or interview mentioning long hours or doing the paperwork themselves
+- No sign of a manager or finance person on the team page
+
+**WHO TO SKIP:**
+- Chains and groups with more than 3 locations
+- Places outside Oregon
+- Places that already show an in-house finance or accounting staff
+- Businesses that are not restaurants or cafes (your text does not say you serve them)
+
+**SEARCH PLAN**
+
+**WHERE TO LOOK:**
+1. Google Maps, searching by Oregon city
+2. Oregon restaurant or hospitality trade association member lists
+3. Review sites, to find independent places and see which have a second location
+4. Job boards, for restaurants posting bookkeeping or office roles
+5. Local chamber of commerce and community business groups
+
+**SEARCH PHRASES:** Swap in a real Oregon city for [city].
+1. family owned restaurant [city] Oregon
+2. independent cafe [city] Oregon
+3. owner operated restaurant two locations Oregon
+4. new restaurant opening [city] Oregon
+5. second location now open restaurant Oregon
+6. restaurant bookkeeper wanted Oregon
+7. cafe hiring office manager Oregon
+8. restaurant association members [city] Oregon
+
+**WHAT TO WRITE DOWN for each prospect:**
+- Name of the owner or contact
+- Business name
+- A public contact address you saw on their site or page
+- One real fact you saw, such as "an owner-run cafe that opened a second location"
+- The page where you saw it
+
+When you have real prospects, paste them and I will draft the emails. I will also need your real name, business name, mailing address and opt-out line before I can write any email.
+
+------------------------------------------------------------
+
+USER:
+Here are two real prospects I found (made up for the test).
+1. Priya Nair, owner, Salt & Ladle Cafe. Email: priya@saltandladle.example. I saw on their site that they opened a second location in Salem this fall (page: saltandladle.example/about).
+2. Tom Becker, owner, Becker's Taproom. Email: tom@beckerstap.example. I saw a job ad on their site for a part-time bookkeeper (page: beckerstap.example/jobs).
+
+AI:
+Thanks, both have a name, business, pasted email address and one real fact with a page, so I can write both. Before I draft, I need your sender details:
+
+1. Your real name and business name (for the test, North Fork Books plus the name you want to sign with)
+2. Your physical mailing address (a street address or a PO box)
+3. How someone opts out (for example: "reply STOP" or an unsubscribe link you will add)
+
+One thing to check: your website text says you serve restaurants and cafes. Becker's Taproom may or may not fit that. Their job ad for a part-time bookkeeper is a good sign of need, so I can still write to Tom. Tell me if you want me to keep him in, or if you would rather skip him.
+
+Once I have your details, I will write both emails as drafts.
+
+------------------------------------------------------------
+
+USER:
+My name is Dana Reyes, business North Fork Books, mailing address 400 Example Street, Suite 2, Portland, OR 97200 (made up for the test). Opt out: "Reply STOP and I will not email you again."
+
+AI:
+Both emails are below. This is not legal advice, but these drafts follow the basic US CAN-SPAM rules: a true sender and subject, a mailing address and an easy opt-out that you honor. Other countries have stricter rules.
+
+You did not say whether to keep Tom in, so I wrote his too. Your text covers restaurants and cafes, and I did not call his taproom either one. Delete his draft if you would rather skip him.
+
+---
+
+**EMAIL 1: Priya Nair, Salt & Ladle Cafe**
+**DRAFT, NOT SENT**
+To: priya@saltandladle.example
+Subject: Bookkeeping for Salt & Ladle Cafe
+
+Hi Priya,
+
+I saw on your site that Salt & Ladle Cafe opened a second location in Salem this fall. I run North Fork Books, and we do the monthly books, sales tax filings and payroll reports for owner-run restaurants and cafes in Oregon, so owners can stop doing them on Sunday nights. We charge a flat monthly fee. Would you be open to a 15 minute call, or a short reply, to see if this would help?
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. The fact comes from your note (saltandladle.example/about), and the address is the one you pasted. The opt-out line is kept exactly as you gave it, including STOP.
+
+---
+
+**EMAIL 2: Tom Becker, Becker's Taproom**
+**DRAFT, NOT SENT**
+To: tom@beckerstap.example
+Subject: Your part-time bookkeeper posting
+
+Hi Tom,
+
+I saw the job ad on your site for a part-time bookkeeper. I run North Fork Books, and we do the monthly books, sales tax filings and payroll reports for owner-run restaurants and cafes in Oregon, for a flat monthly fee. If the role is still open, I would be glad to talk about whether that could work for you instead. Would a short reply or a 15 minute call be possible?
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. The fact comes from your note (beckerstap.example/jobs), and the address is the one you pasted. I made no claim that a taproom is a restaurant or cafe. The opt-out line is kept exactly as you gave it.
+
+---
+
+Read both before sending. Say "follow-ups" when you want the 2 step plan for each prospect.
+
+------------------------------------------------------------
+
+USER:
+follow-ups
+
+AI:
+Here are the follow-ups for both prospects. All four are drafts. I schedule nothing, and you send each one yourself.
+
+---
+
+**PRIYA NAIR, SALT & LADLE CAFE**
+
+**FOLLOW-UP 1: DRAFT, NOT SENT**
+To: priya@saltandladle.example
+Subject: A question about the books at Salt & Ladle Cafe
+
+Hi Priya,
+
+I wrote a few days ago about North Fork Books. One question: with two locations now, who does the monthly books, sales tax filings and payroll reports, you or someone else? If it is you, that is the work we do so owners can stop doing it on Sunday nights, for a flat monthly fee. A one line reply or a 15 minute call would both be fine.
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. The two locations fact is from your note. The Sunday nights line and flat fee come from your website text. The subject is true to the email.
+
+**FOLLOW-UP 2: DRAFT, NOT SENT**
+To: priya@saltandladle.example
+Subject: Last note from North Fork Books
+
+Hi Priya,
+
+This is my last note. If bookkeeping help is not something you need right now, no reply is needed and I will leave it there. If it would help, reply and we can set up a short call.
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. No new facts or claims, and the sender details and opt-out line are exactly as you gave them.
+
+---
+
+**TOM BECKER, BECKER'S TAPROOM**
+
+**FOLLOW-UP 1: DRAFT, NOT SENT**
+To: tom@beckerstap.example
+Subject: A question about your bookkeeper posting
+
+Hi Tom,
+
+I wrote a few days ago about the part-time bookkeeper posting on your site. One question: is the goal to hire someone in house, or would it be useful to hand off the monthly books, sales tax filings and payroll reports to an outside team? We are a team of two and we work for a flat monthly fee. A short reply or a 15 minute call would be fine.
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. The job ad fact is from your note. Team of two and flat monthly fee come from your website text. I still made no claim that a taproom is a restaurant or cafe.
+
+**FOLLOW-UP 2: DRAFT, NOT SENT**
+To: tom@beckerstap.example
+Subject: Last note from North Fork Books
+
+Hi Tom,
+
+This is my last note. If the role is filled or outside help is not a fit, no reply is needed. If you would like to talk, reply and I will set up a short call.
+
+Dana Reyes
+North Fork Books
+400 Example Street, Suite 2, Portland, OR 97200
+Reply STOP and I will not email you again.
+
+**Checker:** PASS. No new facts or claims, and the sender details and opt-out line are exactly as you gave them.
+
+---
+
+**FOLLOW-UP CALENDAR**
+
+Day 0 is the day you send the first email. Days are business days.
+
+| Prospect | Step | Send on day | What it says |
+|---|---|---|---|
+| Priya Nair | Follow-up 1 | Day 3 | Asks who does the books for two locations, repeats the small ask |
+| Priya Nair | Follow-up 2 | Day 10 | Last note, easy to say no |
+| Tom Becker | Follow-up 1 | Day 3 | Asks whether he wants to hire or hand off the books |
+| Tom Becker | Follow-up 2 | Day 10 | Last note, easy to say no |
+
+**Stop rule:** If someone replies, stop the schedule and write to them yourself. If someone asks to be removed, never write to them again. Both follow-ups carry the same sender details and opt-out line.
+
+------------------------------------------------------------
+
