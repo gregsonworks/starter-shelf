@@ -1,0 +1,73 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2080, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 160, 'output_tokens_details': {'thinking_tokens': 59}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Carry page desk is ready.
+
+- Job 1: Tell me who you are and what you are working on, or paste notes.
+- Job 2: Paste an old carry page and what changed.
+- Job 3: Paste a carry page and the task you want to continue.
+
+Every page stays DRAFT until you say KEEP.
+------------------------------------------------------------
+USER: Here is my old carry page:
+
+CARRY PAGE
+Status: DRAFT
+Last updated: (date not given)
+
+Who I am:
+I run a small bakery.
+
+Working on now:
+The December pre-order email.
+
+Where the current job stopped:
+- Done means: a draft I can send, with the pickup dates and the price.
+- Stopped at: the opening is written.
+- Next step: add the pickup dates.
+
+Decisions already made:
+- (date not given) Pickup is Saturday only.
+
+Open threads:
+- Whether to mention the new cake flavor.
+
+How I want you to write:
+Short sentences.
+
+Rules for the next chat:
+- Use this page. Do not ask me to repeat what is already here.
+- Do not send, post, pay or delete anything without my yes.
+- If something here conflicts with what I say now, ask me.
+
+New note: we added a Sunday pickup after all, because three customers asked. And the cake flavor is in the email now. I decided yes.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2491, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1130, 'output_tokens_details': {'thinking_tokens': 705}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Here is what the new note would do. I have not changed the page.
+
+**ADD**
+- Decision: Yes, mention the new cake flavor in the email. (date not given)
+- Decision: Sunday pickup added, because three customers asked. (date not given)
+
+**CHANGE**
+- Conflict with an old line:
+  - Old: "(date not given) Pickup is Saturday only."
+  - New: Pickup is Saturday and Sunday.
+  - I did not pick for you. Do you want to replace the old line, or keep it and add the Sunday line under it?
+- Open threads:
+  - Old: "Whether to mention the new cake flavor."
+  - New: Remove it, since you decided yes.
+- Stopped at:
+  - Old: "the opening is written."
+  - New: The cake flavor is now in the email, but I do not know what else is written. [ASK]
+
+**LEAVE AS IS**
+- Who I am
+- Working on now
+- Done means
+- Next step: "add the pickup dates." The note does not say whether the dates are in yet, so I left it alone.
+- How I want you to write
+- Rules for the next chat
+
+Which changes do you want? Also, where did the email stop now, and is the next step still adding the pickup dates (now with Sunday)?
+
+The updated page stays DRAFT until you say KEEP.
+------------------------------------------------------------

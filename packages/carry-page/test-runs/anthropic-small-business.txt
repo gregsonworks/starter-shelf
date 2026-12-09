@@ -1,0 +1,46 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1821, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 146, 'output_tokens_details': {'thinking_tokens': 42}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+- Carry page desk for a small business is ready.
+- Job 1: tell me what the business does and what you are working on, or paste notes.
+- Job 2: paste an old carry page and what changed.
+- Job 3: paste a carry page and the task you want to continue.
+
+Every page stays DRAFT until you say KEEP.
+------------------------------------------------------------
+USER: The business is a two-person cleaning company. We clean homes and small offices. Right now I am writing a quote for a new office client. I stopped after the list of rooms. I decided we do not do windows. The client is waiting on the price. I have not set the price yet.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2007, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 848, 'output_tokens_details': {'thinking_tokens': 472}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+```
+CARRY PAGE: SMALL BUSINESS
+Status: DRAFT
+Last updated: (date not given)
+
+The business: A two-person cleaning company. We clean homes and small offices.
+Who it is for: Homes and small offices.
+
+Working on now: Writing a quote for a new office client.
+
+Where the current job stopped:
+- Done means: [ASK]
+- Stopped at: After the list of rooms.
+- Next step: Set the price.
+
+Customers and offers:
+- New office client (name [ASK]). Waiting on the price. Price not set yet.
+
+Decisions already made:
+- We do not do windows.
+
+What is waiting on me:
+- Set the price. The client is waiting on it.
+
+Open threads:
+- [ASK]
+
+Rules for the next chat:
+- Use this page. Do not ask me to repeat what is already here.
+- Do not send, post, pay or delete anything without my yes.
+- If something here conflicts with what I say now, ask me.
+```
+
+This is a DRAFT. Two spots are marked [ASK]: what "done" means for this quote, and any open threads. Tell me what to fill in or change, or say KEEP when it looks right.
+------------------------------------------------------------

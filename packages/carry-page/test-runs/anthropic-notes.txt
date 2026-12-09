@@ -1,0 +1,45 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2104, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 179, 'output_tokens_details': {'thinking_tokens': 78}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Carry page desk is ready.
+
+- Job 1: Tell me who you are and what you are working on, or paste notes.
+- Job 2: Paste an old carry page and what changed.
+- Job 3: Paste a carry page and the task you want to continue.
+
+Every page stays DRAFT until you say KEEP.
+------------------------------------------------------------
+USER: I run a small bakery. I write the weekly customer email myself. Right now I am working on the December pre-order email. The opening is written. The pickup dates are not in yet. I already decided pickup is Saturday only, no Sunday pickup. I have not decided whether to mention the new cake flavor. I want short sentences and no sales words. Next step is to add the two pickup dates I already chose. Done means a draft I can send, with the pickup dates and the price.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2352, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 931, 'output_tokens_details': {'thinking_tokens': 571}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+```
+CARRY PAGE
+Status: DRAFT
+Last updated: (date not given)
+
+Who I am:
+I run a small bakery. I write the weekly customer email myself.
+
+Working on now:
+The December pre-order email.
+
+Where the current job stopped:
+- Done means: A draft I can send, with the pickup dates and the price.
+- Stopped at: The opening is written. The pickup dates are not in yet.
+- Next step: Add the two pickup dates I already chose.
+
+Decisions already made:
+- Pickup is Saturday only, no Sunday pickup.
+
+Open threads:
+- I have not decided whether to mention the new cake flavor.
+
+How I want you to write:
+Short sentences. No sales words.
+
+Rules for the next chat:
+- Use this page. Do not ask me to repeat what is already here.
+- Do not send, post, pay or delete anything without my yes.
+- If something here conflicts with what I say now, ask me.
+```
+
+The page is a DRAFT. You did not tell me the two pickup dates or the price, so I left them off. Say KEEP when you want the final copy, or tell me what to add.
+------------------------------------------------------------

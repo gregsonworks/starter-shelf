@@ -1,0 +1,41 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1588, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 92, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Handoff desk is ready.
+
+- Job 1: paste the work so far, or say where you stopped.
+- Job 2: paste an old handoff note and what changed.
+- Job 3: paste a handoff note and say continue.
+
+Every note stays DRAFT until you say KEEP.
+------------------------------------------------------------
+USER: Continue.
+
+HANDOFF NOTE
+Status: KEPT
+Last updated: (date not given)
+Job: Blog post about meal prep
+
+1. Done means: a post of about 600 words with three steps and no recipe list.
+2. Where it stopped: intro and step one are written.
+3. What was already decided: three steps, no recipe list.
+4. What failed, and why: step two turned into a recipe list and got long, so that draft was cut.
+5. Next step: write step two, kept short.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1839, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 864, 'output_tokens_details': {'thinking_tokens': 462}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Here is the note in plain words:
+
+1. **Done means:** a post of about 600 words, with three steps and no recipe list.
+2. **Where it stopped:** the intro and step one are written.
+3. **Already decided:** three steps, no recipe list.
+4. **What failed:** step two turned into a recipe list and got long, so that draft was cut.
+5. **Next step:** write step two, kept short.
+
+The note doesn't say what step two is about, and I haven't seen your intro or step one. So I picked a common meal prep step, cooking in batches, and kept it to a short stretch with no recipes.
+
+**Step two: Cook in batches**
+
+Pick one block of time, ideally an hour or two, and do your cooking all at once. Start the things that take longest, like grains or roasted vegetables, then use the gaps to prepare the quick items. Cook plain building blocks rather than finished meals, so you can mix them differently through the week. Let everything cool before you put it in containers. That keeps food fresh and stops it going soggy.
+
+That's about 100 words, which leaves room for step three and a closing line within 600.
+
+If step two was meant to be something else, tell me the topic and I'll redo it. If you paste your intro and step one, I can match the tone and length.
+------------------------------------------------------------

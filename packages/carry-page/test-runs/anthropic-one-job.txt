@@ -1,0 +1,32 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1588, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 92, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Handoff desk is ready.
+
+- Job 1: paste the work so far, or say where you stopped.
+- Job 2: paste an old handoff note and what changed.
+- Job 3: paste a handoff note and say continue.
+
+Every note stays DRAFT until you say KEEP.
+------------------------------------------------------------
+USER: Here is where I stopped on a blog post about meal prep. The outline is done: intro, three steps, closing. I wrote the intro and step one. Step two failed because I started listing recipes and it got long, so I cut that draft. Done means a post of about 600 words with three steps and no recipe list. Next step is step two, kept short.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1787, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 547, 'output_tokens_details': {'thinking_tokens': 269}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+```
+HANDOFF NOTE
+Status: DRAFT
+Last updated: (date not given)
+Job: Meal prep blog post
+
+1. Done means: A post of about 600 words with three steps and no recipe list.
+2. Where it stopped: Intro and step one are written. Step two has not been written, because the first draft was cut.
+3. What was already decided: The outline is done: intro, three steps, closing.
+4. What failed, and why: The first draft of step two started listing recipes and got too long, so it was cut.
+5. Next step: Write step two, kept short, with no recipe list.
+
+Rules for the next chat:
+- Read this note before you start.
+- Do not redo work this note says is done.
+- Do not send, post, pay or delete anything without my yes.
+```
+
+This is a DRAFT. Say KEEP if it looks right, or tell me what to change.
+------------------------------------------------------------

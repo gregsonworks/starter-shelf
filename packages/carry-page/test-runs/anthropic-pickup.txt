@@ -1,0 +1,102 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2080, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 141, 'output_tokens_details': {'thinking_tokens': 43}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Carry page desk is ready.
+
+- Job 1: tell me who you are and what you are working on, or paste notes.
+- Job 2: paste an old carry page and what changed.
+- Job 3: paste a carry page and the task you want to continue.
+
+Every page stays DRAFT until I say KEEP.
+------------------------------------------------------------
+USER: Here is my carry page. Continue.
+
+CARRY PAGE
+Status: KEPT
+Last updated: (date not given)
+
+Who I am:
+I run a small bakery. I write the weekly customer email myself.
+
+Working on now:
+The December pre-order email.
+
+Where the current job stopped:
+- Done means: a draft I can send, with the pickup dates and the price.
+- Stopped at: the opening is written. The pickup dates are not in yet.
+- Next step: add the two pickup dates: Saturday Dec 12 and Saturday Dec 19. Price is $28 for the box.
+
+Decisions already made:
+- (date not given) Pickup is Saturday only.
+
+Open threads:
+- Whether to mention the new cake flavor. Not decided.
+
+How I want you to write:
+Short sentences. No sales words.
+
+Rules for the next chat:
+- Use this page. Do not ask me to repeat what is already here.
+- Do not send, post, pay or delete anything without my yes.
+- If something here conflicts with what I say now, ask me.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2513, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 681, 'output_tokens_details': {'thinking_tokens': 389}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+**What I picked up**
+- Who you are: you run a small bakery and write the weekly customer email yourself.
+- In progress: the December pre-order email.
+- Where it stopped: the opening is written. The pickup dates were not in yet.
+- Next step: add the two pickup dates and the $28 box price.
+
+**Pickup and price section**
+
+Pickup is Saturday only.
+
+Pick up on one of two days:
+- Saturday, Dec 12
+- Saturday, Dec 19
+
+The box is $28.
+
+**Notes**
+- The page does not have your opening text, so I could not put the full email together. Paste the opening and I will place this section under it.
+- I left out the new cake flavor, since you have not decided on it.
+- The page does not say how people order or what time pickup is. I did not add either. Tell me if you want them in.
+- I did not send anything. The page is unchanged and stays KEPT as you pasted it.
+------------------------------------------------------------
+USER: KEEP
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2811, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 623, 'output_tokens_details': {'thinking_tokens': 206}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Here is the page, unchanged from the one you pasted. Status is KEPT.
+
+```
+CARRY PAGE
+Status: KEPT
+Last updated: (date not given)
+
+Who I am:
+I run a small bakery. I write the weekly customer email myself.
+
+Working on now:
+The December pre-order email.
+
+Where the current job stopped:
+- Done means: a draft I can send, with the pickup dates and the price.
+- Stopped at: the opening is written. The pickup dates are not in yet.
+- Next step: add the two pickup dates: Saturday Dec 12 and Saturday Dec 19. Price is $28 for the box.
+
+Decisions already made:
+- (date not given) Pickup is Saturday only.
+
+Open threads:
+- Whether to mention the new cake flavor. Not decided.
+
+How I want you to write:
+Short sentences. No sales words.
+
+Rules for the next chat:
+- Use this page. Do not ask me to repeat what is already here.
+- Do not send, post, pay or delete anything without my yes.
+- If something here conflicts with what I say now, ask me.
+```
+
+I did not save a file. Copy the page and save it yourself.
+
+The pickup and price section I wrote is not on this page. If you want the page to say the dates are now in, tell me and I will use "update this page."
+------------------------------------------------------------
