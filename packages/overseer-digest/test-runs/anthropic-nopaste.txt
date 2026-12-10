@@ -1,0 +1,10 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2154, output tokens 76):
+Digest desk is ready. Paste the latest update from each of your agents or threads, with the agent's name above each one if you know it. I will hand back what needs you, what is done and what to clean up. Everything I say comes only from what you paste.
+------------------------------------------------------------
+USER: Any updates?
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2237, output tokens 197):
+I can't see your agents or threads, so I have no updates yet. Nothing has been pasted since the desk opened.
+
+Paste the latest update from each agent or thread, with the agent's name above each one if you know it, and I'll hand back the digest.
+------------------------------------------------------------

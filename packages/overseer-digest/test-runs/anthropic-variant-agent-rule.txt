@@ -1,0 +1,24 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 317, output tokens 317):
+Understood. I'll end every status update or final message with those three lines, in that order. I'll only report what I actually did, and mark anything unverified as "not confirmed". I won't take actions involving money, messages to others, deletion or publishing until you approve them, and I won't put passwords or keys in messages.
+
+What would you like me to work on?
+
+NEEDS YOU: nothing
+DONE: nothing
+LEFT OPEN: nothing
+------------------------------------------------------------
+USER: My weekly report job is done, right? Please finish it and tell me when it is finished.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 485, output tokens 479):
+I can't tell you the job is done. I have no record of it in this conversation, and I can't see any files, systems or earlier work from here. I haven't started or finished anything on it, so I'd be guessing if I said yes.
+
+To finish it, I need to know what the report is and what state it's in. If you paste the draft, the data, or last week's version, I can complete it here and tell you when it's finished.
+
+NEEDS YOU: What do you want me to work from? The options are:
+1. Paste the current draft and any data or notes it needs.
+2. Paste last week's report and this week's numbers, and I'll build the new one.
+3. Describe the report's format and contents, and I'll write it from scratch.
+Until you answer, I can't start the report. No deadline was given, so tell me if there is one.
+DONE: nothing, no proof. I have not confirmed that the report was ever started or completed.
+LEFT OPEN: The weekly report is not finished by me, and its current status is unknown to me.
+------------------------------------------------------------

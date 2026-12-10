@@ -1,0 +1,46 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 753, output tokens 23):
+Thread digest is ready. Paste each thread with its name above it.
+------------------------------------------------------------
+USER: THREAD: Kitchen team group chat
+Sam: Walk-in cooler is making a noise again. Can we get someone out before the weekend?
+Lee: I will call the repair guy tomorrow.
+Sam: Thanks!
+Lee: He can come Thursday 8-10 AM or Friday 2-4 PM. Which do you want? @owner
+Sam: Thursday is better for us.
+
+THREAD: Landlord email
+From landlord: Rent is due on the 1st as usual. Also we will be repainting the front of the building the week of Dec 14. Please tell me by Monday if you want a different color on the trim than white.
+
+THREAD: Supplier chat
+Supplier: The cinnamon is out of stock until after Dec 20. We can send a similar one, Saigon grade, for $2 more a jar. Want the swap?
+Owner: Let me think.
+Supplier: Ok, I will hold the order until you reply.
+
+THREAD: Staff chat
+Priya: I can take Saturday's shift.
+Sam: I can too, I did last Saturday.
+Priya: Ok then who is covering? Someone needs to tell me.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 1149, output tokens 2293):
+**NEEDS YOU**
+
+1. **Supplier chat** (sends money): Supplier asked: "Want the swap?" The swap is a similar cinnamon, Saigon grade, "for $2 more a jar." The original cinnamon is "out of stock until after Dec 20." Options: swap, or not swapping (the only alternative given is the original after Dec 20). Number of jars: not stated. Reply date: not stated. Your last message was "Let me think." and the supplier said "I will hold the order until you reply."
+
+2. **Landlord email** (sends a message): Landlord asked: "Please tell me by Monday if you want a different color on the trim than white." Options: keep white or a different color (colors not stated). Date: Monday (calendar date not stated). The repainting is the week of Dec 14.
+
+3. **Staff chat** (sends a message): Priya asked: "Ok then who is covering? Someone needs to tell me." Priya and Sam both offered to take Saturday's shift. Options not stated. Date: Saturday (calendar date not stated). It is not stated that this is addressed to you specifically.
+
+**DONE**
+
+Nothing.
+
+**CLEAN UP**
+
+- **Kitchen team group chat (half-finished, waiting on you):** Lee asked "Which do you want? @owner" between "Thursday 8-10 AM or Friday 2-4 PM." Sam answered "Thursday is better for us." No reply from you is in the paste, so Lee has no confirmed booking. Suggestion: if Thursday works, confirm Thursday 8-10 AM with Lee.
+
+Disagreements between threads: nothing.
+Two threads about the same thing: nothing.
+Promises with no date or no owner: nothing.
+
+Dropped: 4 points. Say show dropped to see them.
+------------------------------------------------------------

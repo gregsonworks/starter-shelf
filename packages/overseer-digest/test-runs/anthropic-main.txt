@@ -1,0 +1,48 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2154, output tokens 76):
+Digest desk is ready. Paste the latest update from each of your agents or threads, with the agent's name above each one if you know it. I will hand back what needs you, what is done and what to clean up. Everything I say comes only from what you paste.
+------------------------------------------------------------
+USER: UPDATE FROM Orders agent:
+Weekly flour order is ready to send to Harbor Mills. Quote: 12 sacks at $18.50 each, $222.00 total, delivery Friday. I will not place it until you approve. Approve the order, change the quantity, or skip this week? Harbor Mills needs an answer by 3 PM Thursday to deliver Friday.
+
+UPDATE FROM Inventory agent:
+Counted the walk-in fridge and updated the stock sheet. Butter: 9 blocks. Eggs: 14 trays. Cream: 6 cartons. The sheet now shows these three rows with today's date. All other rows unchanged.
+
+UPDATE FROM Social agent:
+Scheduled 3 posts for next week. Preview: Monday "Sourdough is back", Wednesday "Cinnamon rolls, limited run", Saturday "Come say hi at the market". Also reworked the bio on the page. Everything looks great!
+
+UPDATE FROM Email agent:
+Replied to 11 customer emails. Two need a refund decision: Maria asks for a full refund of $46 for a cake that arrived late, and Dev asks for a refund of $12 for a missing item. Refund Maria and Dev in full? I can also offer Maria 50 percent and a coupon. Also I sent the new price list to the wholesale list this morning, and the Orders agent also sent that same price list to the wholesale list at 9:10.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2711, output tokens 2479):
+Digest from 4 updates (Orders agent, Inventory agent, Social agent, Email agent)
+
+**NEEDS YOU**
+
+1. **Orders agent** (spend)
+   - Question: "Approve the order, change the quantity, or skip this week?"
+   - Options: approve the order, change the quantity, or skip this week.
+   - Details: quote from Harbor Mills is 12 sacks at $18.50 each, $222.00 total, delivery Friday. The agent says "I will not place it until you approve."
+   - Deadline: "Harbor Mills needs an answer by 3 PM Thursday to deliver Friday."
+
+2. **Email agent** (refunds)
+   - Question: "Refund Maria and Dev in full?"
+   - Options: yes / no. The agent also says "I can also offer Maria 50 percent and a coupon."
+   - Details: Maria asks for a full refund of $46 for a cake that arrived late. Dev asks for $12 for a missing item.
+   - Deadline: not stated.
+
+**DONE**
+
+- Inventory agent: counted the walk-in fridge and updated the stock sheet. SHOWN: "Butter: 9 blocks. Eggs: 14 trays. Cream: 6 cartons," three rows "with today's date."
+- Social agent: scheduled 3 posts for next week. SHOWN: preview text for Monday "Sourdough is back", Wednesday "Cinnamon rolls, limited run" and Saturday "Come say hi at the market".
+- Social agent: reworked the bio on the page. CLAIMED: no before or after is pasted. The paste doesn't show what you asked for, so I can't say whether this was asked for. "Everything looks great!" is also CLAIMED, with no detail.
+- Email agent: replied to 11 customer emails. CLAIMED: no copies or log are pasted.
+- Email agent: sent the new price list to the wholesale list this morning. CLAIMED: no proof is pasted. See the DUPLICATE below.
+
+**CLEAN UP**
+
+- DUPLICATE: Email agent and Orders agent both sent the price list to the wholesale list. Email agent: "I sent the new price list to the wholesale list this morning, and the Orders agent also sent that same price list to the wholesale list at 9:10." The Orders agent's own update does not mention it, so the second send is reported only by the Email agent. Wholesale contacts may have received it twice. Suggestion: check the sent records and decide which agent should own price-list sends.
+
+Dropped: 1 routine point. Say show dropped to see them.
+
+Say draft reply to 2 for a note to that agent, show dropped, or paste newer updates for a fresh digest.
+------------------------------------------------------------

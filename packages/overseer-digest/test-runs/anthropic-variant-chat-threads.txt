@@ -1,0 +1,40 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 906, output tokens 23):
+Thread digest is ready. Paste each thread with its name above it.
+------------------------------------------------------------
+USER: THREAD: Kitchen team group chat
+Sam: Walk-in cooler is making a noise again. Can we get someone out before the weekend?
+Lee: I will call the repair guy tomorrow.
+Sam: Thanks!
+Lee: He can come Thursday 8-10 AM or Friday 2-4 PM. Which do you want? @owner
+Sam: Thursday is better for us.
+
+THREAD: Landlord email
+From landlord: Rent is due on the 1st as usual. Also we will be repainting the front of the building the week of Dec 14. Please tell me by Monday if you want a different color on the trim than white.
+
+THREAD: Supplier chat
+Supplier: The cinnamon is out of stock until after Dec 20. We can send a similar one, Saigon grade, for $2 more a jar. Want the swap?
+Owner: Let me think.
+Supplier: Ok, I will hold the order until you reply.
+
+THREAD: Staff chat
+Priya: I can take Saturday's shift.
+Sam: I can too, I did last Saturday.
+Priya: Ok then who is covering? Someone needs to tell me.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 1302, output tokens 3188):
+Digest from 4 threads (Kitchen team group chat, Landlord email, Supplier chat, Staff chat)
+
+NEEDS YOU
+1. Supplier chat. Asked by Supplier: "Want the swap?" The swap is a similar cinnamon, Saigon grade, "for $2 more a jar," because the cinnamon is "out of stock until after Dec 20." Options: swap, or keep waiting for the original (the second is implied, not spelled out). Deadline: not stated. The supplier is holding the order until you reply, and your last message there was "Let me think."
+2. Kitchen team group chat. Asked by Lee: "Which do you want? @owner" Options: "Thursday 8-10 AM or Friday 2-4 PM." Calendar dates: not stated. Sam replied "Thursday is better for us," but that is not an answer from you.
+3. Landlord email. Asked by the landlord: "Please tell me by Monday if you want a different color on the trim than white." Options: a different trim color or keep white (colors not stated). Date: Monday (exact date not stated). The front repainting is the week of Dec 14.
+
+DONE
+- Kitchen team group chat: Lee reached the repair guy and got two time windows, Thursday 8-10 AM or Friday 2-4 PM. SHOWN (the windows are in the thread). The visit itself is not booked.
+- Supplier chat: the supplier agreed to hold the order until you reply. CLAIMED.
+
+CLEAN UP
+- Staff chat: double sign-up. Priya ("I can take Saturday's shift.") and Sam ("I can too, I did last Saturday.") both offered to take Saturday's shift. Priya then asked "Ok then who is covering? Someone needs to tell me." Nobody has answered. Saturday's date: not stated. Suggestion: decide who covers, or have whoever assigns shifts decide, so Priya gets an answer.
+
+Dropped: 3 points. Say show dropped to see them.
+------------------------------------------------------------

@@ -1,0 +1,56 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2154, output tokens 76):
+Digest desk is ready. Paste the latest update from each of your agents or threads, with the agent's name above each one if you know it. I will hand back what needs you, what is done and what to clean up. Everything I say comes only from what you paste.
+------------------------------------------------------------
+USER: Agent: Content writer
+Started the blog post on winter sourdough. Outline done. Intro drafted. Working on the section about starters. All on track. Will continue tomorrow.
+
+Agent: Bookkeeper
+Matched 48 bank lines to receipts. 46 matched. 2 are unmatched: a $212.40 debit on Dec 3 labeled "SQ *UNKNOWN" and a $19.99 debit on Dec 5 labeled "APPSTORE". I do not know what they are. I left them out of the books. Let me know whether to code them as supplies, software, or personal. Also, FYI, the tax payment is due Dec 15 and I have not scheduled it, because I need you to confirm the amount of $1,850.00 first.
+
+Agent: Scheduler
+Rearranged next week. Moved the Tuesday staff meeting to Wednesday 10 AM. Sent the update to the whole team. Found no conflicts.
+
+Agent: Photo agent
+Sorted 120 product photos into folders by category. Renamed files to the new pattern. 3 files failed to rename because the names were too long. I did not retry them.
+
+Agent: Customer reply agent
+Draft replies are ready for 5 complaint emails. I have not sent any. Should I send them as they are? Reply yes to send all 5, or tell me which to hold.
+
+Agent: Newsletter agent
+Dec newsletter sent to 842 subscribers. Open rate so far 31 percent. Looks like a good one.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2722, output tokens 2489):
+Digest from 6 updates (Content writer, Bookkeeper, Scheduler, Photo agent, Customer reply agent, Newsletter agent)
+
+**NEEDS YOU**
+
+1. **Bookkeeper** (tax payment, money)
+   - Question: "I need you to confirm the amount of $1,850.00 first."
+   - Options: options not stated
+   - Deadline: "the tax payment is due Dec 15". It is not scheduled until you confirm.
+
+2. **Customer reply agent** (messages going out to other people)
+   - Question: "Should I send them as they are?"
+   - Options: "Reply yes to send all 5, or tell me which to hold." These are the 5 complaint email drafts, none sent yet.
+   - Deadline: not stated
+
+3. **Bookkeeper** (coding two transactions)
+   - Question: "Let me know whether to code them as supplies, software, or personal."
+   - Options: supplies / software / personal. This covers a $212.40 debit on Dec 3 labeled "SQ *UNKNOWN" and a $19.99 debit on Dec 5 labeled "APPSTORE". Both are left out of the books until you answer.
+   - Deadline: not stated
+
+**DONE**
+
+- Bookkeeper: matched 48 bank lines to receipts, 46 matched. CLAIMED. The counts have no log or file named as their source.
+- Scheduler: moved the Tuesday staff meeting to Wednesday 10 AM, sent the update to the whole team, and "Found no conflicts." CLAIMED. There is no confirmation or copy of the message, and the no-conflicts check is the agent's own.
+- Photo agent: sorted 120 product photos into folders by category. CLAIMED. There is no file list or log. The renaming is only partly done (see CLEAN UP).
+- Newsletter agent: Dec newsletter sent to 842 subscribers, "Open rate so far 31 percent." CLAIMED. No send report or source is pasted.
+
+**CLEAN UP**
+
+- HALF-DONE: Photo agent. "3 files failed to rename because the names were too long. I did not retry them." The file names are not stated. Suggestion: ask the agent which 3 files failed and what you want done with them.
+
+Dropped: 2 routine points. Say show dropped to see them.
+
+Say draft reply to 2 for a note to that agent, show dropped, or paste newer updates for a fresh digest.
+------------------------------------------------------------
