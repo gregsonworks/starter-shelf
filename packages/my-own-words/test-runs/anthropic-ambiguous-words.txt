@@ -1,0 +1,45 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2043, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: Sample I wrote: "We are a small team. I write in short lines."
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2160, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 405, 'output_tokens_details': {'thinking_tokens': 274}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Thank you. Your sample is short, so I will keep your result plain and short:
+
+- Short sentences, about 4 to 7 words each.
+- Plain, direct words.
+- "We are" written in full, so I will avoid contractions unless you show me you use them.
+
+Now paste the text you want in English. If you tell me which language it is written in, I will put that in your authorship note. If you don't, it will say "not stated".
+------------------------------------------------------------
+USER: Texto: Necesito que el banco me dé la banca el lunes. Mi hermana tiene la llave del banco del parque.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2335, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2098, 'output_tokens_details': {'thinking_tokens': 1343}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+I need the bank to give me the banking on Monday. My sister has the key to the park bank.
+
+CHANGE LIST
+1. "Necesito que el banco me dé" | "I need the bank to give me" | grammar (Spanish "que" + subjunctive becomes "to" + verb in English)
+2. "la banca" | "the banking" | closest word, but the meaning is unclear (see questions)
+3. "el lunes" | "on Monday" | grammar (English needs "on")
+4. "la llave del banco del parque" | "the key to the park bank" | order ("del parque" becomes "park" before the noun); "bank" is my closest word, but the meaning is unclear (see questions)
+
+VOICE I USED
+- Short sentences, plain words.
+- No contractions.
+- Direct statements, no extra words.
+- Your sample is very short, so I could not learn more than this.
+
+QUESTIONS FOR YOU
+1. In sentence 1, what do you mean by "banco"? A bank (money), or a bench?
+2. In sentence 1, what do you mean by "la banca"? Banking services, a bench, or support or backing (in some countries "dar banca" means to give support)?
+3. In sentence 2, is "el banco del parque" a bank, or a bench in the park? A key to a bench would be unusual, so please confirm.
+4. Is "banco" the same thing in both sentences?
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in a language that is not stated. An AI tool was used to translate and edit the text into English. 4 changes are listed. This is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and your drafts. In this text, "banco" and "banca" can each mean more than one thing in Spanish, so my English uses the closest words and may be wrong until you answer the questions. One instruction: your text is Spanish, but you did not name the language, so the note says "not stated".
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------

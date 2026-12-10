@@ -1,0 +1,103 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2043, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: My sample, which I wrote myself: "I work in a small shop. I like short messages. I do not like long words. Thanks for your time and I hope you are well."
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2187, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 290, 'output_tokens_details': {'thinking_tokens': 180}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Thank you, I have your sample. I will use short sentences, no contractions, plain words, a direct tone, and a polite and warm close, as in your sample.
+
+Now paste the text you want in English. Tell me what language you wrote it in, if you like. I will keep your meaning, list every change, and I cannot promise how any detector will judge the result.
+------------------------------------------------------------
+USER: Texto: Hola, quería avisarte que el pedido llegó tarde porque el camión se averió en la carretera. Ya hablé con el proveedor y me prometió que la próxima semana nos manda las cajas que faltan. Si tienes alguna duda, dime.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2389, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2669, 'output_tokens_details': {'thinking_tokens': 1928}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+Hello, I wanted to tell you that the order arrived late because the truck broke down on the road. I already talked to the supplier. The supplier promised me they will send us the missing boxes next week. If you have any questions, let me know.
+
+CHANGE LIST
+1. "Hola," | "Hello," | greeting. Taste: "Hi" is also possible.
+2. "quería avisarte que" | "I wanted to tell you that" | phrase does not translate word for word.
+3. "llegó tarde" | "arrived late" | more natural verb in English.
+4. "se averió" | "broke down" | the English verb for a vehicle that fails.
+5. "Ya hablé con el proveedor y me prometió que" | "I already talked to the supplier. The supplier promised me" | split into two short sentences to match your sample. Taste. I repeated "the supplier" so I did not have to guess a gender.
+6. "nos manda las cajas que faltan la próxima semana" | "they will send us the missing boxes next week" | English needs the future tense and a different order. "They" is used for the supplier, with no gender.
+7. "Si tienes alguna duda, dime." | "If you have any questions, let me know." | "duda" is better as "questions" here, and "dime" becomes the usual English phrase "let me know".
+
+VOICE I USED
+- Short, plain sentences
+- No contractions
+- Simple words, no long words
+- Direct and polite
+
+QUESTIONS FOR YOU
+None.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in a language not stated. An AI tool was used to translate and edit the text into English. 7 changes are listed. This is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and your drafts. In change 6, "they" stands for the supplier. If the supplier is one person and you want "he" or "she", tell me.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------
+USER: undo 1
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3136, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1342, 'output_tokens_details': {'thinking_tokens': 533}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+Hola, I wanted to tell you that the order arrived late because the truck broke down on the road. I already talked to the supplier. The supplier promised me they will send us the missing boxes next week. If you have any questions, let me know.
+
+CHANGE LIST
+1. Undone. "Hola," is back as you wrote it.
+2. "quería avisarte que" | "I wanted to tell you that" | phrase does not translate word for word.
+3. "llegó tarde" | "arrived late" | more natural verb in English.
+4. "se averió" | "broke down" | the English verb for a vehicle that fails.
+5. "Ya hablé con el proveedor y me prometió que" | "I already talked to the supplier. The supplier promised me" | split into two short sentences to match your sample. Taste. I repeated "the supplier" so I did not have to guess a gender.
+6. "nos manda las cajas que faltan la próxima semana" | "they will send us the missing boxes next week" | English needs the future tense and a different order. "They" is used for the supplier, with no gender.
+7. "Si tienes alguna duda, dime." | "If you have any questions, let me know." | "duda" is better as "questions" here, and "dime" becomes the usual English phrase "let me know".
+
+VOICE I USED
+- Short, plain sentences
+- No contractions
+- Simple words, no long words
+- Direct and polite
+
+QUESTIONS FOR YOU
+None.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in a language not stated. An AI tool was used to translate and edit the text into English. 6 changes are listed, and 1 was undone at the writer's request. This is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and your drafts. "Hola" is Spanish, so it stays in an English text only if you want it there. Most English readers will understand it as a greeting, and you can say "undo" again or ask for "Hello" if you change your mind. In change 6, "they" stands for the supplier. If the supplier is one person and you want "he" or "she", tell me.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------
+USER: warmer
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3950, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2016, 'output_tokens_details': {'thinking_tokens': 1079}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+Hola, I wanted to let you know that the order arrived late because the truck broke down on the road. I already talked to the supplier. The supplier promised me they will send us the missing boxes next week. If you have any questions, just let me know.
+
+CHANGE LIST
+1. Undone earlier. "Hola," is as you wrote it.
+2. "quería avisarte que" | "I wanted to let you know that" | phrase does not translate word for word. Taste: "let you know" sounds softer than "tell you", so I used it for the warmer tone.
+3. "llegó tarde" | "arrived late" | more natural verb in English.
+4. "se averió" | "broke down" | the English verb for a vehicle that fails.
+5. "Ya hablé con el proveedor y me prometió que" | "I already talked to the supplier. The supplier promised me" | split into two short sentences to match your sample. Taste. I repeated "the supplier" so I did not have to guess a gender.
+6. "nos manda las cajas que faltan la próxima semana" | "they will send us the missing boxes next week" | English needs the future tense and a different order. "They" is used for the supplier, with no gender.
+7. "Si tienes alguna duda, dime." | "If you have any questions, just let me know." | "duda" is better as "questions" here, and "dime" becomes the usual English phrase "let me know". Taste: "just" is an extra small word for a friendlier tone. It is not in your text, so you can undo it.
+
+VOICE I USED
+- Short, plain sentences
+- No contractions
+- Simple words, no long words
+- Direct and polite, with a little more friendliness in the small words
+
+QUESTIONS FOR YOU
+None.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in a language not stated. An AI tool was used to translate and edit the text into English, and it was adjusted to a warmer tone at my request. 6 changes are listed, and 1 was undone at the writer's request. This is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and your drafts. I made the text warmer only through small word choices. I did not add an apology or a line like "I hope you are well", because those ideas are not in your text. If you want one, write it or tell me, and I will add it and list it. "Hola" is Spanish, so it stays in an English text only if you want it there. In change 6, "they" stands for the supplier. If the supplier is one person and you want "he" or "she", tell me.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------

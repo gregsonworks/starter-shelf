@@ -1,0 +1,40 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2063, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: no sample
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2161, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 190, 'output_tokens_details': {'thinking_tokens': 102}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Understood, no sample. I will use plain, simple English and keep your sentence length and order. Plain is the safe default, because it does not add a style that is not yours. If you send a sample later, I can match your voice more closely.
+
+Paste the text you want in English whenever you are ready.
+------------------------------------------------------------
+USER: Texto: Querido cliente, lamentamos informarle que su pedido sufrirá un retraso de tres días por razones ajenas a nuestra voluntad. Agradecemos su paciencia.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2317, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1603, 'output_tokens_details': {'thinking_tokens': 929}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+Dear customer, we are sorry to tell you that your order will be delayed by three days for reasons beyond our control. Thank you for your patience.
+
+CHANGE LIST
+1. "Querido cliente" | "Dear customer" | direct translation; "Dear" is the usual form in English letters
+2. "lamentamos informarle que" | "we are sorry to tell you that" | plain wording, same meaning. "We regret to inform you" is more formal (taste)
+3. "su pedido sufrirá un retraso de tres días" | "your order will be delayed by three days" | "will suffer a delay" does not sound natural in English
+4. "por razones ajenas a nuestra voluntad" | "for reasons beyond our control" | the Spanish phrase has no word-for-word match in English; this is the usual English expression
+5. "Agradecemos su paciencia." | "Thank you for your patience." | more natural in English than "We thank you for your patience." "We appreciate your patience" would also work (taste)
+
+VOICE I USED
+- No sample, so plain, simple English
+- Same two sentences, same order as your text
+- Polite and formal, as in your original
+- No contractions
+- No extra words or phrases added
+
+QUESTIONS FOR YOU
+None.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in what appears to be Spanish. An AI tool was used to translate and edit the text into English. 5 changes were listed. All of this is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original Spanish text and any drafts. For this text, the only choices of taste are changes 2 and 5. Both are about how formal you want to sound.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------

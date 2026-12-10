@@ -1,0 +1,125 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2063, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: My sample, which I wrote myself: "I work in a small shop. I like short messages. I do not like long words. Thanks for your time and I hope you are well."
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2207, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 340, 'output_tokens_details': {'thinking_tokens': 196}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Thank you. I have your sample. This is what I took from it:
+
+- Short sentences, usually four to eight words.
+- Plain, short words, with no long or fancy ones.
+- No contractions ("I do not like", not "I don't like").
+- Direct and simple, with a polite, warm close.
+
+Now paste the text you want in English. If it is in another language, tell me which one. I will keep your meaning, show every change, and keep it as plain as your sample.
+------------------------------------------------------------
+USER: Texto: Hola, quería avisarte que el pedido llegó tarde porque el camión se averió en la carretera. Ya hablé con el proveedor y me prometió que la próxima semana nos manda las cajas que faltan. Si tienes alguna duda, dime.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2443, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 3249, 'output_tokens_details': {'thinking_tokens': 2379}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+
+Hello, I wanted to tell you that the order arrived late. This was because the truck broke down on the road. I already spoke with the supplier. They promised me that next week they will send us the missing boxes. If you have any questions, let me know.
+
+CHANGE LIST
+
+1. "Hola," | "Hello," | taste ("Hi" is also possible, but "Hello" is plainer)
+2. "quería avisarte que" | "I wanted to tell you that" | English needs the subject "I"; "tell" is a simple word for "avisar"
+3. "llegó tarde" | "arrived late" | the usual English word for a delivery
+4. "porque el camión se averió en la carretera" (same sentence) | "This was because the truck broke down on the road." | split into a new sentence to keep your sentences short, as in your sample
+5. "se averió" | "broke down" | a phrase that does not translate word for word
+6. "Ya hablé con el proveedor y" | "I already spoke with the supplier." | split into its own short sentence, so "y" is dropped
+7. "me prometió que la próxima semana nos manda" | "They promised me that next week they will send us" | Spanish uses the present tense for the future, English needs "will"; the subject has to be named
+8. "Si tienes alguna duda, dime." | "If you have any questions, let me know." | "duda" is "doubt" in English, but "questions" is what people say here; "let me know" is the natural way to say "dime"
+
+VOICE I USED
+- Short sentences, split from longer ones.
+- Plain, short words.
+- No contractions.
+- Direct and polite, with no added opening or closing lines.
+
+QUESTIONS FOR YOU
+- "El proveedor" does not say if the supplier is a man, a woman or a company. I used "they". Tell me if you want "he" or "she", or "it" for a company.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in what appears to be Spanish. An AI tool was used to translate and edit the text into English. 8 changes are listed. All of this is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original Spanish text and any drafts. For this text, the words I was least sure about are "arrived" (you could use "came") and "they" for the supplier.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------
+USER: undo 1
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 3319, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1386, 'output_tokens_details': {'thinking_tokens': 460}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+
+Hola, I wanted to tell you that the order arrived late. This was because the truck broke down on the road. I already spoke with the supplier. They promised me that next week they will send us the missing boxes. If you have any questions, let me know.
+
+CHANGE LIST
+
+1. Undone. "Hola," is back as you wrote it. No change here now.
+2. "quería avisarte que" | "I wanted to tell you that" | English needs the subject "I"; "tell" is a simple word for "avisar"
+3. "llegó tarde" | "arrived late" | the usual English word for a delivery
+4. "porque el camión se averió en la carretera" (same sentence) | "This was because the truck broke down on the road." | split into a new sentence to keep your sentences short, as in your sample
+5. "se averió" | "broke down" | a phrase that does not translate word for word
+6. "Ya hablé con el proveedor y" | "I already spoke with the supplier." | split into its own short sentence, so "y" is dropped
+7. "me prometió que la próxima semana nos manda" | "They promised me that next week they will send us" | Spanish uses the present tense for the future, English needs "will"; the subject has to be named
+8. "Si tienes alguna duda, dime." | "If you have any questions, let me know." | "duda" is "doubt" in English, but "questions" is what people say here; "let me know" is the natural way to say "dime"
+
+I kept the old numbers so your undo numbers still match.
+
+VOICE I USED
+- Short sentences, split from longer ones.
+- Plain, short words.
+- No contractions.
+- Direct and polite, with no added opening or closing lines.
+
+QUESTIONS FOR YOU
+- "El proveedor" does not say if the supplier is a man, a woman or a company. I used "they". Tell me if you want "he" or "she", or "it" for a company.
+- "Hola" is now a Spanish word at the start of an English text. Is that what you want, or should I go back to "Hello"?
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in what appears to be Spanish. An AI tool was used to translate and edit the text into English. 7 changes are listed (change 1 was undone). All of this is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original Spanish text and any drafts. For this text, the words I was least sure about are "arrived" (you could use "came") and "they" for the supplier.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------
+USER: warmer
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 4250, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2168, 'output_tokens_details': {'thinking_tokens': 1114}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+
+Hola, I wanted to let you know that the order arrived late. This was because the truck broke down on the road. I already talked to the supplier. They promised me that next week they will send us the missing boxes. If you have any questions, just tell me.
+
+CHANGE LIST
+
+I kept the same numbers as before so your undo numbers still match. Changes 2, 6 and 8 are new wording for the warmer version.
+
+1. Undone. "Hola," is back as you wrote it. No change here.
+2. "quería avisarte que" | "I wanted to let you know that" | friendlier than "tell you"; the subject "I" is needed in English (taste)
+3. "llegó tarde" | "arrived late" | the usual English word for a delivery
+4. "porque el camión se averió en la carretera" (same sentence) | "This was because the truck broke down on the road." | split into a new sentence to keep your sentences short, as in your sample
+5. "se averió" | "broke down" | a phrase that does not translate word for word
+6. "Ya hablé con el proveedor y" | "I already talked to the supplier." | split into its own short sentence, so "y" is dropped; "talked to" sounds more spoken and warm than "spoke with" (taste)
+7. "me prometió que la próxima semana nos manda" | "They promised me that next week they will send us" | Spanish uses the present tense for the future, English needs "will"; the subject has to be named
+8. "Si tienes alguna duda, dime." | "If you have any questions, just tell me." | "duda" is "doubt" in English, but "questions" is what people say here; "just tell me" is friendlier than "let me know" (taste)
+
+VOICE I USED
+- Short sentences, split from longer ones.
+- Plain, short words.
+- No contractions.
+- Direct and polite, with no added opening or closing lines.
+- Warmth only from word choice, not from extra sentences.
+
+QUESTIONS FOR YOU
+- "El proveedor" does not say if the supplier is a man, a woman or a company. I used "they". Tell me if you want "he" or "she", or "it" for a company.
+- "Hola" is still a Spanish word at the start of an English text. Is that what you want, or should I go back to "Hello"?
+- I did not add "sorry" or "thank you", because you did not write them. Tell me if you want either one.
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in what appears to be Spanish. An AI tool was used to translate and edit the text into English. 7 changes are listed (change 1 was undone). All of this is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original Spanish text and any drafts. For this text, the words I was least sure about are "arrived" (you could use "came"), "they" for the supplier, and "just tell me", which is a matter of taste.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------

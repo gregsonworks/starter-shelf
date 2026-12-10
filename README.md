@@ -92,3 +92,4 @@ Caveats that ride with this table wherever it is published, in the same size typ
 ---
 
 *Receipts: TS-002 from the batch 3 bench log (grego-test-bench-batch3-2026-11-30.md, three-arm re-run, pooled n=20/arm); TS-007, TS-005, TS-008 from the batch 4 bench log (grego-test-bench-batch4-2026-11-30.md, 300 runs); the combination figure from the Combination Lab run (grego-test-bench/combolab/, 180 runs, 9 arms). NET = WITH minus format only, in every case.*
+- my-own-words, one paste for people who write in their own language, or in English that is not their first language: give a few sentences you wrote yourself, paste your text, and get natural English in your voice, a numbered CHANGE LIST you can undo, QUESTIONS where a sentence could mean two things, and an honest AUTHORSHIP NOTE. It never promises a detector result and refuses to help hide how a text was made. Tested via API on made-up text. See packages/my-own-words/.

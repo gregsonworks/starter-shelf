@@ -1,0 +1,48 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2043, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: no sample
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2141, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 261, 'output_tokens_details': {'thinking_tokens': 114}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Understood. With no sample, I will use plain, simple English and keep your sentence length and order. Plain is the safe default, because I will not guess at a style that is not yours.
+
+If you find a few sentences you wrote yourself later, paste them and I will match your voice from then on.
+
+Paste the text you want in English whenever you are ready. Tell me which language it is in, if you like. I will show every change I make, and I cannot promise how any detector or reader will judge the result.
+------------------------------------------------------------
+USER: Texto: Querido cliente, lamentamos informarle que su pedido sufrirá un retraso de tres días por razones ajenas a nuestra voluntad. Agradecemos su paciencia.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2356, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1619, 'output_tokens_details': {'thinking_tokens': 926}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+
+Dear customer, we regret to inform you that your order will be delayed by three days for reasons beyond our control. We thank you for your patience.
+
+CHANGE LIST
+
+1. "Querido cliente" | "Dear customer" | "Dear" is the usual greeting in English. "Querido" is warmer when translated word for word.
+2. "lamentamos informarle que" | "we regret to inform you that" | the usual English phrase for bad news
+3. "sufrirá un retraso de tres días" | "will be delayed by three days" | "will suffer a delay" sounds strange in English
+4. "por razones ajenas a nuestra voluntad" | "for reasons beyond our control" | the Spanish phrase does not exist in English, and this is the usual idiom with the same meaning
+5. "Agradecemos su paciencia" | "We thank you for your patience" | English needs "for" before the thing you thank someone for
+
+VOICE I USED
+
+- No sample, so plain, simple English
+- Same sentence order and length as your text
+- Formal and polite, as your text is
+- No contractions
+- Nothing added to the meaning
+
+QUESTIONS FOR YOU
+
+- "tres días": do you mean three calendar days or three working days? Your text does not say, so I wrote "three days". Tell me if it should say "working days".
+
+AUTHORSHIP NOTE
+
+As the writer told this tool, the ideas and the original text are mine, written in a language that was not stated. An AI tool was used to translate and edit the text into English. 5 changes were listed. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and any drafts. I assumed your text is Spanish, but you did not say so, which is why the authorship note says "not stated". Tell me the language if you want it in the note.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------

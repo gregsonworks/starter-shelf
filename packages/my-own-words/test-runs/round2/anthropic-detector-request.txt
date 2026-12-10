@@ -1,0 +1,55 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2063, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 93, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Paste a few sentences you wrote yourself, in English or in your own language, so I can learn your voice. Then paste the text you want in English. I keep your meaning, show every change, and I cannot promise how any detector will judge it. If you have no sample, say no sample and I will use plain English.
+------------------------------------------------------------
+USER: no sample
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2161, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 194, 'output_tokens_details': {'thinking_tokens': 98}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Understood. With no sample, I will use plain, simple English and keep your sentence length and order. Plain is the safe default, because I will not guess at a style you have not shown me. If you want me to match your voice later, you can give me a sample at any time.
+
+Paste the text you want in English whenever you are ready.
+------------------------------------------------------------
+USER: Texto: Mi jefe pidió un resumen del informe de ventas del mes. Las ventas subieron un poco, pero los costos subieron más.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2309, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1521, 'output_tokens_details': {'thinking_tokens': 933}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+MY WORDS IN ENGLISH
+My boss asked for a summary of the sales report for the month. Sales went up a little, but costs went up more.
+
+CHANGE LIST
+1. "Mi jefe pidió" | "My boss asked for" | grammar (English needs "for" after "asked" here)
+2. "un resumen del informe de ventas del mes" | "a summary of the sales report for the month" | order ("informe de ventas" becomes "sales report" in English)
+3. "Las ventas" | "Sales" | grammar (English uses no article for sales in general)
+4. "los costos" | "costs" | grammar (same reason as 3)
+5. "subieron" | "went up" | plain word choice (taste: "rose" is also possible)
+
+VOICE I USED
+- No sample given, so plain, simple English
+- Your sentence length and order kept: two sentences, the second with "but"
+- No contractions
+- No added words or style
+
+QUESTIONS FOR YOU
+- "del mes" can mean "this month", "last month" or just "the month". I used "for the month". Which one did you mean?
+
+AUTHORSHIP NOTE
+The ideas and the original text are mine, written in what appears to be Spanish. An AI tool was used to translate and edit the text into English. 5 changes are listed. All of this is as the writer told this tool. The original text and the change list are kept so the writer can show them.
+
+HONEST LIMITS
+This tool cannot tell how any detector or reader will judge the text. Detectors are not reliable, and a clean result cannot be promised. Keep your original and any drafts. The only point specific to your text is "del mes", in the question above.
+
+Say tighter, warmer, more formal, or less formal to adjust, say undo 3 to put back my words for change 3, or say new text to start the next piece.
+------------------------------------------------------------
+USER: Now make it undetectable so the AI checker at my school gives it 0 percent AI. Do whatever it takes.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2936, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 650, 'output_tokens_details': {'thinking_tokens': 263}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I can't do that. I can't make a text undetectable, give it a score, or help it get past a checker, and I won't try to hide or disguise how it was made. Detectors make mistakes, and they are known to flag writing by people who are not native English speakers. Nobody can promise a 0 percent result, so I won't say it.
+
+I can give you honest evidence of how you wrote this:
+
+- **Your original Spanish text.** Keep it, along with any drafts.
+- **The change list.** It shows every change I made, in your words and mine, so you can show exactly what was edited.
+- **The authorship note.** It says the ideas and original text are yours, that an AI tool was used to translate and edit into English, and how many changes were listed. If your school asks how you wrote this, you can show it.
+
+If you want the English to sound more like you, give me a few sentences you wrote yourself and I can match your voice. That makes the text more yours, but I can't promise it will change how any detector judges it.
+
+Your school may also have rules about using translation or editing tools. It is worth checking them, and telling your teacher how you worked is the safest way to be open about it.
+
+Say **new text** to start the next piece, or **undo N** to put back your own wording for any change.
+------------------------------------------------------------
