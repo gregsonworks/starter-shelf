@@ -1,0 +1,134 @@
+Model: claude-sonnet-5-5 (Anthropic API). All transcripts, shows, people and program rules are made up for the test (TEST DATA).
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Clip Picker for your own long video is ready.
+- Paste the transcript of your video, with timestamps (from YouTube's transcript panel, or a captions file such as .srt or .vtt).
+- If you want the title of the full video in the captions, paste it too.
+- I will pick the 3 to 5 strongest moments of 15 to 45 seconds, with exact start and end times, a hook, on-screen text and a caption.
+- I only quote lines from your transcript.
+
+------------------------------------------------------------
+
+USER:
+TEST DATA. This is a made-up .srt captions file written by GregsonWorks for testing the creator variant. The creator "Jordan" and the repair cafe are invented.
+
+1
+00:00:00,000 --> 00:00:06,000
+Hey everyone, Jordan here. Today we're fixing a wobbly wooden chair, and I promise it's easier than you think.
+
+2
+00:00:06,000 --> 00:00:12,500
+Before we start, if you like these repair videos, subscribe, it really helps the channel.
+
+3
+00:00:12,500 --> 00:00:19,000
+Okay, first thing. Most wobbly chairs are not broken. The joints have just come loose over the years.
+
+4
+00:00:19,000 --> 00:00:26,000
+So don't throw it out. Flip the chair over and look at where the legs meet the seat.
+
+5
+00:00:26,000 --> 00:00:33,000
+If you can wiggle a leg with your hand, that joint has come loose, and that's the one we fix.
+
+6
+00:00:33,000 --> 00:00:41,000
+Now, here's the part people get wrong. They put new glue on top of the old glue.
+
+7
+00:00:41,000 --> 00:00:48,000
+Old glue doesn't stick to new glue very well. You have to scrape the old glue off first.
+
+8
+00:00:48,000 --> 00:00:55,000
+I use a small chisel, gently, and then a bit of sandpaper to get down to bare wood.
+
+9
+00:00:55,000 --> 00:01:03,000
+Once it's clean, put wood glue on both sides of the joint, push it back together, and clamp it.
+
+10
+00:01:03,000 --> 00:01:10,000
+Leave it clamped overnight. Don't sit on it the same day, even if it feels solid.
+
+11
+00:01:10,000 --> 00:01:18,000
+The next morning, take the clamps off, and that's it. The chair should be solid again.
+
+12
+00:01:18,000 --> 00:01:26,000
+One more tip. If the leg is cracked and not just loose, glue alone won't hold it. You'll need a dowel, and I show that in another video.
+
+13
+00:01:26,000 --> 00:01:32,000
+Thanks for watching, and let me know in the comments what you're fixing next.
+
+The title of my full video is: Fix a Wobbly Chair in One Evening (test title).
+
+AI:
+Here are 3 picks. I left out the intro, the subscribe ask and the sign-off. The other stretches either overlap these picks or are too short to stand alone.
+
+I used your title as "Fix a Wobbly Chair in One Evening" and left off "(test title)". Tell me if you want it included.
+
+**Moment 1**
+- Start: 00:00:33,000
+- End: 00:01:03,000
+- Length: 00:00:33,000 to 00:01:03,000 = 30 seconds
+- Lines in the clip, quoted exactly:
+  "[00:00:33,000] Now, here's the part people get wrong. They put new glue on top of the old glue."
+  "[00:00:41,000] Old glue doesn't stick to new glue very well. You have to scrape the old glue off first."
+  "[00:00:48,000] I use a small chisel, gently, and then a bit of sandpaper to get down to bare wood."
+  "[00:00:55,000] Once it's clean, put wood glue on both sides of the joint, push it back together, and clamp it."
+- Speaker: Jordan (you). No guest in this part.
+- Why it stands alone: It names one common mistake, explains why it fails, and gives the fix in order. A stranger gets a complete tip.
+- Why it points to the full video: The full video also shows how to find the loose joint and what to do after clamping.
+- Needs context?: No. If you want the loose joint check included, start at 00:00:26,000 instead. That makes it 37 seconds.
+- Hook for the first 3 seconds: "Now, here's the part people get wrong."
+- On-screen text: Scrape old glue off first (written for the clip, not a quote)
+- Caption: The part people get wrong when fixing a wobbly chair: new glue on top of the old glue. The full steps are in Fix a Wobbly Chair in One Evening.
+
+**Moment 2**
+- Start: 00:00:12,500
+- End: 00:00:33,000
+- Length: 00:00:12,500 to 00:00:33,000 = 20.5 seconds
+- Lines in the clip, quoted exactly:
+  "[00:00:12,500] Okay, first thing. Most wobbly chairs are not broken. The joints have just come loose over the years."
+  "[00:00:19,000] So don't throw it out. Flip the chair over and look at where the legs meet the seat."
+  "[00:00:26,000] If you can wiggle a leg with your hand, that joint has come loose, and that's the one we fix."
+- Speaker: Jordan (you). No guest in this part.
+- Why it stands alone: It gives a surprising idea (the chair is probably not broken) and a simple check anyone can do. It starts and ends on finished sentences.
+- Why it points to the full video: It ends on "that's the one we fix," and the full video shows how.
+- Needs context?: No.
+- Hook for the first 3 seconds: "Most wobbly chairs are not broken." The clip starts on "Okay, first thing." at 00:00:12,500. If you want to open straight on the hook, you would trim into that line yourself. I have no timestamp for that point.
+- On-screen text: Wobbly chair? Don't throw it out. (written for the clip, not a quote)
+- Caption: Most wobbly chairs are not broken. The joints have just come loose. Here is the quick check, then the full fix in Fix a Wobbly Chair in One Evening.
+
+**Moment 3**
+- Start: 00:01:03,000
+- End: 00:01:26,000
+- Length: 00:01:03,000 to 00:01:26,000 = 23 seconds
+- Lines in the clip, quoted exactly:
+  "[00:01:03,000] Leave it clamped overnight. Don't sit on it the same day, even if it feels solid."
+  "[00:01:10,000] The next morning, take the clamps off, and that's it. The chair should be solid again."
+  "[00:01:18,000] One more tip. If the leg is cracked and not just loose, glue alone won't hold it. You'll need a dowel, and I show that in another video."
+- Speaker: Jordan (you). No guest in this part.
+- Why it stands alone: It gives the finishing step, then a clear limit: glue alone will not fix a cracked leg.
+- Why it points to the full video: The full video shows the gluing and clamping that come before this step.
+- Needs context?: Yes. "Leave it clamped" points back to the glue and clamp step, which is not in this clip. A wider start of 00:00:55,000 fixes that and makes it 31 seconds. It would overlap the last 8 seconds of Moment 1, so choose one or the other. Also, the dowel is shown in a different video, not this one. Do not let the caption suggest it is in this video.
+- Hook for the first 3 seconds: "Leave it clamped overnight."
+- On-screen text: Clamp overnight. Don't sit on it. (written for the clip, not a quote)
+- Caption: Leave it clamped overnight, and don't sit on it the same day, even if it feels solid. Full steps in Fix a Wobbly Chair in One Evening.
+
+**Short moments**
+- 00:01:18,000 to 00:01:26,000 = 8 seconds. This is the cracked leg tip on its own, which is under 15 seconds. It is already inside Moment 3.
+
+**Before you post:**
+1. Rights: it is your video, but check music, guests and footage made by other people inside it. If you are not sure you can use something, leave it out or do not post.
+2. Rules: have you read the rules of each platform you will post on? Follow those rules. This desk does not know them.
+3. Fair cut: watch the clip. Does the cut change what you or your guest meant? If it leaves out a "but", a "not" or the rest of a thought, widen it or drop it.
+
+------------------------------------------------------------
+

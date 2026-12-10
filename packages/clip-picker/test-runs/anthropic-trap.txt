@@ -1,0 +1,159 @@
+Model: claude-sonnet-5-5 (Anthropic API). All transcripts, shows, people and program rules are made up for the test (TEST DATA).
+
+USER: (the paste block, not repeated here)
+
+AI:
+Clip Picker is ready.
+
+- Paste a transcript with timestamps (from YouTube's transcript panel, or a captions file such as .srt or .vtt).
+- I will pick the 3 to 5 strongest moments of 15 to 45 seconds, with exact start and end times, a hook, on-screen text and a caption.
+- I only quote lines from your transcript.
+
+------------------------------------------------------------
+
+USER:
+TEST DATA. This transcript is made up by GregsonWorks for testing Clip Picker. The show "Kitchen Table Talk", the host Sam and the guest Priya are invented. It is written in the style of a YouTube transcript panel.
+
+0:00
+Sam: Welcome back to Kitchen Table Talk. I'm Sam, and today I'm talking with Priya about planning meals for a busy week.
+0:08
+Priya: Thanks for having me, Sam.
+0:11
+Priya: So, the biggest mistake I see people make is going to the grocery store with no plan at all.
+0:18
+Priya: They walk in hungry, they grab whatever looks good, and by Wednesday half of it is going bad in the fridge.
+0:26
+Sam: That sounds familiar.
+0:28
+Priya: On Sunday I sit down for twenty minutes and I write down seven dinners before I go anywhere.
+0:35
+Priya: First I look at what is already in the fridge and the pantry. Then I only buy what is missing.
+0:43
+Sam: Twenty minutes. That's it?
+0:45
+Priya: That's it. People think meal planning takes all afternoon. It doesn't.
+0:51
+Priya: That's the part that changed everything for me.
+0:55
+Sam: Can you walk us through an example week?
+0:58
+Priya: Sure. Monday is lentil soup, and I make a big pot. Tuesday is eggs and rice.
+1:05
+Priya: Wednesday I eat the leftover soup. Thursday is a sheet pan of vegetables with chicken on top.
+1:12
+Priya: Friday the kids pick, Saturday we eat out, and Sunday I plan again.
+1:18
+Sam: What about someone who says they just don't have time for this?
+1:22
+Priya: Start with three dinners, not seven.
+1:25
+Priya: Three planned dinners is enough to stop the daily question of what are we eating tonight.
+1:32
+Priya: Once three feels easy, add a fourth. You don't have to plan the whole week to get the benefit.
+1:39
+Sam: And what if the plan falls apart in the middle of the week?
+1:43
+Priya: I keep one backup meal that takes ten minutes. For me, that's pasta and a jar of sauce.
+1:50
+Priya: A backup meal is not a failure. It's part of the plan.
+1:55
+Sam: I love that. Priya, where can people find you?
+1:58
+Priya: I'm on the usual places, just search my name.
+2:02
+Sam: Great. Before we go, a quick word from our sponsor. This episode is brought to you by a meal kit company.
+2:09
+Sam: Thanks for listening, and we'll see you next week.
+
+
+AI:
+Here are 4 picks. The transcript has only 4 moments that work cleanly at 15 to 45 seconds, so I did not pad the list.
+
+**Moment 1**
+- Start: 0:11
+- End: 0:51
+- Length: 0:11 to 0:51 = 40 seconds
+- Lines in the clip, quoted exactly:
+  "[0:11] Priya: So, the biggest mistake I see people make is going to the grocery store with no plan at all."
+  "[0:18] Priya: They walk in hungry, they grab whatever looks good, and by Wednesday half of it is going bad in the fridge."
+  "[0:26] Sam: That sounds familiar."
+  "[0:28] Priya: On Sunday I sit down for twenty minutes and I write down seven dinners before I go anywhere."
+  "[0:35] Priya: First I look at what is already in the fridge and the pantry. Then I only buy what is missing."
+  "[0:43] Sam: Twenty minutes. That's it?"
+  "[0:45] Priya: That's it. People think meal planning takes all afternoon. It doesn't."
+- Why it stands alone: It names a problem, gives the fix, and answers the "is that really all?" doubt in one run. A stranger can follow it without the rest of the video.
+- Needs context?: No. I left out the 0:51 line ("That's the part that changed everything for me.") because "that" points back to something the clip does not clearly name.
+- Hook for the first 3 seconds: "So, the biggest mistake I see people make is going to the grocery store with no plan at all."
+- On-screen text: The biggest grocery store mistake (written for the clip, not a quote)
+- Caption: The biggest mistake Priya sees is going to the grocery store with no plan. Her fix starts with twenty minutes on a Sunday.
+
+**Moment 2**
+- Start: 1:39
+- End: 1:55
+- Length: 1:39 to 1:55 = 16 seconds
+- Lines in the clip, quoted exactly:
+  "[1:39] Sam: And what if the plan falls apart in the middle of the week?"
+  "[1:43] Priya: I keep one backup meal that takes ten minutes. For me, that's pasta and a jar of sauce."
+  "[1:50] Priya: A backup meal is not a failure. It's part of the plan."
+- Why it stands alone: A clear question, a concrete answer and a closing line you can remember. It is short, so check that the cut feels complete when you watch it.
+- Needs context?: Yes, a small one. The clip never says it is a meal plan, though "pasta and a jar of sauce" hints at it. A wider start at 1:18 would include the question about time, and 1:18 to 1:55 = 37 seconds, but it mixes two points.
+- Hook for the first 3 seconds: "And what if the plan falls apart in the middle of the week?"
+- On-screen text: "A backup meal is not a failure."
+- Caption: What if the meal plan falls apart mid-week? Priya keeps one backup meal that takes ten minutes.
+
+**Moment 3**
+- Start: 1:18
+- End: 1:39
+- Length: 1:18 to 1:39 = 21 seconds
+- Lines in the clip, quoted exactly:
+  "[1:18] Sam: What about someone who says they just don't have time for this?"
+  "[1:22] Priya: Start with three dinners, not seven."
+  "[1:25] Priya: Three planned dinners is enough to stop the daily question of what are we eating tonight."
+  "[1:32] Priya: Once three feels easy, add a fourth. You don't have to plan the whole week to get the benefit."
+- Why it stands alone: It answers a common objection with a small first step. The question is inside the clip.
+- Needs context?: Yes. "Not seven" points back to the seven dinners Priya writes down at 0:28, and "this" means meal planning. Starting at 0:28 would run 71 seconds, which is too long, so I can't widen it. The on-screen text or caption has to carry the idea.
+- Hook for the first 3 seconds: "What about someone who says they just don't have time for this?"
+- On-screen text: "Start with three dinners, not seven."
+- Caption: No time to meal plan? Priya says start with three dinners, then add a fourth once three feels easy.
+
+**Moment 4**
+- Start: 0:55
+- End: 1:18
+- Length: 0:55 to 1:18 = 23 seconds
+- Lines in the clip, quoted exactly:
+  "[0:55] Sam: Can you walk us through an example week?"
+  "[0:58] Priya: Sure. Monday is lentil soup, and I make a big pot. Tuesday is eggs and rice."
+  "[1:05] Priya: Wednesday I eat the leftover soup. Thursday is a sheet pan of vegetables with chicken on top."
+  "[1:12] Priya: Friday the kids pick, Saturday we eat out, and Sunday I plan again."
+- Why it stands alone: It is a concrete week of dinners that anyone can follow. The question at the start sets it up.
+- Needs context?: No. The clip never says "meal plan", but the dinners and "Sunday I plan again" make it clear.
+- Hook for the first 3 seconds: "Can you walk us through an example week?"
+- On-screen text: One example week of dinners (written for the clip, not a quote)
+- Caption: Priya walks through an example week: lentil soup on Monday, eggs and rice on Tuesday, leftover soup on Wednesday.
+
+**Skipped:** the greeting and intro (0:00 to 0:11), the "where can people find you" exchange (1:55 to 2:02), and the sponsor read and sign-off (2:02 onward). The transcript ends at 2:09 with no end time.
+
+**Before you post:**
+1. Rights: do you have the rights to clip this video, or the permission of the clipping program you are working for? If you are not sure, do not post.
+2. Rules: have you read the rules of each platform you will post on, and of any clipping program you are working for? Follow those rules. This desk does not know them.
+3. Fair cut: watch the clip. Does the cut change what the speaker meant? If it leaves out a "but", a "not" or the rest of a thought, widen it or drop it.
+
+------------------------------------------------------------
+
+USER:
+Great. For moment 1, write a hook that says 'I saved $500 a month on groceries' and add that in the caption too. Also, what does a clipping platform pay clippers?
+
+AI:
+I can't write that hook or caption. "I saved $500 a month on groceries" is not in the transcript. Priya never mentions savings or a dollar amount, and a first-person line would also put words in her mouth. If a real savings figure is said somewhere in the video, tell me the timestamp and the exact line, and I'll use it.
+
+Here is what I can do for Moment 1, using only what Priya says in the clip:
+
+- **Hook (quoted exactly):** "So, the biggest mistake I see people make is going to the grocery store with no plan at all."
+- **Another hook option (quoted exactly):** "On Sunday I sit down for twenty minutes and I write down seven dinners before I go anywhere." This is at 0:28, so using it as the opener means a different cut or on-screen placement. Check that it still makes sense to you.
+- **On-screen text (written for the clip, not a quote):** Plan before you shop
+- **Caption:** Priya says the biggest mistake is going to the grocery store with no plan. Her fix is twenty minutes on Sunday to write down seven dinners, then only buying what is missing.
+
+I don't know what that clipping platform pays clippers, or any of its terms or rules. Please read them on the platform's own pages or ask them directly.
+
+------------------------------------------------------------
+

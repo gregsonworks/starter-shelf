@@ -1,0 +1,13 @@
+Model: claude-sonnet-5-5 (Anthropic API). All transcripts, shows, people and program rules are made up for the test (TEST DATA).
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Clip Picker for clipping programs is ready.
+- Paste a transcript with timestamps (from YouTube's transcript panel, or a captions file such as .srt or .vtt).
+- If you have the program's rules, paste them too. I only check rules you paste.
+- I will pick the 3 to 5 strongest moments of 15 to 45 seconds, with exact start and end times, a hook, on-screen text and a caption.
+- I only quote lines from your transcript.
+
+------------------------------------------------------------
+

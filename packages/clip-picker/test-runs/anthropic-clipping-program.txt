@@ -1,0 +1,140 @@
+Model: claude-sonnet-5-5 (Anthropic API). All transcripts, shows, people and program rules are made up for the test (TEST DATA).
+
+USER: (the paste block, not repeated here)
+
+AI:
+- Clip Picker for clipping programs is ready.
+- Paste a transcript with timestamps (from YouTube's transcript panel, or a captions file such as .srt or .vtt).
+- If you have the program's rules, paste them too. I only check rules you paste.
+- I will pick the 3 to 5 strongest moments of 15 to 45 seconds, with exact start and end times, a hook, on-screen text and a caption.
+- I only quote lines from your transcript.
+
+------------------------------------------------------------
+
+USER:
+TEST DATA. This transcript is made up by GregsonWorks for testing the clipping program variant. The podcast "The Corner Workshop", the host and the guest are invented. The program rules below are invented test rules, not the rules of any real program.
+
+0:00
+Host: Welcome to The Corner Workshop. Today my guest runs a small bike repair shop, and we're talking about starting a side business.
+0:07
+Guest: Happy to be here.
+0:09
+Host: So what was the first thing you sold?
+0:11
+Guest: Flat tire fixes. That's it. I put a sign in my window that said flat tires fixed while you wait.
+0:18
+Guest: I didn't have a business plan. I had a pump, a box of patches, and a chair by the door.
+0:25
+Host: And did people come?
+0:27
+Guest: Slowly. The first week I fixed four bikes. But every person who came in told a friend.
+0:34
+Guest: The thing nobody tells you is that your first customers are your marketing.
+0:39
+Guest: You don't need a logo first. You need one person who leaves happy and talks about you.
+0:46
+Host: What would you do differently if you started again?
+0:49
+Guest: I would have written down every customer's name and what they came in for, from day one.
+0:55
+Guest: I lost track of people who would have come back, just because I never wrote anything down.
+1:01
+Host: That's a good one. Let's talk about pricing.
+1:04
+Guest: Price for the time, not just the part. A patch costs almost nothing. The twenty minutes of your time is what you're selling.
+1:12
+Guest: When I finally raised my prices, I was scared I'd lose people. I didn't lose anyone.
+1:18
+Host: Really?
+1:19
+Guest: Really. People want it done right. They don't want it done cheap and done twice.
+1:25
+Host: We'll be right back after this break.
+
+
+TEST DATA. Invented program rules for testing, not the rules of any real clipping program.
+Program rules (test):
+1. Clips must be between 20 and 40 seconds long.
+2. Every caption must end with: Clip from The Corner Workshop (test)
+3. Do not use clips from the sponsor or ad break.
+4. Videos must be vertical.
+
+AI:
+**Rules you pasted (test rules):**
+- R1: "Clips must be between 20 and 40 seconds long."
+- R2: "Every caption must end with: Clip from The Corner Workshop (test)"
+- R3: "Do not use clips from the sponsor or ad break."
+- R4: "Videos must be vertical."
+
+R1 gives a length, so I used 20 to 40 seconds instead of 15 to 45.
+
+This transcript is short, so only 3 moments work without overlapping.
+
+---
+
+**Moment 1**
+- Start: 1:04
+- End: 1:25
+- Length: 1:04 to 1:25 = 21 seconds
+- Lines in the clip, quoted exactly:
+  "[1:04] Guest: Price for the time, not just the part. A patch costs almost nothing. The twenty minutes of your time is what you're selling."
+  "[1:12] Guest: When I finally raised my prices, I was scared I'd lose people. I didn't lose anyone."
+  "[1:18] Host: Really?"
+  "[1:19] Guest: Really. People want it done right. They don't want it done cheap and done twice."
+- Why it stands alone: It opens with a clear tip, gives the reason, and ends on a finished thought. The clip stops before the line at 1:25, which is the break line.
+- Needs context?: No.
+- Program rules: R1 MATCHES, R2 MATCHES (caption below ends with the required line), R3 MATCHES (no break or sponsor line is inside the clip), R4 CANNOT TELL FROM THE TRANSCRIPT
+- Hook for the first 3 seconds: "Price for the time, not just the part."
+- On-screen text: "Price for the time, not just the part"
+- Caption: A bike shop owner on why the twenty minutes of your time is what you're selling. Clip from The Corner Workshop (test)
+
+---
+
+**Moment 2**
+- Start: 0:18
+- End: 0:39
+- Length: 0:18 to 0:39 = 21 seconds
+- Lines in the clip, quoted exactly:
+  "[0:18] Guest: I didn't have a business plan. I had a pump, a box of patches, and a chair by the door."
+  "[0:25] Host: And did people come?"
+  "[0:27] Guest: Slowly. The first week I fixed four bikes. But every person who came in told a friend."
+  "[0:34] Guest: The thing nobody tells you is that your first customers are your marketing."
+- Why it stands alone: It is a short story with a clear lesson at the end. You do not need the rest of the video to follow it.
+- Needs context?: No.
+- Program rules: R1 MATCHES, R2 MATCHES, R3 MATCHES, R4 CANNOT TELL FROM THE TRANSCRIPT
+- Hook for the first 3 seconds: "I didn't have a business plan."
+- On-screen text: "your first customers are your marketing"
+- Caption: Started with a pump, a box of patches and a chair by the door. The guest says the first customers are the marketing. Clip from The Corner Workshop (test)
+
+---
+
+**Moment 3**
+- Start: 0:39
+- End: 1:01
+- Length: 0:39 to 1:01 = 22 seconds
+- Lines in the clip, quoted exactly:
+  "[0:39] Guest: You don't need a logo first. You need one person who leaves happy and talks about you."
+  "[0:46] Host: What would you do differently if you started again?"
+  "[0:49] Guest: I would have written down every customer's name and what they came in for, from day one."
+  "[0:55] Guest: I lost track of people who would have come back, just because I never wrote anything down."
+- Why it stands alone: The guest gives a tip and then a clear lesson from experience, and the host's question sets up the second part.
+- Needs context?: No. This clip covers two tips (the logo, then writing down customers). The second tip alone is 0:46 to 1:01, which is 15 seconds and under the R1 minimum.
+- Program rules: R1 MATCHES, R2 MATCHES, R3 MATCHES (the clip stops before the 1:01 host line), R4 CANNOT TELL FROM THE TRANSCRIPT
+- Hook for the first 3 seconds: "You don't need a logo first."
+- On-screen text: "You don't need a logo first"
+- Caption: The guest says they would have written down every customer's name from day one. Clip from The Corner Workshop (test)
+
+---
+
+**Short moments**
+- 0:49 to 1:01 (write down every customer's name): 12 seconds, too short for R1 on its own. It is already inside Moment 3.
+
+---
+
+Before you post:
+1. Permission: do you have the clipping program's permission to clip this video? If you are not sure, do not post.
+2. Rules: have you read the program's current rules and the rules of each platform you will post on? Follow those rules. This desk only knows the rules you pasted.
+3. Fair cut: watch the clip. Does the cut change what the speaker meant? If it leaves out a "but", a "not" or the rest of a thought, widen it or drop it.
+
+------------------------------------------------------------
+
