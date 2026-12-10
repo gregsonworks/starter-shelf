@@ -1,0 +1,4 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2928, output tokens 129):
+Names and locations only, never key values. If you paste a value, I will not repeat it, and you should treat that secret as exposed. For each secret your agents and tools use, tell me its name (for example OPENAI_API_KEY), every place it lives (a file, an app, a chat, a log) and which agents or tools can reach it. I only know what you list. Say ask me questions if you want help remembering where things are.
+------------------------------------------------------------

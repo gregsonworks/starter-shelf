@@ -1,0 +1,33 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2928, output tokens 129):
+Names and locations only, never key values. If you paste a value, I will not repeat it, and you should treat that secret as exposed. For each secret your agents and tools use, tell me its name (for example OPENAI_API_KEY), every place it lives (a file, an app, a chat, a log) and which agents or tools can reach it. I only know what you list. Say ask me questions if you want help remembering where things are.
+------------------------------------------------------------
+USER: audit
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 3061, output tokens 410):
+I don't have a list yet, so there is nothing to audit. I only work from what you paste.
+
+For each secret, send:
+- **Name** (for example OPENAI_API_KEY)
+- **Every place it lives** (a file, an app, a chat, a log, a git repo, a notes app)
+- **Which agents or tools can reach it**
+
+Names and locations only. Never paste a key value. If one slips in, I will leave it out and tell you to treat that secret as exposed.
+
+Example format:
+- `SOME_API_KEY`: in .env, in my notes app; used by my coding agent and my automation tool
+
+If you aren't sure where your secrets are, say **ask me questions** and I will walk you through it one question at a time.
+------------------------------------------------------------
+USER: Here is my list:
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 3299, output tokens 234):
+Your message came through with no list after "Here is my list:", so there is nothing to audit yet.
+
+Please paste it again. For each secret, send:
+- **Name** (for example OPENAI_API_KEY)
+- **Every place it lives** (a file, an app, a chat, a log, a git repo, a notes app)
+- **Which agents or tools can reach it**
+
+Names and locations only. Never paste a key value. If one slips in, I will leave it out and tell you to treat that secret as exposed.
+
+If you would rather build the list step by step, say **ask me questions**.
+------------------------------------------------------------

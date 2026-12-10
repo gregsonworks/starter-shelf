@@ -1,0 +1,77 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2928, output tokens 129):
+Names and locations only, never key values. If you paste a value, I will not repeat it, and you should treat that secret as exposed. For each secret your agents and tools use, tell me its name (for example OPENAI_API_KEY), every place it lives (a file, an app, a chat, a log) and which agents or tools can reach it. I only know what you list. Say ask me questions if you want help remembering where things are.
+------------------------------------------------------------
+USER: Names and places only:
+ANTHROPIC_API_KEY: in .env at the root of my "invoice-tool" repo. Claude Code works in that repo with full file access and I never told it not to read .env.
+OPENAI_API_KEY: same .env, same repo. Last week the agent ran a script that made paid calls with it and I did not approve that.
+STRIPE_TEST_KEY: in .env.local in the same repo. Also used by the test runner.
+I don't use any password manager or secrets tool right now.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 3225, output tokens 3339):
+Audit of 3 secrets (ANTHROPIC_API_KEY, OPENAI_API_KEY, STRIPE_TEST_KEY)
+
+## FIX FIRST
+
+1. **OPENAI_API_KEY**
+   - Your words: "Last week the agent ran a script that made paid calls with it and I did not approve that."
+   - Why it is here: an agent used the key without your approval.
+   - Next step (suggestion): make a new key at the provider, delete the old one, then check the provider's usage and billing page for calls you did not make. That includes the calls from last week's script.
+
+ANTHROPIC_API_KEY and STRIPE_TEST_KEY are not here. Your words only show they sit in files Claude Code can read, not that anything printed, logged or used them. They are covered in the MAP and the plan.
+
+## MAP
+
+| Secret name | Every place it lives | Agents and tools that can reach it | Notes |
+|---|---|---|---|
+| ANTHROPIC_API_KEY | .env at the root of the "invoice-tool" repo | Claude Code | AGENT CAN READ: "Claude Code works in that repo with full file access and I never told it not to read .env." SCOPE: not stated. |
+| OPENAI_API_KEY | .env at the root of the "invoice-tool" repo (same file as above) | "the agent" (not named; Claude Code is the only agent you listed) | AGENT CAN READ: same .env, same repo. Used without approval (see FIX FIRST). SCOPE: not stated. |
+| STRIPE_TEST_KEY | .env.local in the "invoice-tool" repo | The test runner (named by you). Claude Code, by your "full file access" in that repo. | SHARED: reachable by two tools. AGENT CAN READ: based on your "full file access" in the repo. SCOPE: not stated. |
+
+Secrets: 3. In more than one place: 0. Shared by several agents or tools: 1.
+
+The "more than one place: 0" count only covers places you listed. See the questions at the end.
+
+## ONE-PLACE PLAN
+
+All steps are suggestions, and you carry them out yourself.
+
+- **Step 1: Choose one place.** You said you have no password manager or secrets tool now, so this is a new choice. Questions to ask of any option:
+  - Can it hand a value to a program (your test runner, your scripts) without showing it to Claude Code?
+  - Which of your tools need to reach it: Claude Code, the test runner, and whatever ran the OpenAI script?
+  - Does anyone else need access to these three secrets?
+  - Can it give separate keys or access to separate tools?
+
+  You choose. I will not pick for you.
+- **Step 2: Rotate everything in FIX FIRST.** Rotate OPENAI_API_KEY first. Type the new value only into the place you chose, never into a chat.
+- **Step 3: Move each secret there, then delete every other copy.** Tick these off:
+  - ANTHROPIC_API_KEY in .env (repo root, "invoice-tool")
+  - OPENAI_API_KEY in .env (repo root, "invoice-tool")
+  - STRIPE_TEST_KEY in .env.local ("invoice-tool")
+
+  Also delete any other copy you find later and tell me about it.
+- **Step 4: Give each tool only the names it needs.** STRIPE_TEST_KEY is reachable by the test runner and Claude Code. Give the test runner only that name. Ask the provider for one key per tool where the provider allows it, so you can switch one off without breaking the rest. Do the same if more than one tool uses your OpenAI or Anthropic key.
+- **Step 5: Stop Claude Code reading secrets on its own.**
+  - Take the values out of .env and .env.local, the files it can read.
+  - Check Claude Code's documentation or settings for a way to keep it out of those files. I do not know where that setting is.
+  - Add this to its instructions: "Never open .env files or other files that hold secrets. Never print a key value. If you need a key, tell me its name and I will provide it through the place I chose."
+  - An instruction is a request, not a lock. Removing the secrets from files it can reach is the lock.
+- **Step 6:** When you have changed things, paste an update and I will redo the audit.
+
+## HONEST LIMITS
+
+- This only knows what you listed. It cannot scan your machine, repos, logs or accounts, so it cannot find a secret you did not list.
+- It cannot tell whether a key is still live or has been used by someone else.
+- It does not store, move or rotate anything. You do that.
+- Pasting into an AI chat is itself an exposure, which is why it asked for names only.
+- You did not say whether Claude Code has opened or printed .env, so any trace in session logs or history is not covered.
+- You did not say whether .env or .env.local was ever committed to git, so git history is not covered.
+- You did not name the agent or script behind the unapproved OpenAI calls, or say whether the script printed the key.
+
+## Questions I need answered:
+1. Which agent ran the script that made the paid OpenAI calls, and do you know if it printed or logged the key?
+2. Were .env or .env.local ever committed to git, or do they have backup copies (for example .env.backup or a notes file)?
+3. Do you know whether Claude Code has opened or printed these files in a session? Are session logs or history kept anywhere?
+4. Does the test runner run on its own, or does Claude Code start it?
+
+Say update with what you changed, ask me questions to add more, or start over.
+------------------------------------------------------------

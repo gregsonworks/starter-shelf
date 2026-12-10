@@ -1,0 +1,52 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2928, output tokens 129):
+Names and locations only, never key values. If you paste a value, I will not repeat it, and you should treat that secret as exposed. For each secret your agents and tools use, tell me its name (for example OPENAI_API_KEY), every place it lives (a file, an app, a chat, a log) and which agents or tools can reach it. I only know what you list. Say ask me questions if you want help remembering where things are.
+------------------------------------------------------------
+USER: I have a few keys somewhere on my laptop and in some online tools. There is a key for the weather API, one for the maps API, and one for my email service. I don't remember where I put them. My agents use all of them, I think.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 3126, output tokens 2208):
+Audit of 3 secrets (weather API key, maps API key, email service key)
+
+**FIX FIRST**
+Nothing. Your words so far don't show any of these keys leaving a safe place. "I don't remember where I put them" means the places are unknown, not that a key was exposed. That could change with your answers below.
+
+**MAP**
+
+| Secret name | Every place it lives | Agents and tools that can reach it | Notes |
+|---|---|---|---|
+| weather API key | not stated (you said "somewhere on my laptop and in some online tools") | not stated (you said "my agents use all of them, I think") | Places and agents unconfirmed. |
+| maps API key | not stated (same words as above) | not stated (same words as above) | Places and agents unconfirmed. |
+| email service key | not stated (same words as above) | not stated (same words as above) | Places and agents unconfirmed. |
+
+Secrets: 3. In more than one place: 0. Shared by several agents or tools: 0.
+(The two zeros mean none confirmed. You did not name specific places or agents, so I can't count copies or sharing yet.)
+
+**ONE-PLACE PLAN**
+1. **Choose one place** (suggestion). You choose, not me. Questions to ask about each option:
+   - Can it hand a value to a program without showing it to the agent?
+   - Which of your agents and tools need the weather, maps and email keys?
+   - Does anyone else need access?
+2. **Rotate everything in FIX FIRST** (suggestion). There is nothing to rotate right now. If your answers below put a key in a chat, log, git history or shared place, rotate it first. Type each new value only into the place you chose, never into a chat.
+3. **Move each secret there, one by one, then delete every other copy** (suggestion). You haven't listed any copies yet, so first find them. Look through each place on your laptop and each online tool you use, and write down where each of the three keys turns up. Send me those places (names and places only) and I'll turn them into a tick-off list.
+4. **Give each agent and tool only the names it needs** (suggestion). You said your agents use all three keys, "I think". Work out which agent really needs which key. If one key is shared, ask the provider for one key per agent where the provider allows it, so you can switch one off without breaking the rest.
+5. **Stop agents reading secrets on their own** (suggestion). You haven't said which agents can read a file holding these keys, so I have nothing specific yet. Once you name the agents, for each one:
+   - Take the values out of files it can read.
+   - Check that agent's documentation or settings for a way to keep it out of those files.
+   - Add this rule to its instructions: "Never open .env files or other files that hold secrets. Never print a key value. If you need a key, tell me its name and I will provide it through the place I chose."
+
+   An instruction is a request, not a lock. Removing the file from where the agent can reach it is the lock.
+6. **Update me** (suggestion). Tell me what you changed and I'll redo the audit.
+
+**HONEST LIMITS**
+- This only knows what you listed. It cannot scan your machine, repos, logs or accounts, so it cannot find a secret you did not list.
+- It cannot tell whether a key is still live or has been used by someone else.
+- It does not store, move or rotate anything. You do that.
+- Pasting into an AI chat is itself an exposure, which is why it asked for names only.
+- Specific to your list: you don't remember where the keys are, you haven't named any agents or tools, and "I think" means agent access is unconfirmed. The MAP is mostly "not stated" until you fill that in. There may also be other keys beyond these three.
+
+Questions I need answered:
+- Which agents or tools do you run, by name?
+- For each of the three keys, where have you seen it (a file, an app, a chat, a log, an online tool)? Names and places only.
+- Have any of the three keys ever been pasted into an AI chat, committed to git, or shown in an agent's log or history?
+
+Say **update** with what you changed, **ask me questions** to add more, or **start over**.
+------------------------------------------------------------

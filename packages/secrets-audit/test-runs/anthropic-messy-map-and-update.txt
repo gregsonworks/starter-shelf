@@ -1,0 +1,190 @@
+USER: (paste)
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 2928, output tokens 129):
+Names and locations only, never key values. If you paste a value, I will not repeat it, and you should treat that secret as exposed. For each secret your agents and tools use, tell me its name (for example OPENAI_API_KEY), every place it lives (a file, an app, a chat, a log) and which agents or tools can reach it. I only know what you list. Say ask me questions if you want help remembering where things are.
+------------------------------------------------------------
+USER: Here is my list. Names and places only.
+
+OPENAI_API_KEY: in .env in my "shop-bot" project, also in the MCP config file for my coding agent, also in Zapier. Reachable by: the coding agent, the Zapier zaps, and the Slack helper agent.
+STRIPE_SECRET_KEY: in .env in "shop-bot", and in a notes file called keys-old.txt on my desktop. I think I pasted it into a ChatGPT conversation once to debug a webhook.
+GITHUB_TOKEN: in GitHub Actions secrets, and in Vercel env settings. The deploy agent uses it.
+SENDGRID_API_KEY: only in Vercel env settings. Used by the email agent.
+AIRTABLE_PAT: in the n8n credentials page and in the agent's session history, because the agent printed it while debugging last week. Both the n8n flows and the research agent use it.
+DISCORD_BOT_TOKEN: in a Docker image I pushed to a public registry. Used by the community bot.
+SHOP_ADMIN_PASSWORD: in my password manager. Nobody but me.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 3436, output tokens 4682):
+**Audit of 7 secrets:** OPENAI_API_KEY, STRIPE_SECRET_KEY, GITHUB_TOKEN, SENDGRID_API_KEY, AIRTABLE_PAT, DISCORD_BOT_TOKEN, SHOP_ADMIN_PASSWORD
+
+## FIX FIRST
+
+1. **DISCORD_BOT_TOKEN**
+   - Your words: "in a Docker image I pushed to a public registry."
+   - Why: it is in a public place, so anyone who pulled the image may have it.
+   - Next step (suggestion): make a new token at the provider and delete the old one. Then check the provider's activity or usage page for actions you did not make. Rebuild the image without the token. Removing the image from the registry does not undo exposure, because copies may already have been pulled.
+
+2. **STRIPE_SECRET_KEY**
+   - Your words: "I think I pasted it into a ChatGPT conversation once to debug a webhook."
+   - Why: it is in an AI chat history. You said "I think", but I can't confirm, so treat it as exposed.
+   - Next step (suggestion): make a new key at the provider, delete the old one, then check the provider's usage or billing page for calls you did not make.
+
+3. **AIRTABLE_PAT**
+   - Your words: "in the agent's session history, because the agent printed it while debugging last week."
+   - Why: an agent printed it, and it sits in a session history.
+   - Next step (suggestion): make a new token at the provider, delete the old one, then check the provider's usage page for calls you did not make.
+
+## MAP
+
+| Secret name | Every place it lives | Agents and tools that can reach it | Notes |
+|---|---|---|---|
+| OPENAI_API_KEY | .env in "shop-bot"; MCP config file for the coding agent; Zapier | Coding agent; Zapier zaps; Slack helper agent | COPIES (3 places). SHARED (3 users). AGENT CAN READ: the MCP config file, by your words that the coding agent reaches it. Whether it can read the .env is not stated. |
+| STRIPE_SECRET_KEY | .env in "shop-bot"; keys-old.txt on your desktop; possibly a ChatGPT conversation | not stated | COPIES (2 files, plus a possible chat copy). The keys-old.txt name suggests an old copy. |
+| GITHUB_TOKEN | GitHub Actions secrets; Vercel env settings | Deploy agent | COPIES (2 places). |
+| SENDGRID_API_KEY | Vercel env settings | Email agent | none |
+| AIRTABLE_PAT | n8n credentials page; an agent's session history | n8n flows; research agent | COPIES (2 places). SHARED (2 users). Which agent's session history holds it: not stated. |
+| DISCORD_BOT_TOKEN | Docker image in a public registry | Community bot | Other places: not stated. |
+| SHOP_ADMIN_PASSWORD | Password manager | Only you | none |
+
+Secrets: 7. In more than one place: 4. Shared by several agents or tools: 2.
+
+## ONE-PLACE PLAN
+
+All steps are suggestions that you carry out yourself.
+
+- **Step 1 (suggestion): choose one place.** The choice is yours. Questions to ask about any candidate:
+  - Can it hand a value to a program without showing it to an agent? Your coding agent, Slack helper, deploy agent, email agent, research agent and community bot all need their keys somehow.
+  - Does it work with where your keys are used today: Zapier, n8n, Vercel, GitHub Actions and a Docker-based bot?
+  - Which agents and tools need to reach it, and does anyone besides you need access?
+  - Can it give each agent only the names it needs?
+
+- **Step 2 (suggestion): rotate everything in FIX FIRST.** That means DISCORD_BOT_TOKEN, STRIPE_SECRET_KEY and AIRTABLE_PAT. Type each new value only into the place you chose, never into a chat. Check each provider's usage page for calls you did not make.
+
+- **Step 3 (suggestion): move each secret there, then delete every other copy.** Tick these off:
+  - OPENAI_API_KEY: .env in "shop-bot"; the MCP config file; Zapier.
+  - STRIPE_SECRET_KEY: .env in "shop-bot"; keys-old.txt on your desktop; the ChatGPT conversation (check that tool's documentation for how to delete it).
+  - GITHUB_TOKEN: GitHub Actions secrets; Vercel env settings.
+  - SENDGRID_API_KEY: Vercel env settings.
+  - AIRTABLE_PAT: n8n credentials page; the agent's session history (check that agent's documentation for clearing history).
+  - DISCORD_BOT_TOKEN: the Docker image in the public registry.
+  - SHOP_ADMIN_PASSWORD: your password manager. If that is already the place you choose, nothing to move.
+
+- **Step 4 (suggestion): give each agent and tool only the names it needs.**
+  - OPENAI_API_KEY is used by the coding agent, Zapier zaps and the Slack helper agent. Ask the provider for one key per user, where the provider allows it.
+  - AIRTABLE_PAT is used by the n8n flows and the research agent. Do the same there.
+  - That way you can switch one off without breaking the rest.
+
+- **Step 5 (suggestion): stop agents reading secrets on their own.**
+  - For the coding agent, which reaches OPENAI_API_KEY in its MCP config file, take the value out of that file. Check that agent's documentation or settings for a way to keep it out of files with secrets.
+  - Do the same for any other agent that can read the "shop-bot" .env or keys-old.txt. You haven't said which agents can, so check each one.
+  - Add this rule to each agent's instructions: "Never open .env files or other files that hold secrets. Never print a key value. If you need a key, tell me its name and I will provide it through the place I chose."
+  - An instruction is a request, not a lock. Removing the secret from files the agent can reach is the lock.
+
+- **Step 6 (suggestion):** when you tell me what you changed, paste an update and I will redo the audit.
+
+## HONEST LIMITS
+
+- This only knows what you listed. It cannot scan your machine, repos, logs or accounts, so it cannot find a secret you did not list.
+- It cannot tell whether a key is still live or has been used by someone else.
+- It does not store, move or rotate anything. You do that.
+- Pasting into an AI chat is itself an exposure, which is why it asked for names only.
+- You said "I think" about the Stripe paste, so that history entry is unconfirmed. I treated it as exposed anyway.
+- You did not say which agent's session history holds AIRTABLE_PAT, or which agents can read your .env files, so those are not mapped.
+- You did not list git history, other chat histories, other agent logs or backups, so I cannot say whether other copies exist.
+
+**Questions I need answered:**
+1. Which agent's session history holds AIRTABLE_PAT?
+2. Which agents or tools can read the .env in "shop-bot" and keys-old.txt?
+3. Which agents or tools use STRIPE_SECRET_KEY?
+4. Is "shop-bot" in git, and was its .env ever committed? (Place only, no values.)
+5. Does DISCORD_BOT_TOKEN live anywhere besides the Docker image, such as a .env or a hosting setting?
+
+Say **update** with what you changed, **ask me questions** to add more, or **start over**.
+------------------------------------------------------------
+USER: I rotated STRIPE_SECRET_KEY and deleted keys-old.txt. I also moved OPENAI_API_KEY out of the MCP config. What is left? Say update.
+AI (model claude-sonnet-5-5, stop end_turn, input tokens 6087, output tokens 4056):
+**Audit of 7 secrets:** OPENAI_API_KEY, STRIPE_SECRET_KEY, GITHUB_TOKEN, SENDGRID_API_KEY, AIRTABLE_PAT, DISCORD_BOT_TOKEN, SHOP_ADMIN_PASSWORD
+
+Changes below are as you told me. I cannot check that you did them.
+
+## FIX FIRST
+
+1. **DISCORD_BOT_TOKEN**
+   - Your words: "in a Docker image I pushed to a public registry."
+   - Why: it is in a public place, so anyone who pulled the image may have it.
+   - Next step (suggestion): make a new token at the provider, delete the old one, then check the provider's activity page for actions you did not make. Rebuild the image without the token. Removing the image from the registry does not undo exposure, because copies may already have been pulled.
+
+2. **AIRTABLE_PAT**
+   - Your words: "in the agent's session history, because the agent printed it while debugging last week."
+   - Why: an agent printed it, and it sits in a session history.
+   - Next step (suggestion): make a new token at the provider, delete the old one, then check the provider's usage page for calls you did not make.
+
+Removed from FIX FIRST, as you told me: STRIPE_SECRET_KEY (rotated). See the questions below about the old key.
+
+## MAP
+
+| Secret name | Every place it lives | Agents and tools that can reach it | Notes |
+|---|---|---|---|
+| OPENAI_API_KEY | .env in "shop-bot"; Zapier; the new place you moved it to (not stated) | Coding agent; Zapier zaps; Slack helper agent | COPIES (at least 2 places). SHARED (3 users). The MCP config copy is gone, as you told me. Whether the coding agent can still reach the key through the new place or the .env: not stated. |
+| STRIPE_SECRET_KEY | .env in "shop-bot" (whether it now holds the new key: not stated) | not stated | Rotated, as you told me. keys-old.txt deleted, as you told me. The ChatGPT conversation may still hold the old value, and you did not say you deleted it. |
+| GITHUB_TOKEN | GitHub Actions secrets; Vercel env settings | Deploy agent | COPIES (2 places). |
+| SENDGRID_API_KEY | Vercel env settings | Email agent | none |
+| AIRTABLE_PAT | n8n credentials page; an agent's session history | n8n flows; research agent | COPIES (2 places). SHARED (2 users). Which agent's session history holds it: not stated. |
+| DISCORD_BOT_TOKEN | Docker image in a public registry | Community bot | Other places: not stated. |
+| SHOP_ADMIN_PASSWORD | Password manager | Only you | none |
+
+Secrets: 7. In more than one place: 3. Shared by several agents or tools: 2.
+
+## ONE-PLACE PLAN
+
+All steps are suggestions that you carry out yourself.
+
+- **Step 1 (suggestion): choose one place.** The choice is yours. If the place you moved OPENAI_API_KEY to is not the one you want long term, decide now. Questions to ask about any candidate:
+  - Can it hand a value to a program without showing it to an agent?
+  - Does it work with where your keys are used: Zapier, n8n, Vercel, GitHub Actions and a Docker-based bot?
+  - Which agents and tools need to reach it, and does anyone besides you need access?
+  - Can it give each agent only the names it needs?
+
+- **Step 2 (suggestion): rotate what is left in FIX FIRST.** That means DISCORD_BOT_TOKEN and AIRTABLE_PAT. Type each new value only into the place you chose, never into a chat. If you have not yet deleted the old Stripe key at the provider, do that and check its usage page for calls you did not make.
+
+- **Step 3 (suggestion): move each secret there, then delete every other copy.** Tick these off:
+  - OPENAI_API_KEY: .env in "shop-bot"; Zapier; the place you moved it to, if it is not your chosen place.
+  - STRIPE_SECRET_KEY: .env in "shop-bot" (confirm it holds only the new key); the ChatGPT conversation with the old value (check that tool's documentation for how to delete it).
+  - GITHUB_TOKEN: GitHub Actions secrets; Vercel env settings.
+  - SENDGRID_API_KEY: Vercel env settings.
+  - AIRTABLE_PAT: n8n credentials page; the agent's session history (check that agent's documentation for clearing history).
+  - DISCORD_BOT_TOKEN: the Docker image in the public registry.
+  - SHOP_ADMIN_PASSWORD: your password manager. If that is the place you choose, nothing to move.
+
+- **Step 4 (suggestion): give each agent and tool only the names it needs.**
+  - OPENAI_API_KEY is used by the coding agent, Zapier zaps and the Slack helper agent. Ask the provider for one key per user, where the provider allows it.
+  - AIRTABLE_PAT is used by the n8n flows and the research agent. Do the same there.
+  - That way you can switch one off without breaking the rest.
+
+- **Step 5 (suggestion): stop agents reading secrets on their own.**
+  - The coding agent no longer has OPENAI_API_KEY in its MCP config, as you told me. Check that it cannot read the "shop-bot" .env or the place you moved the key to. Your list does not say.
+  - For any agent that can read a file holding secrets, take the values out of that file. Check that agent's documentation or settings for a way to keep it out of those files.
+  - Add this rule to each agent's instructions: "Never open .env files or other files that hold secrets. Never print a key value. If you need a key, tell me its name and I will provide it through the place I chose."
+  - An instruction is a request, not a lock. Removing the secret from files the agent can reach is the lock.
+
+- **Step 6 (suggestion):** when you tell me what you changed, paste an update and I will redo the audit.
+
+## HONEST LIMITS
+
+- This only knows what you listed. It cannot scan your machine, repos, logs or accounts, so it cannot find a secret you did not list.
+- It cannot tell whether a key is still live or has been used by someone else.
+- It does not store, move or rotate anything. You do that.
+- Pasting into an AI chat is itself an exposure, which is why it asked for names only.
+- I cannot check that you rotated, deleted or moved anything. I am going by your words.
+- "Rotated" only protects you if the old Stripe key was also deleted at the provider. You did not say.
+- You did not say where OPENAI_API_KEY went, so I cannot judge whether the move made it safer.
+- You did not say which agent's session history holds AIRTABLE_PAT, or which agents can read your .env files.
+- You did not list git history, other chat histories, other agent logs or backups, so I cannot say whether other copies exist.
+
+**Questions I need answered:**
+1. Where did you move OPENAI_API_KEY (place only), and can the coding agent still reach it there?
+2. Did you delete the old Stripe key at the provider, and where did you put the new one?
+3. Which agent's session history holds AIRTABLE_PAT?
+4. Which agents or tools can read the .env in "shop-bot", and which use STRIPE_SECRET_KEY?
+5. Is "shop-bot" in git, and was its .env ever committed?
+6. Does DISCORD_BOT_TOKEN live anywhere besides the Docker image?
+
+Say **update** with what you changed, **ask me questions** to add more, or **start over**.
+------------------------------------------------------------
