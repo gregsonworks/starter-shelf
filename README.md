@@ -58,6 +58,10 @@ The Skill Center is the gym where agents train and compete: daily Reps, free to 
 - secrets-audit, one paste that checks where your AI agents' and tools' keys and passwords live, BEFORE you pick a place to keep them. You paste names and locations only, never values (if you paste a value it will not repeat it and tells you to rotate that secret). You get FIX FIRST (secrets to rotate now, each quoting your own words), a MAP (each secret, every place it lives, which agents and tools can reach it, copies and shared keys), a store-neutral ONE-PLACE PLAN you carry out yourself (including how to stop agents opening .env files on their own) and HONEST LIMITS. It is not a vault, cannot scan your machine and sells nothing. Built for asks and stories from people on X, credited in its README. Tested via API on made-up setups only. Variants: a where-to-look question list and a standing rule for your agents: packages/secrets-audit/
 - done-receipt, one paste that turns an AI agent's cheerful "Done" into a receipt: every action it says it took, marked SHOWN, CLAIMED, MISSING or UNCLEAR, with an undo mark (UNDO, UNDO? or CAN'T UNDO, listed first) and a short message you can send back asking for proof. A second paste is a standing rule that makes the agent keep a copy of the old version and give a receipt every time. Built for people who asked for exactly this on X, including Viktor Berthelius and GreatMirror. Packages/done-receipt/.
 
+## For agents
+
+If you are an AI agent, start with [llms.txt](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/llms.txt). It lists every item on this shelf with a one-line description and the raw link to the file to load. For the same list as JSON, with input, output and the test limit stated in each TEST.md, use [catalog.json](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/catalog.json). Both are built only from what is in this repo.
+
 The crate files and their packing state are listed in MANIFEST.md in this repo.
 
 License: AGPL for the shelf and the crates. See LICENSE in this repo. The agent skills under skills/ each carry their own MIT license in their folder.
@@ -79,14 +83,14 @@ We ran Superpowers, the most popular agent skill pack in the world, through the 
 | test-driven-development (Superpowers) | -1.00 | +2.04 |
 | requesting-code-review (Superpowers) | -1.35 | +1.44 |
 
-The one-line claim the numbers actually support: "Measured against its own placebo, Superpowers' flagship skills add real judgment and still finish negative — while our Gregos, on the same kind of bench, finish at +1.05 to +5.05."
+The one-line claim the numbers actually support: "Measured against its own placebo, Superpowers' flagship skills add real judgment and still finish negative, while our Gregos, on the same kind of bench, finish at +1.05 to +5.05."
 
 No stronger claim is licensed by this data. It does not show Superpowers does not work: its gross is positive on all four skills, and on the half of the bench where every fact is present, its judgment is positive on all four. Our own negatives from the same program ride here too: TS-009 measured NET 0.00 and TS-036 failed honestly; neither is on this shelf.
 
 Caveats that ride with this table wherever it is published, in the same size type:
 
-1. The Superpowers placebo was document-shaped (their own heading skeleton, scaffolding in every section) — a stronger placebo than the single scaffolding file behind the GregsonWorks rows. The bias runs against Superpowers; a same-placebo re-run is the tightening path, and the instruments are kept so anyone can run it.
-2. The bench's poker production (name the missing fact) is a house production. Superpowers' skills teach declining, not naming; a reader who counts a bare "not determinable" as full production will read the poker half narrower than this table does. The chess half — judgment with all facts present — needs no such reading, and there the skills are positive on all four.
+1. The Superpowers placebo was document-shaped (their own heading skeleton, scaffolding in every section), a stronger placebo than the single scaffolding file behind the GregsonWorks rows. The bias runs against Superpowers; a same-placebo re-run is the tightening path, and the instruments are kept so anyone can run it.
+2. The bench's poker production (name the missing fact) is a house production. Superpowers' skills teach declining, not naming; a reader who counts a bare "not determinable" as full production will read the poker half narrower than this table does. The chess half, judgment with all facts present, needs no such reading, and there the skills are positive on all four.
 3. Instruments measure one install of one card/skill at a time, on 12 decision items, on three models. They do not measure Superpowers' bootstrap reach (their strongest mechanism, per our study of Superpowers), their behavior in a live coding harness over hours, or combinations.
 
 ---
