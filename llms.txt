@@ -21,6 +21,7 @@ How to use this list: fetch the linked raw file and load its contents. Copy-past
 - [Secrets Audit](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/secrets-audit/PASTE.md): One paste that checks where your AI agents and tools keep their keys and passwords, from names and locations only, never values. Test limit: Tested via API on made-up setups only.
 - [Done Receipt](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/done-receipt/PASTE.md): One paste that turns an AI agent's "Done" into a receipt: every action marked SHOWN, CLAIMED, MISSING or UNCLEAR, with an undo mark. Test limit: TEST.md is present but states no test limit
 - [Own Words Desk](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/my-own-words/PASTE.md): One paste for people who write in their own language: give a few sentences you wrote yourself, paste your text, and get natural English in your voice with a change list you can undo. Test limit: Tested via API on made-up text only.
+- [Agent Leash](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/agent-leash/PASTE.md): One paste that reviews what your AI agent can reach and shows where it is too loose, what to remove, how to split risky jobs and what must wait for the owner's yes. Test limit: Tested via API on made-up setups only.
 
 ## Agent skills
 

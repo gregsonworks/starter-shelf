@@ -274,5 +274,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/skills/decision-batch/",
     "test_limit": "no test file",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/skills/decision-batch/tests/"
+  },
+  {
+    "name": "Agent Leash",
+    "slug": "agent-leash",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste that reviews what your AI agent can reach (email, files, money, website) and shows where it is too loose, what to remove, how to split risky jobs, and what must wait for your yes.",
+    "input": "Your own description of what your AI agent is connected to and what it can do; never passwords or keys.",
+    "output": "A map marked DANGER, TRIM, OK or UNKNOWN, a split plan, an ask-me-first list, a trim list, and on request a standing rule for the agent.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/agent-leash/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/agent-leash/",
+    "test_limit": "Tested via API on made-up setups only.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/agent-leash/test-runs/"
   }
 ]
