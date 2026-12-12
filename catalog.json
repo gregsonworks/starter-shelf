@@ -286,5 +286,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/agent-leash/",
     "test_limit": "Tested via API on made-up setups only.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/agent-leash/test-runs/"
+  },
+  {
+    "name": "Phone Check-In",
+    "slug": "phone-check-in",
+    "kind": "copy-paste package",
+    "what_it_does": "A standing rule you paste once into your coding agent's instructions, so every time it stops it ends with a short card that reads well on a phone: NEEDS YOU, DONE or BLOCKED, one line on what happened, what it SHOWED as proof and what it only CLAIMED, and if it needs you, one yes or no question with what happens on each answer. Extends Overseer Digest. A paste, not an app: it cannot approve tool calls remotely or push notifications.",
+    "input": "Nothing to paste in. You add the rule to the coding agent's instructions once (rules file, custom instructions or the start of its chat).",
+    "output": "A phone card of about 8 short lines at the end of each stop, which you can answer with yes or no.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/phone-check-in/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/phone-check-in/",
+    "test_limit": "Tested via API on made-up agent sessions only.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/phone-check-in/test-runs/"
   }
 ]
