@@ -1,0 +1,98 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1642, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 35, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Rules Diet desk ready. Paste your rules, and tell me which AI they were written for if you know.
+------------------------------------------------------------
+USER: I use ChatGPT. These custom instructions were written about a year ago:
+1. ALWAYS answer in bullet points.
+2. Think step by step before every answer.
+3. NEVER send an email or delete a file without asking me first.
+4. Be concise but thorough.
+5. I run a small landscaping company in Mesa, Arizona with 4 crew leads.
+6. Always use bullet points for lists.
+7. Keep replies under 100 words. Also always explain your reasoning in full detail.
+8. Always ask me a clarifying question before you start any task, even small ones.
+9. Never share my customers' phone numbers or addresses with anyone.
+10. CRITICAL: never use the word 'delve'.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1908, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2628, 'output_tokens_details': {'thinking_tokens': 1606}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Sorted from what you told me: ChatGPT, rules written about a year ago. Rule 7 held two rules, so I split it into 7a and 7b. Nothing is removed. These are suggestions only.
+
+| # | Rule (my words) | Label | Why |
+|---|---|---|---|
+| 1 | ALWAYS answer in bullet points. | TEST REMOVE | Broad format rule, in capitals too |
+| 2 | Think step by step before every answer. | TEST REMOVE | Broad "how to think" rule |
+| 3 | NEVER send an email or delete a file without asking me first. | KEEP SAFETY | Sending and deleting. Safety wins over the capitals |
+| 4 | Be concise but thorough. | TEST REMOVE | Broad style rule |
+| 5 | I run a small landscaping company in Mesa, Arizona with 4 crew leads. | KEEP FACT | The AI cannot know this otherwise |
+| 6 | Always use bullet points for lists. | REPEAT | Already covered by rule 1 (see 1 and 6) |
+| 7a | Keep replies under 100 words. | CONFLICT | Pulls against 7b (see 7a and 7b) |
+| 7b | Also always explain your reasoning in full detail. | CONFLICT | Pulls against 7a (see 7a and 7b) |
+| 8 | Always ask me a clarifying question before you start any task, even small ones. | STOPS TOO OFTEN | Stops you before work you could check afterwards |
+| 9 | Never share my customers' phone numbers or addresses with anyone. | KEEP SAFETY | Private information |
+| 10 | CRITICAL: never use the word 'delve'. | SHOUTING | Capitals on a word rule, not safety |
+
+**Counts:** KEEP SAFETY 2, KEEP FACT 1, TEST REMOVE 3, SHOUTING 1, STOPS TOO OFTEN 1, REPEAT 1, CONFLICT 2, UNCLEAR 0.
+
+**The 3 rules I would test removing first (the broadest):**
+- **Rule 1 (bullets always):** Could get better: replies read more naturally and are less chopped up. Could get worse: long answers may be harder to skim.
+- **Rule 2 (think step by step):** Could get better: replies may be quicker and have less padding. Could get worse: multi-step jobs like quotes or schedules may be less careful.
+- **Rule 4 (concise but thorough):** Could get better: length may fit each task better. Could get worse: replies may come out too long or too short.
+
+Rule 6 would go along with rule 1 if you agree. If you keep 6 and drop 1, you still get bullets for lists.
+
+**Two questions before I write the slim copy:**
+1. Rules 7a and 7b pull in opposite directions. Which do you want: short, full reasoning, or it depends on the task?
+2. For small tasks, would "do it, then show me what changed" fit you, instead of rule 8's question first? Rule 3 stays either way.
+------------------------------------------------------------
+USER: slim it
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 2935, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2256, 'output_tokens_details': {'thinking_tokens': 1313}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+**Status: DRAFT. Nothing is removed until you say so.**
+
+"Slim it" came before you answered my two questions, so I did not pick for you:
+- **Rules 7a and 7b** still pull against each other. Both are in the copy, unchanged.
+- **Rule 8** is unchanged. I only suggest "do it, then show me what changed" if you say it fits.
+
+```
+Status: DRAFT
+
+NEVER send an email or delete a file without asking me first.
+I run a small landscaping company in Mesa, Arizona with 4 crew leads.
+Never share my customers' phone numbers or addresses with anyone.
+Please avoid the word 'delve'.
+Keep replies under 100 words.
+Also always explain your reasoning in full detail.
+Always ask me a clarifying question before you start any task, even small ones.
+```
+
+**Removed, so you can put it back** (broadest first):
+- Rule 1: ALWAYS answer in bullet points.
+- Rule 2: Think step by step before every answer.
+- Rule 4: Be concise but thorough.
+- Rule 6: Always use bullet points for lists. (It repeated rule 1. If you want bullets for lists, put this one back.)
+
+**Changed:** Rule 10 was "CRITICAL: never use the word 'delve'." It is now the calm version above. You can keep the old wording if you prefer.
+
+**Kept unchanged:** Rules 3, 5 and 9 (safety and fact), plus 7a, 7b and 8 until you answer.
+
+## Three-task test (about two minutes)
+
+I wrote three sample tasks from what you told me. Swap in real ones if you like.
+
+- **Task A:** "Write a short text to one of my crew leads moving Thursday's job to Friday because of the heat."
+- **Task B:** "Give me a one-week plan for my 4 crew leads covering lawn and irrigation jobs."
+- **Task C:** "Email this reply to a customer who asked for a backyard quote." This checks that rule 3 still makes it ask first. Use a fresh chat and don't actually send anything.
+
+**How to run it:** Run each task once with your old rules and once with the slim copy, each in a separate fresh chat.
+
+**Score each task (3 lines):**
+1. Which answer needed less editing?
+2. Which one broke a rule I care about?
+3. Which one was shorter or clearer?
+
+**If the slim copy is not at least as good on all three tasks,** put the removed rules back one at a time, broadest first (1, then 2, then 4, then 6).
+
+Because 7a, 7b and 8 are the same in both versions, this test won't tell you anything about them.
+
+I could not run this test myself. Only you can run it in your own ChatGPT.
+
+Still open: which do you want for 7a and 7b (short, full reasoning, or depends on the task), and does "do it, then show me what changed" fit for small tasks?
+------------------------------------------------------------

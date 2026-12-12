@@ -298,5 +298,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/phone-check-in/",
     "test_limit": "Tested via API on made-up agent sessions only.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/phone-check-in/test-runs/"
+  },
+  {
+    "name": "Rules Diet",
+    "slug": "rules-diet",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste that sorts the rules you gave an AI (custom instructions, system prompt, AGENTS.md) into KEEP SAFETY, KEEP FACT, TEST REMOVE, SHOUTING, STOPS TOO OFTEN, REPEAT, CONFLICT and UNCLEAR, then writes a DRAFT slim copy and a three-task before and after test.",
+    "input": "Your rules, and which AI they were written for if you know.",
+    "output": "A sorted table, a DRAFT slim copy with a list of what was removed, and a two-minute three-task test you run yourself.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/rules-diet/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-diet/",
+    "test_limit": "One model family, through the API. Made-up rules only. We did not test whether slim rules give better answers; the included test is for you to run. A chat app can behave a little differently.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-diet/test-runs/"
   }
 ]
