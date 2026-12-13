@@ -1,0 +1,24 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1565, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 25, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+First-User Walk ready. Send me the address of your app, and say walk.
+------------------------------------------------------------
+USER: walk https://shop.example.invalid . What a new person should do: order a candle. Note: I have no browser here, this is a plain text chat.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1636, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 720, 'output_tokens_details': {'thinking_tokens': 313}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I cannot open or click on pages, so I will guide you. I will not pretend I visited your shop. Nothing has been tested yet, so everything is NOT TESTED for now.
+
+**One thing to know first:** addresses ending in ".invalid" are made-up on purpose and never open on the real internet. If https://shop.example.invalid is a stand-in, please send me the real address. If it is the real one, that is a finding, because a visitor could never reach it.
+
+**How this works:** I give you one thing to try at a time. You tell me in your own words what you see. I write the report from only what you tell me.
+
+You said you have no browser in this chat. Do you have a phone or another computer where you could open the shop? If yes, use that and keep this chat open next to it. If no, tell me, and we will stop here, because I would have nothing real to report.
+
+**Step 1 (arrive):**
+1. Open the shop's address on that device.
+2. Look at the first screen only. Do not press anything yet.
+3. Tell me:
+   - What do you think this shop is for, going only by what you see?
+   - Every button, link, menu word and form box you can see. Just list them.
+   - Did the page load fast, slowly, or not at all? If there was an error, copy the exact words.
+
+Then I will give you step 2.
+------------------------------------------------------------

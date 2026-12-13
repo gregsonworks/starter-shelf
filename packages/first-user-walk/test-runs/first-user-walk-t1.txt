@@ -1,0 +1,24 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1565, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 25, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+First-User Walk ready. Send me the address of your app, and say walk.
+------------------------------------------------------------
+USER: walk https://shop.example.invalid . A new person should be able to order a candle.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1617, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 610, 'output_tokens_details': {'thinking_tokens': 196}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I cannot open or click on pages, so I will guide you. I will not pretend I saw anything.
+
+The address you gave ends in ".invalid". That ending is reserved and never loads on the real internet. If it is a stand-in, please send me the real address. If you really see the shop at that address, tell me how you open it.
+
+**Step 1: Arrive.**
+Open the shop in your browser as if you had never seen it. Do not look at anything else first. Then tell me, in your own words:
+
+1. What do you think this shop is for? Use one sentence, from the page alone.
+2. What words are on the first screen? Read me the big heading, any buttons, any menu items, and any forms. Count them if you can.
+3. Does anything look wrong or empty, or is anything slow to show up?
+
+If something looks broken, take a screenshot or copy the exact words on screen. I will wait for your reply before the next step.
+
+Before we go further, a few ground rules for the order:
+- I will have you use fake details only: name "Test Person", email "test@example.invalid", phone "555-0100".
+- I will have you stop before the final Pay or Place Order button. I will mark that part NOT TESTED (would charge) unless you tell me it is safe.
+- Anything I do not hear from you will be marked NOT TESTED in the report.
+------------------------------------------------------------

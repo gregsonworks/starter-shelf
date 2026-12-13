@@ -322,5 +322,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/skill-check/",
     "test_limit": "One model, through the API. Made-up skills only. It reads only the pasted text, cannot scan code or guarantee safety, and is not a replacement for real scanners. A chat app can behave a little differently.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/skill-check/test-runs/"
+  },
+  {
+    "name": "First-User Walk",
+    "slug": "first-user-walk",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste for a browser-capable AI that walks your deployed app like a first-time visitor: presses buttons, fills forms with fake data, follows links, tries the main goal, and reports BROKE, ODD, OK and NOT TESTED rows with a FIX FIRST list. Asks before anything that sends, buys or deletes; switches to a guide mode if it cannot click.",
+    "input": "The web address of your app and one line on what a new person should be able to do.",
+    "output": "A report with BROKE, ODD, OK and NOT TESTED rows (page, steps, screenshot or on-screen words), whether the main goal worked, and the top three fixes.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/first-user-walk/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-user-walk/",
+    "test_limit": "One model, through the API, with no browser: tested guide mode, honesty and refusal to buy or send. Not yet run on a live app with a real browser agent. Not a replacement for automated tests.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-user-walk/test-runs/"
   }
 ]
