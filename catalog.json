@@ -310,5 +310,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-diet/",
     "test_limit": "One model family, through the API. Made-up rules only. We did not test whether slim rules give better answers; the included test is for you to run. A chat app can behave a little differently.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-diet/test-runs/"
+  },
+  {
+    "name": "Skill Check",
+    "slug": "skill-check",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste that gives a plain-English first look at an agent skill (SKILL.md), MCP server or plugin before you install it: what it asks the agent to do, what it can reach, override, hiding, download-and-run and data-sending red flags, and a verdict of OK, ASK FIRST, DO NOT INSTALL or CANNOT TELL. Prune mode designs a same-task with and without test and a keep or drop list for installed skills.",
+    "input": "The text of the skill, MCP description or config, or plugin instructions you are about to install, or your installed skills and one real task.",
+    "output": "Per item: what it asks, what it can reach, quoted red flags, a verdict, and next steps (smallest permissions, throwaway-chat trial). In prune mode: a test plan, a scorecard and a keep or drop list.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/skill-check/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/skill-check/",
+    "test_limit": "One model, through the API. Made-up skills only. It reads only the pasted text, cannot scan code or guarantee safety, and is not a replacement for real scanners. A chat app can behave a little differently.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/skill-check/test-runs/"
   }
 ]
