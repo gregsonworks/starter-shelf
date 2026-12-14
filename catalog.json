@@ -334,5 +334,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-user-walk/",
     "test_limit": "One model, through the API, with no browser: tested guide mode, honesty and refusal to buy or send. Not yet run on a live app with a real browser agent. Not a replacement for automated tests.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-user-walk/test-runs/"
+  },
+  {
+    "name": "Exam-First Tutor",
+    "slug": "exam-first-tutor",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste that turns any AI chat into a tutor that makes you try the real task first, then teaches only what you missed: a plain scene interview, a first-day exam sorted into alone, with a hint, and could not, sources with exact pages, no-spoiler practice in the form the job comes in, one hint at a time, and a LEARNING FILE of your mistakes to paste back next session.",
+    "input": "What you want to get good at, then your own attempts and answers.",
+    "output": "A scene to aim at, a first-day exam, a gap list, sources, practice exercises, graded hints, and a short LEARNING FILE you save and paste back.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/exam-first-tutor/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/exam-first-tutor/",
+    "test_limit": "Not yet run through a model. Read through for structure and wording only. A chat AI may skip a rule or make up a source; open links yourself for anything that matters.",
+    "test_run_folder_url": null
   }
 ]
