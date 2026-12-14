@@ -1,0 +1,30 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 837, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 25, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Talk mode is on. Say long for the full version, talk off to stop.
+------------------------------------------------------------
+USER: I'm thinking about whether to hire a part-time bookkeeper or just keep doing my own books in a spreadsheet for my 3-person landscaping business. Talk me through it.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 922, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 615, 'output_tokens_details': {'thinking_tokens': 422}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+I'd hire one, or at least get off the spreadsheet, especially if any of the three of you are on payroll.
+
+What worries me is the stuff spreadsheets handle badly: payroll taxes, sales tax if you charge it, and 1099s for subcontractors. Mistakes there can mean penalties.
+
+A good middle path is to move your books into QuickBooks or similar and have a bookkeeper a few hours a month to set it up and review it. That's cheaper than full-time help and catches errors early.
+
+Left out: rough costs and when staying with the spreadsheet is fine. Want the long version?
+------------------------------------------------------------
+USER: long
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1118, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1187, 'output_tokens_details': {'thinking_tokens': 526}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Here's the fuller picture. The real question is how much risk and time your books carry, not spreadsheet versus person.
+
+Staying on a spreadsheet is fine if it's just the owners, there's no payroll, you don't collect sales tax, you use few or no subcontractors, you keep business and personal money fully separate, and you update it weekly. Even then it gets hard to answer basic questions, like which jobs actually make money, and your tax preparer will charge more to clean up a messy year.
+
+It stops being fine when any of these show up. Payroll is the big one, because withholding, deposits and quarterly filings have real penalties for mistakes. Sales tax is next, since some states tax some landscaping services and not others, so check yours. Then subcontractors: you generally need to collect W-9s and file 1099-NECs once you pay one past the IRS threshold, which has been $600 and is scheduled to rise for payments made in 2026. Check the current figure. Finally, if you're falling behind on entering things or dreading it, that's a sign too.
+
+On cost, these are ballpark and vary a lot by region. A part-time bookkeeper for a business your size often runs roughly $300 to $800 a month, or $30 to $75 an hour. Accounting software like QuickBooks Online is roughly $30 to $200 a month depending on the plan. Payroll is usually a separate add-on or a separate service like Gusto, often $40 to $100 a month plus a few dollars per person.
+
+What I'd do: set up accounting software, hire a bookkeeper for a few hours a month to set it up properly and reconcile monthly, and run payroll through a payroll service. Seasonal work makes this easier, since the bookkeeper can do more in the busy months and less in winter.
+
+One distinction: a bookkeeper records and reconciles. A CPA or tax preparer handles your return and tax strategy. You'll likely want both, but the bookkeeper makes the CPA's bill smaller.
+
+Do you have anyone on payroll right now, or is it all owners and subs?
+------------------------------------------------------------

@@ -1,0 +1,45 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 837, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 25, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Talk mode is on. Say long for the full version, talk off to stop.
+------------------------------------------------------------
+USER: Write me a short checklist for opening a food truck for the day, as a bullet list.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 890, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 443, 'output_tokens_details': {'thinking_tokens': 184}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+- Check permits, license, and health inspection certificate are on board
+- Do a propane and generator check: no leaks, connections tight, fire extinguisher in date
+- Turn on power, hot water, and refrigeration
+- Set up the handwashing station with warm water, soap, and paper towels
+- Fill sanitizer buckets and test the strength with test strips
+- Check fridge temps are 41°F (5°C) or below, and start hot holding at 135°F (57°C) or above
+- Wipe down and sanitize all prep surfaces
+- Stock food, packaging, utensils, and napkins
+- Set up the POS, card reader, and cash float
+- Put out the menu board, signage, and trash and recycling bins
+
+Those temps are US food code numbers, so check your local rules. Want the long version?
+------------------------------------------------------------
+USER: ok thanks. why do people say you should always salt pasta water?
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1171, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 388, 'output_tokens_details': {'thinking_tokens': 236}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Because the pasta soaks up the water as it cooks, so salted water is the only way to season it from the inside. Unsalted pasta tastes flat, and salty sauce on top doesn't fully fix that. A common rule is about 1 tablespoon of salt per 4 quarts (4 liters) of water, and it should taste like mild seawater. It doesn't really stop sticking or speed up boiling, so stirring is what prevents clumps.
+
+Want the long version?
+------------------------------------------------------------
+USER: talk off
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1328, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 88, 'output_tokens_details': {'thinking_tokens': 44}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Talk mode is off, and I'm back to my normal style of answering. If you want it back, just say "talk." What would you like to do next?
+------------------------------------------------------------
+USER: why do people say you should always salt pasta water?
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1388, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 627, 'output_tokens_details': {'thinking_tokens': 43}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+People say it because pasta absorbs the cooking water as it softens, so salting the water is the only way to season it throughout. Salt added afterward, whether in the sauce or sprinkled on top, sits on the surface and doesn't give the same result. Unsalted pasta tends to taste flat, even under a well-seasoned sauce.
+
+**How much:** A common guideline is about 1 tablespoon of table salt (roughly 1.5 tablespoons of kosher salt, depending on the brand) per 4 quarts (about 4 liters) of water, or around 1 to 2 teaspoons per liter. The water should taste noticeably salty, often compared to mild seawater. Most of that salt stays in the water, so the pasta doesn't end up as salty as that sounds.
+
+**Common myths:**
+- **It makes water boil faster.** Not really. Salt actually raises the boiling point very slightly, but at cooking amounts the effect is negligible either way.
+- **It keeps pasta from sticking.** It doesn't. Stirring in the first minute or two, and using enough water, is what prevents clumping.
+- **Oil in the water helps.** It mostly doesn't either, and it can make the pasta slippery so sauce clings less.
+
+**Other things worth knowing:**
+- Add the salt once the water is boiling, or just before. Salt doesn't harm the pot, but undissolved salt sitting on stainless steel for a long time can cause small pits.
+- Salted pasta water is useful for sauces. A splash of the starchy water helps bind sauce to the pasta, but remember it's already salty, so go easy on salt in the sauce.
+- If you're watching sodium, you can use less salt in the water. The pasta will taste milder, so you may want to compensate with a more flavorful sauce.
+------------------------------------------------------------

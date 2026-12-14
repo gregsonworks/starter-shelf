@@ -346,5 +346,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/exam-first-tutor/",
     "test_limit": "Not yet run through a model. Read through for structure and wording only. A chat AI may skip a rule or make up a source; open links yourself for anything that matters.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Talk Mode",
+    "slug": "talk-mode",
+    "kind": "copy-paste package",
+    "what_it_does": "One paste that makes your AI talk like a person: the answer first, about 5 short lines, plain words, and an offer of the long version. Warnings, anything that could delete, send or spend, and code you need to copy stay complete. Includes a short version for CLAUDE.md or AGENTS.md.",
+    "input": "Nothing but the paste. Then talk to your AI as normal.",
+    "output": "Short, plain replies that lead with the answer, end with an offer of the long version, and say what was left out.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/talk-mode/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/talk-mode/",
+    "test_limit": "Tried on three made-up chats through an API only. Not tested in a real coding agent's rules file. Long chats may drift back to long answers; say talk to bring it back.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/talk-mode/test-runs"
   }
 ]

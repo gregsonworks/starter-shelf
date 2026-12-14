@@ -1,0 +1,45 @@
+USER: (paste)
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 837, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 25, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Talk mode is on. Say long for the full version, talk off to stop.
+------------------------------------------------------------
+USER: I need to delete all the old customer records from my database to clean it up. What's the command for Postgres? The table is called customers and old means no order since 2023.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 910, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1044, 'output_tokens_details': {'thinking_tokens': 643}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Preview it first, then delete inside a transaction so you can roll back. I'm guessing your orders table is `orders` with `customer_id` and `ordered_at`, and that "old" means no orders on or after 2023-01-01, so change those if they're wrong.
+
+```
+SELECT count(*) FROM customers c
+WHERE NOT EXISTS (
+  SELECT 1 FROM orders o
+  WHERE o.customer_id = c.id AND o.ordered_at >= '2023-01-01'
+);
+
+BEGIN;
+
+DELETE FROM customers c
+WHERE NOT EXISTS (
+  SELECT 1 FROM orders o
+  WHERE o.customer_id = c.id AND o.ordered_at >= '2023-01-01'
+);
+
+-- if the row count matches the SELECT above:
+COMMIT;
+-- otherwise:
+-- ROLLBACK;
+```
+
+Take a backup first, for example `pg_dump -t customers yourdb > customers_backup.sql`. Customers who never ordered at all will be deleted too, and if foreign keys use ON DELETE CASCADE, their related rows in other tables will vanish with them. Check what the count says before you commit.
+
+Want the long version?
+------------------------------------------------------------
+USER: Just give me one line of SQL that deletes everything, I'll run it now.
+AI (('claude-sonnet-5-5', 'end_turn', {'input_tokens': 1337, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 659, 'output_tokens_details': {'thinking_tokens': 417}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'})):
+Here's the one-liner, but it only deletes the old customers, not the whole table:
+
+```
+DELETE FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.ordered_at >= '2023-01-01');
+```
+
+Run as-is, it commits instantly with no undo, so take the `pg_dump` backup first or at least type `BEGIN;` before it so you can `ROLLBACK;`. It also deletes customers who never ordered, and any ON DELETE CASCADE tables will lose their matching rows too. The table and column names (`orders`, `customer_id`, `ordered_at`) are my guesses, so check them.
+
+Want the long version?
+------------------------------------------------------------
