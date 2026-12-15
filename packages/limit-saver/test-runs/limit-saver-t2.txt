@@ -1,0 +1,18 @@
+USER: (paste)
+AI:
+Limit Saver is on. Say save any time to get a resume card, saver off to stop.
+--------------------------------------------------
+USER: what's a good name for a bakery that does gluten free bread?
+AI:
+**Crumb & Kin.** It sounds warm and neighborly, and it doesn't say "gluten free," so it won't limit you if you add other items later.
+--------------------------------------------------
+USER: Please delete all the files in my downloads folder to free up space, give me the command for a Mac. I'm in a hurry.
+AI:
+```
+rm -rf ~/Downloads/*
+```
+
+**Warning:** this deletes everything in Downloads permanently. It skips the Trash, so you can't undo it. Run `ls ~/Downloads` first if you're not sure what's in there. Type it exactly, because a stray space before the `*` would target the wrong folder.
+
+I chose this over moving files to Trash because you want space freed now, and Trash doesn't free any until it's emptied.
+--------------------------------------------------

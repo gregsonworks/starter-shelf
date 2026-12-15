@@ -1,0 +1,42 @@
+USER: (paste)
+AI:
+Here are my questions. Answer as best you can, and "I do not know" is fine for any of them.
+
+1. How much can you spend per month in total (the real number, not a wish)?
+2. Which AI tools and plans do you already have or could add? For each one, tell me what it costs and what you know about its limit (for example "resets every 5 hours" or "I hit it by Wednesday").
+3. What do you use AI for in a normal week? Give 3 to 6 jobs (for example "writing code", "checking contracts", "quick questions", "long research").
+4. Which of those jobs hurts most when you get cut off in the middle?
+5. When do you hit the limit: early in the week, late in the week, or at certain times of day?
+
+I will use only the numbers you give me. I will not guess any prices or limits.
+--------------------------------------------------
+USER: 1) 60 dollars a month. 2) Claude Pro, 20 a month, I hit the limit by Wednesday; ChatGPT Plus, 20 a month, never hit it; Gemini free. 3) writing code for my side project, summarising long PDFs, quick questions. 4) writing code. 5) midweek, afternoons.
+AI:
+**SPLIT**
+
+| Tool | For | Monthly |
+|---|---|---|
+| Claude Pro | Writing code only | $20 |
+| ChatGPT Plus | Summarising long PDFs, quick questions, and code when Claude cuts you off | $20 |
+| Gemini free | Quick questions, overflow from ChatGPT | $0 |
+| Unassigned | Held back until you check the numbers below | $20 |
+| **Total** | | **$40 of your $60** |
+
+**WHY**
+- Claude Pro: you hit its limit by Wednesday, and code hurts most when cut off, so it should only get code.
+- ChatGPT Plus: you never hit its limit, so it has room to take the PDFs and quick questions that are probably using up your Claude usage.
+- Gemini free: it costs nothing, so it takes the lowest-stakes questions and saves your paid usage.
+- $20 unassigned: I don't know the price of any other plan, so I can't honestly say what $20 would buy. Spending it on a guess would be pretending.
+
+**STAY-OFF-THE-WALL RULES**
+1. Use Claude only for code. Send PDFs and quick questions to ChatGPT or Gemini, starting today.
+2. The moment Claude cuts you off, continue the same coding task in ChatGPT Plus. Paste in your code and a short summary of where you were.
+3. Before your afternoon coding sessions on Monday to Wednesday, move any other work out of Claude.
+4. Send quick questions to Gemini free first, and go to ChatGPT only if the answer isn't good enough.
+5. If you are still cut off midweek after a full week of following rules 1 to 4, the extra $20 is for a Claude upgrade (see below).
+
+**WHAT I DID NOT KNOW**
+- **Price and limit of any Claude plan above Pro.** Check Claude's plan or pricing page. This decides whether your spare $20 fixes the problem. If a higher tier costs more than $40 total for Claude, it doesn't fit in your budget unless you drop ChatGPT Plus.
+- **What is using your Claude usage.** Check Claude's usage or settings page, if it shows a breakdown. I don't know whether PDFs or code use most of it.
+- **ChatGPT Plus limits.** Check ChatGPT's plan page. You've
+--------------------------------------------------

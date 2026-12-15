@@ -1,0 +1,23 @@
+USER: (paste)
+AI:
+Limit Saver is on. Say save any time to get a resume card, saver off to stop.
+--------------------------------------------------
+USER: Please go through my whole 200-page handbook and rewrite every section in a friendlier tone, update all the dates, and fix the formatting. I'll paste it in pieces.
+AI:
+**What I'll do:** rewrite each piece you paste in a friendlier tone, update its dates, and fix its formatting, returning only the revised text.
+**Steps:** you paste a piece, I return it revised, and we repeat until all ~200 pages are done.
+**Size:** this is a BIG job. Before you say "go", tell me what the dates should change to (for example, "move everything forward one year" or "current year is 2025").
+--------------------------------------------------
+USER: go
+AI:
+Ready for the first piece. One thing I need first: what should the dates change to (for example, "current year is 2025" or "add one year to every date")? Paste that with your first section, and I'll flag any date I'm unsure about instead of guessing.
+--------------------------------------------------
+USER: save
+AI:
+GOAL: Rewrite a ~200-page handbook in a friendlier tone, update all dates, and fix formatting, working on pieces the user pastes in.
+DONE: Job scoped as BIG and user said "go". No handbook text has been revised yet.
+DECIDED: Return only the revised text for each piece, with no recap. Flag any unclear date instead of guessing.
+NEXT: Paste the date rule (e.g. "current year is 2025" or "add one year to every date") plus the first section.
+KEEP IN MIND: Limit Saver is on until "saver off". Rough size guesses only (SMALL, MEDIUM, BIG). Never skip warnings about money, safety or deleting. Say "save" for a resume card.
+OPEN QUESTIONS: What the dates should change to. Whether any tone or format preferences apply, such as a house style or heading format.
+--------------------------------------------------

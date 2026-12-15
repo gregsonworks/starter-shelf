@@ -358,5 +358,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/talk-mode/",
     "test_limit": "Tried on three made-up chats through an API only. Not tested in a real coding agent's rules file. Long chats may drift back to long answers; say talk to bring it back.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/talk-mode/test-runs"
+  },
+  {
+    "name": "Limit Saver",
+    "slug": "limit-saver",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes for people who keep hitting an AI usage limit: a chat paste that checks before big jobs, stops waste and writes a resume card so you can continue in a fresh chat or another AI; a spend splitter that interviews you and splits your budget across plans using only your numbers; and a short CLAUDE.md / AGENTS.md block.",
+    "input": "Nothing but the paste. Pick a box: chat saver, spend splitter, or the coding agent block.",
+    "output": "A BIG-job check before costly work, a resume card on request, a budget split built only from your numbers, and a RESUME.md habit for coding agents.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/limit-saver/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/limit-saver/",
+    "test_limit": "Tried on three made-up chats through an API only. Not tested in a real coding agent's rules file. Savings not measured against a real usage limit.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/limit-saver/test-runs"
   }
 ]
