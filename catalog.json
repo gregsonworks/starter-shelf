@@ -466,5 +466,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-sync/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Spend Cap",
+    "slug": "spend-cap",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that help you set a spending limit, a retry limit and a time limit for an AI agent that can spend money, without cutting off the retries it needs: a Spend Cap planner that writes a SPEND CARD, stop rules for the agent's rules file, and a Spend check that marks each limit KEPT, OVER or CANNOT TELL.",
+    "input": "What the agent pays for, what a normal job costs, how many retries it needs, and the most you could lose in a day, in your own numbers.",
+    "output": "A SPEND CARD with per-job cap, retry ceiling, per-task timeout, daily cap, alert point and where the hard stop lives; stop rules for the agent; later, a check of a run log or bill.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/spend-cap/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/spend-cap/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
