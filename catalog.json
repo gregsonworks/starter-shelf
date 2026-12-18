@@ -430,5 +430,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/pin-card/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Decision Cards",
+    "slug": "decision-cards",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that turn everything waiting on you, across your AI chats, agents and your own notes, into one ranked list of short decision cards you can answer without opening every thread: a card writer (WAITING ON ME and MY NEXT TASK cards), a Morning Check (STILL WAITING, ANSWERED, CHANGED, CANNOT TELL), and a CLAUDE.md / AGENTS.md block.",
+    "input": "Messages from your AI chats or agents, your notes, or a list of tasks you parked; or your last list plus new updates when you come back.",
+    "output": "Ranked decision cards with what you need to know, options, a recommendation only if one was given, why it is urgent, and whether it can be undone; a morning status of old cards and a START HERE list of your open next tasks.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/decision-cards/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/decision-cards/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
