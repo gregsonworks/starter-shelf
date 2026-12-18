@@ -370,5 +370,65 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/limit-saver/",
     "test_limit": "Tried on three made-up chats through an API only. Not tested in a real coding agent's rules file. Savings not measured against a real usage limit.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/limit-saver/test-runs"
+  },
+  {
+    "name": "Why Log",
+    "slug": "why-log",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that record why a decision was made in a plain text file you own (WHY.md), so the reason survives after the chat is gone: a chat paste (say \"log\"), a CLAUDE.md / AGENTS.md block, and a Why Hunt paste that answers old questions only from your log.",
+    "input": "Decisions made in a chat, or an existing WHY.md file to search with Why Hunt.",
+    "output": "Short decision entries (what was decided, why, what was turned down, how you would know it was wrong) for WHY.md, or cited answers from your log.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/why-log/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/why-log/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can run them yourself in two minutes.",
+    "test_run_folder_url": null
+  },
+  {
+    "name": "Fixed Means",
+    "slug": "fixed-means",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that make you and your AI agree on what \"fixed\" means before a fix starts: a before-the-fix paste that writes a FIX CARD and waits for your go, a Still Broken paste that finds where the gap started, and a CLAUDE.md / AGENTS.md block.",
+    "input": "A plain-English description of what is broken, how you will check it, what you should see, and what must not change.",
+    "output": "A short FIX CARD to approve before work starts, or a gap diagnosis and proof check when the AI says fixed but it is not.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/fixed-means/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/fixed-means/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can run them yourself in two minutes.",
+    "test_run_folder_url": null
+  },
+  {
+    "name": "Agent Lanes",
+    "slug": "agent-lanes",
+    "kind": "copy-paste package",
+    "what_it_does": "Two pastes for running two or more coding agents on the same project without them stepping on each other: a rules block for AGENTS.md / CLAUDE.md (one git worktree per agent, a shared LANES.md claims list, one owner for lockfiles and migrations, care with shared ports and local databases) and a lane planner for any AI chat.",
+    "input": "Your coding agents and the jobs you want them to work on in parallel.",
+    "output": "Non-overlapping lanes, a starting LANES.md claims list, and a one-owner rule for shared files.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/agent-lanes/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/agent-lanes/",
+    "test_limit": "Not tested with coding agents on a real project. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
+  },
+  {
+    "name": "Keep Your Setup",
+    "slug": "keep-your-setup",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that save a copy of an AI setup you built (a Gemini Gem, custom GPT, Project, or reusable instructions) so you still have it when the app moves or removes it: a save-your-copy paste, a Move Check comparison, and a Put It Back paste to rebuild a lost reference file.",
+    "input": "Answers to up to 4 questions about your setup, or your saved copy and the new version after a move.",
+    "output": "INSTRUCTIONS.md, REFERENCES.md, CHECKS.md, and a portable SKILL.md; a MISSING/CHANGED/ADDED/RISK move report; or a plain-text replacement file with guesses marked GUESS.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/keep-your-setup/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/keep-your-setup/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
+  },
+  {
+    "name": "Pin Card",
+    "slug": "pin-card",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that save the rules, limits and decisions from a long chat on a short card you keep, so you can see what a summary (compaction) dropped and put it back: a pin card writer, a post-summary check (KEPT, CHANGED, DROPPED, CANNOT TELL), and a CLAUDE.md / AGENTS.md block that keeps a PIN.md.",
+    "input": "A long chat before it gets summarized, or your saved pin card after a summary or in a new chat.",
+    "output": "A PIN CARD of goal, limits, decisions, corrections, still open and next step, plus a check that restores dropped limits word for word.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/pin-card/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/pin-card/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
