@@ -454,5 +454,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/handoff-envelope/",
     "test_limit": "One model, through the API. Made-up notes only. A chat app can behave a little differently.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/handoff-envelope/test-runs/"
+  },
+  {
+    "name": "Rules Sync",
+    "slug": "rules-sync",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that find where a project's AI rules files (AGENTS.md, CLAUDE.md, GEMINI.md, .cursor/rules and similar) disagree, merge them into one main file with short pointers in the others, and check later for drift: a Rules Sync audit, a drift-check rule for AGENTS.md, and a Quick drift check for any chat.",
+    "input": "The text of each rules file in the project, each starting with a line that names it.",
+    "output": "A table of rules labeled SAME, ONLY HERE, CONFLICT, POINTER or UNSURE; questions for each conflict; the merged main file, pointer replacements for the other files, and a list of changes; later, a drift report.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/rules-sync/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/rules-sync/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
