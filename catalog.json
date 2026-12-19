@@ -526,5 +526,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/status-line/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Webhook Replay",
+    "slug": "webhook-replay",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that help a coding agent work from the webhook deliveries a service actually sends, instead of guessing, and check that repeated or tampered deliveries are handled safely: a Webhook plan before the agent builds the handler, a Saved delivery check for saved deliveries, code or test results, and webhook rules for AGENTS.md / CLAUDE.md.",
+    "input": "Which service sends the webhooks; later, saved webhook deliveries, handler code, or test results.",
+    "output": "A capture and test plan with checks (real shape, replay, changed body, missing or wrong signature, out of order, redirect is not proof); a review that marks safeguards FOUND, MISSING or CANNOT TELL and tests PASSED, FAILED or NOT RUN.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/webhook-replay/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/webhook-replay/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
