@@ -502,5 +502,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/only-what-i-asked/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Session Close-Out",
+    "slug": "session-close-out",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that end a chat or coding session with a short note you keep: a Close-Out that writes the session name, goal, done, not done, decisions, limits, what failed, next step and a resume line, and suggests KEEP OPEN, START FRESH, ARCHIVE or DELETE CANDIDATE; a Session Sort that suggests a name and state for each session in a messy list; and close-out rules for the agent's rules file.",
+    "input": "The conversation in the session you are leaving; for the sort, your list of session names plus any close-out notes.",
+    "output": "A CLOSE-OUT note with a suggested state and resume line; a session-by-session list of suggested names and states, duplicates, close-outs missing and delete candidates.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/session-close-out/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/session-close-out/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
