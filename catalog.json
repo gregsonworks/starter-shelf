@@ -478,5 +478,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/spend-cap/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Approval Match",
+    "slug": "approval-match",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that make sure what an AI agent does is exactly what you approved, even after a retry or a change: an Approval Card that writes down the real details of a request and an APPROVAL RECORD of what you approved, a Before It Runs check that marks each approved detail MATCH, CHANGED, NOT SHOWN BEFORE, ADDED or CANNOT TELL and gives a verdict, and approval rules for the agent's rules file.",
+    "input": "The approval request exactly as you see it; later, your APPROVAL RECORD and the action as it is about to run or as it ran.",
+    "output": "An APPROVAL CARD and APPROVAL RECORD; a line-by-line comparison with a verdict of MATCHES, CHANGED, ASK AGAIN (with a one-line question about what changed) or CANNOT TELL.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/approval-match/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/approval-match/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
