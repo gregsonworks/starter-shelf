@@ -514,5 +514,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/session-close-out/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Status Line",
+    "slug": "status-line",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that make AI agents write one short status line on the task itself, so you can tell whether a task is still working, waiting on you, blocked, or quietly stuck: status line rules for each agent, a Status check that marks each task NEEDS YOU, QUIET, MOVING, DONE, FAILED or CANNOT TELL, and a status line note to paste with a task.",
+    "input": "The agents' instructions, or the task you hand over; later, the status lines from your tasks plus the current time if you know it.",
+    "output": "Status lines on the task (TIME | TASK | STATE | WHO | sentence | NEXT); a task-by-task check with a mark and the next question to ask.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/status-line/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/status-line/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
