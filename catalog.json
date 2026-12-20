@@ -538,5 +538,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/webhook-replay/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "What I Meant",
+    "slug": "what-i-meant",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that let you keep writing short, rough requests to your AI, while it checks that it understood what you really meant before it starts: a Check What I Meant paste for any chat, a My Usual Way interview that writes a standing note, and short request rules for AGENTS.md / CLAUDE.md or custom instructions.",
+    "input": "Your requests, written the way you normally write them; for My Usual Way, answers to a few short questions.",
+    "output": "For a vague request, a card: WHAT I HEARD, WHAT I THINK YOU MEAN, WHAT I WOULD DO, WHAT I WOULD NOT TOUCH, ASSUMING (GUESS), and at most ONE QUESTION. Clear requests go straight through.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/what-i-meant/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/what-i-meant/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
