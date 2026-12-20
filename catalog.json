@@ -574,5 +574,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/actually-done/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Across Clients",
+    "slug": "across-clients",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that help you check whether the same MCP server works in each AI app you care about, including when one client expects a sign-in and another expects none: a Client Card before you test, an Across Clients Check after you try them, and same server rules for AGENTS.md / CLAUDE.md or custom instructions.",
+    "input": "Before you test: the server, the clients you care about, and any setup notes. After: your Client Card and what you saw in each client.",
+    "output": "A Client Card with one row per client; after testing, each client marked MATCHED, FAILED, AUTH MISMATCH, NOT TRIED or NOT CLEAR, and one verdict (SAME IN EACH CLIENT, DIFFERS BY CLIENT, AUTH MISMATCH, CANNOT TELL).",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/across-clients/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/across-clients/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
