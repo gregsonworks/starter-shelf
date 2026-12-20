@@ -550,5 +550,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/what-i-meant/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Before You Clone",
+    "slug": "before-you-clone",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that give you a plain-English first look at a code repository you did not write, before you clone it or open it with an AI coding agent: a Before You Clone check for any chat, a Where to look checklist, and untrusted repo rules for AGENTS.md / CLAUDE.md or custom instructions.",
+    "input": "Text copied from the repo's web page: README, AI rules files, setup files, model files, and comments at the top of code files.",
+    "output": "FILES READ, PLACES AN AGENT WOULD READ FIRST, FLAGGED LINES with exact quotes, NOT SEEN, one verdict (NOTHING WORRYING FOUND, CHECK FIRST, DO NOT OPEN WITH AN AGENT, CANNOT TELL), WHY, and NEXT STEPS.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/before-you-clone/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/before-you-clone/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
