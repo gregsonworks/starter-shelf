@@ -562,5 +562,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/before-you-clone/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Actually Done",
+    "slug": "actually-done",
+    "kind": "copy-paste package",
+    "what_it_does": "Three pastes that help you tell whether an AI agent actually finished the task you gave it, by checking the real end state, not whether its steps ran or it said done: a Finish Line list written before the run, an End State Check after it, and proof before done rules for AGENTS.md / CLAUDE.md or custom instructions.",
+    "input": "Before the run: the task as you will give it. After the run: your Finish Line list, what you saw in the real end state, and optionally the agent's summary or steps.",
+    "output": "A DONE WHEN list, MUST NOT CHANGE list and NASTY CASE before the run; after it, each item marked PROVED, NOT PROVED, FAILED or NOT CHECKED, UNASKED CHANGES, and one verdict (ACTUALLY DONE, PARTLY DONE, NOT DONE, CANNOT TELL).",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/actually-done/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/actually-done/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
