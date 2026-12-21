@@ -586,5 +586,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/across-clients/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Tidy Skills",
+    "slug": "tidy-skills",
+    "kind": "package",
+    "what_it_does": "Three pastes that help you keep your AI agent's skills clean: a Skills Map for repeats, conflicts and rules that belong in the shared rules file, a Stale Command Check for skills that still name a command or file the project no longer has, and keep skills tidy rules for AGENTS.md / CLAUDE.md.",
+    "input": "Your skills (SKILL.md files), your AGENTS.md or CLAUDE.md, and the list of commands, scripts and files the project has now.",
+    "output": "A table of instructions marked SAME IN SEVERAL PLACES, ONLY IN ONE PLACE, CONFLICT, BELONGS IN THE RULES FILE or UNCLEAR, plus a command check marked STALE, OK or UNCLEAR, with suggestions and no changes made until you say so.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/tidy-skills/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/tidy-skills/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
