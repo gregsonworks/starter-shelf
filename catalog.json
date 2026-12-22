@@ -610,5 +610,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/second-look/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Whose Choice",
+    "slug": "whose-choice",
+    "kind": "package",
+    "what_it_does": "Three pastes that show you which parts of an AI's work you asked for and which parts it filled in, so you decide what stays: a Care Card before the build, a Whose Choice sort after it (MINE, FILLED IN, CANNOT TELL, MISSING), and show me what you filled in rules for AGENTS.md / CLAUDE.md.",
+    "input": "What you asked for, in your own words, plus the result the AI made (text, a screenshot, or the page). For the Care Card, just your idea.",
+    "output": "A numbered list of choices marked MINE (with your words quoted), FILLED IN or CANNOT TELL, anything MISSING, and one message to the builder with what to keep, cut, change or add. It does not change the work.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/whose-choice/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/whose-choice/",
+    "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
+    "test_run_folder_url": null
   }
 ]
