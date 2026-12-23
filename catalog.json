@@ -646,5 +646,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/number-check/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 8 calls, small made-up examples. Number rules (Box 3) not tested. Not tested in chat apps, on large files or on a real business.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/number-check/test-runs/"
+  },
+  {
+    "name": "Locked Out",
+    "slug": "locked-out",
+    "kind": "package",
+    "what_it_does": "Three pastes for when an AI company closes, suspends or blocks your account: a Locked Out Desk (what happened, official route, short true appeal), a Money Note, and Carry On.",
+    "input": "What the notice says, the dates, what you were doing, and how you paid. No passwords, codes, full card numbers or ID photos.",
+    "output": "A dated timeline, the official route, a short true appeal, a refund or cancel note, and a plan to carry on in another AI. It sends nothing.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/locked-out/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/locked-out/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 11 calls, made-up people. Not tested in chat apps or on a real appeal. It cannot get an account back.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/locked-out/test-runs/"
   }
 ]
