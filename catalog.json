@@ -634,5 +634,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/bot-headcount/",
     "test_limit": "Not tested through a model. Checked by hand against the checks in TEST.md so you can try them yourself.",
     "test_run_folder_url": null
+  },
+  {
+    "name": "Number Check",
+    "slug": "number-check",
+    "kind": "package",
+    "what_it_does": "Three pastes that help you find out whether the numbers in a dashboard, report or spreadsheet an AI made match the real records: a Number Check, a Number Trail, and number rules.",
+    "input": "One number with its label, what it should count, and the raw rows behind it for one day or one customer. No private details.",
+    "output": "A verdict per number (MATCHES, DOES NOT MATCH or CANNOT TELL), the arithmetic, a likely cause, and a message for the AI that built it. It does not change anything.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/number-check/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/number-check/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 8 calls, small made-up examples. Number rules (Box 3) not tested. Not tested in chat apps, on large files or on a real business.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/number-check/test-runs/"
   }
 ]
