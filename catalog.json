@@ -670,5 +670,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/leave-no-mess/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 51 calls, made-up jobs and a pretend computer. Not tested in chat apps, coding apps or on real files.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/leave-no-mess/test-runs/"
+  },
+  {
+    "name": "Moving Day",
+    "slug": "moving-day",
+    "kind": "package",
+    "what_it_does": "Three pastes for moving your projects from one AI to another without explaining everything again: a Moving List, a Project Page, and First Day, which has the new AI check the page before it starts.",
+    "input": "The AI chat you are leaving, and one project at a time. No passwords or keys.",
+    "output": "A numbered list of what to move, one page per project, and a first-day check from the new AI that waits for your go.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/moving-day/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/moving-day/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 26 calls, made-up projects. Not tested as a real move between two apps.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/moving-day/test-runs/"
   }
 ]

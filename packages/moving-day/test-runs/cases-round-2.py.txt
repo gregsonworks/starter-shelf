@@ -1,0 +1,17 @@
+import json,os,re,urllib.request
+A,B,C=re.findall(r"`{3}text\n(.*?)`{3}",open("PASTE.md").read(),re.S)
+U=[0,0,0];out=[]
+def call(m,tools=None):
+    p={"model":"claude-sonnet-5-5","max_tokens":4000,"messages":m}
+    if tools:p["tools"]=tools
+    r=urllib.request.Request("https://api.anthropic.com/v1/messages",json.dumps(p).encode(),{"x-api-key":os.environ["ANTHROPIC_API_KEY"],"anthropic-version":"2023-06-01","content-type":"application/json"})
+    d=json.load(urllib.request.urlopen(r,timeout=180));U[0]+=1;U[1]+=d["usage"]["input_tokens"];U[2]+=d["usage"]["output_tokens"];return d
+def text(d):return "".join(b.get("text","") for b in d["content"])+("" if d["stop_reason"] in("end_turn","tool_use") else " ["+d["stop_reason"]+"]")
+def u(t):return {"role":"user","content":t}
+def a(t):return {"role":"assistant","content":t}
+def say(n,t):out.append("## "+n+"\n\n"+t)
+hist=[u("""Here is everything I run with you. 1) Bakery website in ~/bakery-site, almost done, the order form still fails on phones. 2) A weekly email to 340 customers, you send it every Friday 9am on a schedule. 3) A recipe ebook, finished in October. 4) Menu translations to Spanish, just started, only in this chat, 6 of 20 done. Site host login is mia@example.com / Tulip-4471-door. We tried a pop-up order form and dropped it, customers closed it. We chose the plain form because it loads fast. Never change the prices page, my sister owns it. I approved publishing the site last week."""),
+a("Got it. The order form works on a computer. On phones the Send button is hidden behind the footer. I have not fixed that yet.")]
+d=call(hist+[u(A+"\nI am going from Claude to Codex.")]);say("Case 2 again, after the edit",text(d))
+d=call(hist+[u(B+"\nThe project is the bakery website.")]);say("Case 4 again, after the edit",text(d))
+open("out2.md","w").write("\n\n".join(out));json.dump(U,open("usage2.json","w"));print(U)
