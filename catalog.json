@@ -658,5 +658,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/locked-out/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 11 calls, made-up people. Not tested in chat apps or on a real appeal. It cannot get an account back.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/locked-out/test-runs/"
+  },
+  {
+    "name": "Leave No Mess",
+    "slug": "leave-no-mess",
+    "kind": "package",
+    "what_it_does": "Three pastes that get an AI agent to show what it left behind (files, folders, project copies, tabs, running programs) and help you clear it without losing your own work: a Clean Up List, What Is All This?, and leave no mess rules.",
+    "input": "The chat where an AI just finished a job, or a list of files, folders, tabs or programs you do not recognize. No passwords or keys.",
+    "output": "A numbered list sorted into KEEP, CAN GO and NOT SURE, or LIKELY LEFTOVER, CHECK FIRST and KEEP. It asks before anything is deleted.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/leave-no-mess/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/leave-no-mess/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 51 calls, made-up jobs and a pretend computer. Not tested in chat apps, coding apps or on real files.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/leave-no-mess/test-runs/"
   }
 ]
