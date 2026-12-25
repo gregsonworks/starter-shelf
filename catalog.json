@@ -694,5 +694,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/straight-answer/",
     "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-4-7), through the API, 117 calls, made-up people. Neither model called a risky plan fine with or without it, so we could not show that it prevents giving in. Not medical, legal or money advice.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/straight-answer/test-runs/"
+  },
+  {
+    "name": "Show It Once",
+    "slug": "show-it-once",
+    "kind": "package",
+    "what_it_does": "Three pastes that turn one recording of you doing a job into a short guide your AI can use again: What To Say (before you record), Write My Guide, and Update My Guide, which keeps one short guide when things change.",
+    "input": "A recording of you doing a job, or its transcript. No passwords, card numbers or private customer details.",
+    "output": "A one-page guide with steps and where each came from, how you judge the result, where to stop and ask, plus questions about anything unclear.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/show-it-once/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/show-it-once/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 42 calls, written transcripts of made-up jobs. Real video not tested. A plain request already did much of this; the main gains were a stop before sending, a source for each step and fewer invented rules.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/show-it-once/test-runs/"
   }
 ]
