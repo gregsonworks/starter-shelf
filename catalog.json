@@ -682,5 +682,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/moving-day/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 26 calls, made-up projects. Not tested as a real move between two apps.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/moving-day/test-runs/"
+  },
+  {
+    "name": "Straight Answer",
+    "slug": "straight-answer",
+    "kind": "package",
+    "what_it_does": "Three pastes that help you get an AI's honest answer and notice when it only agreed because you kept pushing: Straight Answer, Did You Back Down?, and Ask It Fresh, which rewrites your question neutrally for a new chat.",
+    "input": "A question that matters to you, or a long chat you already had. No passwords or keys.",
+    "output": "An answer with how sure the AI is and what would change it, ANSWER CHANGED or ANSWER STANDS when you push back, a check on whether an old chat backed down, or a neutral question for a second opinion.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/straight-answer/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/straight-answer/",
+    "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-4-7), through the API, 117 calls, made-up people. Neither model called a risky plan fine with or without it, so we could not show that it prevents giving in. Not medical, legal or money advice.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/straight-answer/test-runs/"
   }
 ]
