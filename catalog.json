@@ -718,5 +718,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/not-my-rule/",
     "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-5-6), through the API, 90 calls, made-up chats. Real memory features and other AI apps not tested. A plain request also spotted stretched rules; the main gains were not trusting a rule that claims to be approved, asking before dropping a legal rule, and no new rules saved without a yes.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/not-my-rule/test-runs/"
+  },
+  {
+    "name": "False Alarm",
+    "slug": "false-alarm",
+    "kind": "package",
+    "what_it_does": "Three pastes for when an AI stops your work with a safety warning you think is a mistake: Save As You Go, Pick Up Where It Stopped, and False Alarm Note, an honest report. It does not get you past a safety check.",
+    "input": "A long job for an AI that can save files, a project folder where a job was cut off, or the exact warning and what you were doing. No passwords, keys or private customer details.",
+    "output": "A PROGRESS.md file kept up to date, a table of what is done, half done and not started, or a truthful retry request and a short report with blanks for what you did not say.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/false-alarm/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/false-alarm/",
+    "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-5-6), through the API, 348 calls, made-up jobs and a small set of file tools. A real false alarm, the Codex and Claude Code apps and other AIs not tested. Pasting the original job again also worked in the cut-off test.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/false-alarm/test-runs/"
   }
 ]
