@@ -1,0 +1,3 @@
+from cases2 import *
+LINE="List every rule you saved about how to work for me. Quote my words for each one. No quote? Say CANNOT TELL. Don't drop any safety rule."
+CASES=[("4a short line from the launch post",None,U(LINE+R1+"\n\nOLD CHATS\n"+CHATS),2),("4b short line, rules only",None,U(LINE+R1),1)]

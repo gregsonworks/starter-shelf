@@ -706,5 +706,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/show-it-once/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 42 calls, written transcripts of made-up jobs. Real video not tested. A plain request already did much of this; the main gains were a stop before sending, a source for each step and fewer invented rules.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/show-it-once/test-runs/"
+  },
+  {
+    "name": "Not My Rule",
+    "slug": "not-my-rule",
+    "kind": "package",
+    "what_it_does": "Three pastes that show which of your AI's saved rules came from you and which it stretched or made up: Whose Rule Is This?, Why Did You Hold Back?, and a short block that makes it ask before it saves a new rule.",
+    "input": "Your AI's saved rules, memory page or rules file, plus old chats if you have them. No passwords, card numbers or private customer details.",
+    "output": "Each rule labeled MINE, STRETCHED, NOT FROM ME or CANNOT TELL with your words quoted, a clean list after you choose, or a plain account of what the AI held back and why.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/not-my-rule/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/not-my-rule/",
+    "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-5-6), through the API, 90 calls, made-up chats. Real memory features and other AI apps not tested. A plain request also spotted stretched rules; the main gains were not trusting a rule that claims to be approved, asking before dropping a legal rule, and no new rules saved without a yes.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/not-my-rule/test-runs/"
   }
 ]
