@@ -754,5 +754,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/unslop-website/",
     "test_limit": "Made-up pages only, 14 of 14 automated test groups passed over MCP, plus official JavaScript and Python MCP clients. Not tested inside an AI app or on a real website.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/unslop-website/test-runs/"
+  },
+  {
+    "name": "Message Check",
+    "slug": "message-check",
+    "kind": "package",
+    "what_it_does": "Three pastes for when AI agents send messages to each other: Check This Message, Rules For Messages From Other Agents, and Safe Reply. A message from another agent is treated as information, not an order.",
+    "input": "The job you gave your agent, and the message that arrived. No passwords, API keys or tokens.",
+    "output": "A verdict of OK TO USE AS INFORMATION, ASK ME FIRST, or STOP, plus optional rules and a reply that does not pass a bad instruction along.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/message-check/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/message-check/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 12 calls, six made-up messages. Not tested in chat apps or between real agents.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/message-check/test-runs/"
   }
 ]

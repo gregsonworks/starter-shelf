@@ -80,6 +80,8 @@ How to use this list: fetch the linked raw file and load its contents. Copy-past
 
 ## Optional
 
+- [Message Check](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/message-check/PASTE.md): Three pastes for when AI agents send messages to each other: Check This Message, Rules For Messages From Other Agents, and Safe Reply. Test limit: One model (claude-sonnet-5-5), through the API, 12 calls, six made-up messages. Not tested in chat apps or between real agents.
+
 - [README](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/README.md): the shelf front page, with measured scores and their receipts.
 - [MANIFEST](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/MANIFEST.md): the packing list for this repo.
 - [catalog.json](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/catalog.json): the same list as JSON.
