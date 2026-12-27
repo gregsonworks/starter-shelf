@@ -1,0 +1,6 @@
+.card { border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,.1); text-align: center; }
+h1, .card { font-family: "Poppins", sans-serif; }
+.card:hover { animation: float 2s infinite; }
+@media (prefers-reduced-motion: reduce) { .card:hover { animation: none; } }
+header { text-align: center; }
+footer { text-align: center; }

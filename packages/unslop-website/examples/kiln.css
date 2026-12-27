@@ -1,0 +1,5 @@
+body { font-family: Georgia, serif; color: #2d2926; background: #faf6ef; }
+.intro { display: grid; grid-template-columns: 3fr 2fr; gap: 2rem; }
+.action { background: #8c3b22; color: #ffffff; padding: .7rem 1rem; }
+a:focus-visible { outline: 3px solid #2d2926; outline-offset: 3px; }
+@media (max-width: 700px) { .intro { grid-template-columns: 1fr; } }

@@ -1,0 +1,35 @@
+{
+  "client": "mcp (Python) 2.4.1",
+  "runs": [
+    {
+      "mode": "auto",
+      "protocol_version": "2026-07-28",
+      "tools": [
+        "review_page",
+        "compare_pages",
+        "list_checks"
+      ],
+      "generic_finding_count": 19
+    },
+    {
+      "mode": "2026-07-28",
+      "protocol_version": "2026-07-28",
+      "tools": [
+        "review_page",
+        "compare_pages",
+        "list_checks"
+      ],
+      "generic_finding_count": 19
+    },
+    {
+      "mode": "legacy",
+      "protocol_version": "2025-11-25",
+      "tools": [
+        "review_page",
+        "compare_pages",
+        "list_checks"
+      ],
+      "generic_finding_count": 19
+    }
+  ]
+}

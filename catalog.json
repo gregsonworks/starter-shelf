@@ -742,5 +742,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/home-page/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 13 calls, one made-up household. Not tested in chat apps or with a real household.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/home-page/test-runs/"
+  },
+  {
+    "name": "Unslop Website",
+    "slug": "unslop-website",
+    "kind": "package",
+    "what_it_does": "A local MCP server that reviews a website's HTML and CSS for common generic patterns and suggests concrete fixes. It can also compare the original and revised source.",
+    "input": "HTML and/or CSS source. Optional brand context and check IDs to skip.",
+    "output": "Findings with source lines, evidence and suggested fixes, or a comparison of before and after.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/unslop-website/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/unslop-website/",
+    "test_limit": "Made-up pages only, 14 of 14 automated test groups passed over MCP, plus official JavaScript and Python MCP clients. Not tested inside an AI app or on a real website.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/unslop-website/test-runs/"
   }
 ]

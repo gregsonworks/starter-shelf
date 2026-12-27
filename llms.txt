@@ -62,6 +62,7 @@ How to use this list: fetch the linked raw file and load its contents. Copy-past
 - [False Alarm](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/false-alarm/PASTE.md): Three pastes for when an AI stops your work with a safety warning you think is a mistake: Save As You Go, Pick Up Where It Stopped, and False Alarm Note, an honest report. It does not get you past a safety check. Test limit: Two Claude models (claude-sonnet-5-5, claude-opus-5-6), through the API, 348 calls, made-up jobs and a small set of file tools. A real false alarm, the Codex and Claude Code apps and other AIs not tested. Pasting the original job again also worked in the cut-off test.
 
 - [Home Page](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/home-page/PASTE.md): Three pastes that help a household keep home operations on one page: Set Up Our Home Page, This Week At Home, and Change The Home Page. The page stays DRAFT until you say KEEP. Test limit: One model (claude-sonnet-5-5), through the API, 13 calls, one made-up household. Not tested in chat apps or with a real household.
+- [Unslop Website](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/unslop-website/README.md): A local MCP server that reviews a website's HTML and CSS for common generic patterns and suggests concrete fixes. Test limit: Made-up pages only, 14 of 14 automated test groups passed. Not tested inside an AI app or on a real website.
 
 ## Agent skills
 

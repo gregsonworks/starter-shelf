@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-27",
+  "python": "3.13.5",
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "reports": {
+    "generic": {
+      "summary": "19 types of issue found.",
+      "finding_count": 19,
+      "findings": [
+        {
+          "id": "generic_copy",
+          "category": "copy",
+          "problem": "The wording uses broad marketing phrases that could describe almost any business.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 20,
+              "evidence": "Unlock the Future of Productivity"
+            },
+            {
+              "source": "html",
+              "line": 21,
+              "evidence": "Supercharge your workflow with our seamless all-in-one platform."
+            },
+            {
+              "source": "html",
+              "line": 30,
+              "evidence": "Seamless collaboration for every team."
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Say who the page is for, what they get and one concrete detail. For example, replace 'Unlock seamless productivity' with the actual task the product does, using only facts the owner confirms."
+        },
+        {
+          "id": "placeholder_content",
+          "category": "copy",
+          "problem": "The page appears to contain placeholder text or sample names.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 28,
+              "evidence": "Lorem ipsum dolor sit amet."
+            },
+            {
+              "source": "html",
+              "line": 34,
+              "evidence": "This changed everything for us. Jane Doe"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Replace each placeholder with real content from the owner, or remove that section until real content exists. Do not invent replacement testimonials or names."
+        },
+        {
+          "id": "vague_actions",
+          "category": "copy",
+          "problem": "Buttons or links do not say what happens next.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 23,
+              "evidence": "Get Started"
+            },
+            {
+              "source": "html",
+              "line": 24,
+              "evidence": "Learn More"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Name the action and its result, such as 'See this week's menu', 'Book a repair' or 'Download the price list'. Make one action the primary one."
+        },
+        {
+          "id": "unverified_proof",
+          "category": "copy",
+          "problem": "The page shows trust claims or testimonials that need checking.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 22,
+              "evidence": "Trusted by 10,000+ happy customers."
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Ask the owner for the source of each number and permission for each quote. Remove anything that cannot be verified. Never make up proof."
+        },
+        {
+          "id": "repeated_copy",
+          "category": "copy",
+          "problem": "The same sentence or heading appears more than once.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 27,
+              "evidence": "Everything you need to succeed"
+            },
+            {
+              "source": "html",
+              "line": 29,
+              "evidence": "Everything you need to succeed"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Keep the clearest version and rewrite or remove the repeats so each section adds something new."
+        },
+        {
+          "id": "image_content",
+          "category": "content",
+          "problem": "Images are missing descriptions, have vague descriptions or use placeholder sources.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 33,
+              "evidence": "Image has no alt attribute: https://placehold.co/600x400"
+            },
+            {
+              "source": "html",
+              "line": 33,
+              "evidence": "Placeholder image source: https://placehold.co/600x400"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Use real images where possible. Write a short alt description for meaningful images, and use alt=\"\" for purely decorative ones."
+        },
+        {
+          "id": "dead_links",
+          "category": "content",
+          "problem": "Some links go nowhere.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 23,
+              "evidence": "Link 'Get Started' has no destination."
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Point each link to a real page or an existing section. If it performs an action, use a button instead."
+        },
+        {
+          "id": "motion",
+          "category": "accessibility",
+          "problem": "Animation is present without a detected reduced-motion rule.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 24,
+              "evidence": "<button class=\"animate-pulse\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Keep only motion that helps the visitor. Add @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }."
+        },
+        {
+          "id": "low_contrast",
+          "category": "accessibility",
+          "problem": "Some text and background colors declared together have low contrast.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 13,
+              "evidence": ".muted { color: #aaaaaa; background: #ffffff } (contrast 2.32:1)"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Darken the text or lighten the background, or do the reverse on a dark page. Aim for at least 4.5:1 for normal text and 3:1 for large text, then check the rendered page."
+        },
+        {
+          "id": "focus_removed",
+          "category": "accessibility",
+          "problem": "Keyboard focus outlines are removed without a detected replacement.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 14,
+              "evidence": "button:focus { outline: none }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Restore the outline or add a clearly visible style, such as :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }."
+        },
+        {
+          "id": "page_structure",
+          "category": "accessibility",
+          "problem": "Basic page structure or metadata is missing or generic.",
+          "occurrences": 5,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 2,
+              "evidence": "The html element has no lang attribute."
+            },
+            {
+              "source": "html",
+              "line": 1,
+              "evidence": "No viewport meta tag. Add <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">."
+            },
+            {
+              "source": "html",
+              "line": 4,
+              "evidence": "Generic page title: My App"
+            },
+            {
+              "source": "html",
+              "line": 1,
+              "evidence": "No main element."
+            },
+            {
+              "source": "html",
+              "line": 27,
+              "evidence": "Heading jumps from h1 to h3: Everything you need to succeed"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Give the page a specific title, set the language on <html>, add the viewport meta tag, put the main content in <main>, and use one main heading followed by headings in order."
+        },
+        {
+          "id": "purple_gradient",
+          "category": "design",
+          "problem": "Purple, indigo or blue gradients are a very common default look.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 9,
+              "evidence": ".hero { background: linear-gradient(135deg, #8b5cf6, #3b82f6) }"
+            },
+            {
+              "source": "html",
+              "line": 10,
+              "evidence": ".hero h1 { background: linear-gradient(90deg, #a855f7, #6366f1) }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Use a flat background for most sections. Pick one main color from something real about the business, such as its materials, packaging or location, and keep any gradient to one place."
+        },
+        {
+          "id": "gradient_text",
+          "category": "design",
+          "problem": "Gradient lettering makes headings look like a template and can be harder to read.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 10,
+              "evidence": ".hero h1 { -webkit-background-clip: text }"
+            },
+            {
+              "source": "html",
+              "line": 10,
+              "evidence": ".hero h1 { background-clip: text }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Use a solid, high-contrast text color. Create emphasis with type size, weight or a distinctive heading font."
+        },
+        {
+          "id": "glass_effect",
+          "category": "design",
+          "problem": "Frosted glass panels add a familiar decorative effect.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 11,
+              "evidence": ".panel { backdrop-filter: blur(12px) }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Replace translucent blurred panels with solid surfaces. Separate sections with spacing, rules or a change in background color."
+        },
+        {
+          "id": "glows",
+          "category": "design",
+          "problem": "Blurred blobs and glowing shadows decorate the page without adding information.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 12,
+              "evidence": ".blob { filter: blur(80px) }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Remove the decorative blobs or glows. Use a real photo, a product detail or a simple diagram in that space."
+        },
+        {
+          "id": "repeated_cards",
+          "category": "design",
+          "problem": "Several sections or items use the same rounded card treatment.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 28,
+              "evidence": "<div class=\"rounded-2xl shadow-lg p-6\">"
+            },
+            {
+              "source": "html",
+              "line": 29,
+              "evidence": "<div class=\"rounded-2xl shadow-lg p-6\">"
+            },
+            {
+              "source": "html",
+              "line": 30,
+              "evidence": "<div class=\"rounded-2xl shadow-lg p-6\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Turn some repeated cards into a list, a table, a timeline or an uneven layout. Give the most important item more space and vary the section layouts."
+        },
+        {
+          "id": "centered_layout",
+          "category": "design",
+          "problem": "Much of the page is center-aligned.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 18,
+              "evidence": "<section class=\"hero text-center\">"
+            },
+            {
+              "source": "html",
+              "line": 26,
+              "evidence": "<section class=\"text-center\">"
+            },
+            {
+              "source": "html",
+              "line": 32,
+              "evidence": "<section class=\"panel text-center\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Left-align most text and try an asymmetric layout, for example a wide text column beside a narrower photo. Keep centering for one or two short moments."
+        },
+        {
+          "id": "generic_fonts",
+          "category": "design",
+          "problem": "The fonts declared here are all common defaults.",
+          "occurrences": 2,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 8,
+              "evidence": "body { font-family: Inter, sans-serif }"
+            },
+            {
+              "source": "html",
+              "line": 5,
+              "evidence": "Font link: Inter"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Choose a heading font that suits the subject, such as a serif for a bakery or a sturdy condensed face for a workshop, and pair it with a readable body font. Check the font license before using it."
+        },
+        {
+          "id": "emoji_icons",
+          "category": "design",
+          "problem": "Emoji are being used as decoration or icons.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 28,
+              "evidence": "🚀 Fast"
+            },
+            {
+              "source": "html",
+              "line": 29,
+              "evidence": "✨ Simple"
+            },
+            {
+              "source": "html",
+              "line": 30,
+              "evidence": "⚡ Powerful"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Remove decorative emoji, or use a consistent set of icons or real images that relate to the content."
+        }
+      ],
+      "ignored_checks": [],
+      "notes": [
+        "Linked stylesheets were not fetched. Pass their contents in css if you want them reviewed: https://fonts.googleapis.com/css2?family=Inter&display=swap"
+      ],
+      "next_steps": [
+        "Show these findings to the page owner and ask which ones to change.",
+        "Ask for real details: who the page serves, what is offered, and what makes this business different.",
+        "Make a draft change only after the owner agrees, then use compare_pages and look at the rendered page on desktop and phone sizes."
+      ],
+      "limits": "This is a rule-based review of the source you supplied. It does not render the page, run JavaScript, open links or fetch stylesheets. It cannot tell whether a person or an AI made the page, and no findings does not mean the page is good. Keep any choice that is intentional for your brand."
+    },
+    "revised": {
+      "summary": "No issues found by these checks.",
+      "finding_count": 0,
+      "findings": [],
+      "ignored_checks": [],
+      "notes": [
+        "Linked stylesheets were not fetched. Pass their contents in css if you want them reviewed: kiln.css"
+      ],
+      "next_steps": [
+        "Show these findings to the page owner and ask which ones to change.",
+        "Ask for real details: who the page serves, what is offered, and what makes this business different.",
+        "Make a draft change only after the owner agrees, then use compare_pages and look at the rendered page on desktop and phone sizes."
+      ],
+      "limits": "This is a rule-based review of the source you supplied. It does not render the page, run JavaScript, open links or fetch stylesheets. It cannot tell whether a person or an AI made the page, and no findings does not mean the page is good. Keep any choice that is intentional for your brand."
+    },
+    "separate_without_css": {
+      "summary": "No issues found by these checks.",
+      "finding_count": 0,
+      "findings": [],
+      "ignored_checks": [],
+      "notes": [
+        "Linked stylesheets were not fetched. Pass their contents in css if you want them reviewed: northwind.css"
+      ],
+      "next_steps": [
+        "Show these findings to the page owner and ask which ones to change.",
+        "Ask for real details: who the page serves, what is offered, and what makes this business different.",
+        "Make a draft change only after the owner agrees, then use compare_pages and look at the rendered page on desktop and phone sizes."
+      ],
+      "limits": "This is a rule-based review of the source you supplied. It does not render the page, run JavaScript, open links or fetch stylesheets. It cannot tell whether a person or an AI made the page, and no findings does not mean the page is good. Keep any choice that is intentional for your brand."
+    },
+    "separate_with_css": {
+      "summary": "3 types of issue found.",
+      "finding_count": 3,
+      "findings": [
+        {
+          "id": "repeated_cards",
+          "category": "design",
+          "problem": "Several sections or items use the same rounded card treatment.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 10,
+              "evidence": "<div class=\"card\">"
+            },
+            {
+              "source": "html",
+              "line": 11,
+              "evidence": "<div class=\"card\">"
+            },
+            {
+              "source": "html",
+              "line": 12,
+              "evidence": "<div class=\"card\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Turn some repeated cards into a list, a table, a timeline or an uneven layout. Give the most important item more space and vary the section layouts."
+        },
+        {
+          "id": "centered_layout",
+          "category": "design",
+          "problem": "Much of the page is center-aligned.",
+          "occurrences": 3,
+          "evidence": [
+            {
+              "source": "css",
+              "line": 1,
+              "evidence": ".card { border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,.1); text-align: center; }"
+            },
+            {
+              "source": "css",
+              "line": 5,
+              "evidence": "header { text-align: center; }"
+            },
+            {
+              "source": "css",
+              "line": 6,
+              "evidence": "footer { text-align: center; }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Left-align most text and try an asymmetric layout, for example a wide text column beside a narrower photo. Keep centering for one or two short moments."
+        },
+        {
+          "id": "generic_fonts",
+          "category": "design",
+          "problem": "The fonts declared here are all common defaults.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "css",
+              "line": 2,
+              "evidence": "h1, .card { font-family: \"Poppins\", sans-serif }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Choose a heading font that suits the subject, such as a serif for a bakery or a sturdy condensed face for a workshop, and pair it with a readable body font. Check the font license before using it."
+        }
+      ],
+      "ignored_checks": [],
+      "notes": [
+        "Linked stylesheets were not fetched. Pass their contents in css if you want them reviewed: northwind.css"
+      ],
+      "next_steps": [
+        "Show these findings to the page owner and ask which ones to change.",
+        "Ask for real details: who the page serves, what is offered, and what makes this business different.",
+        "Make a draft change only after the owner agrees, then use compare_pages and look at the rendered page on desktop and phone sizes."
+      ],
+      "limits": "This is a rule-based review of the source you supplied. It does not render the page, run JavaScript, open links or fetch stylesheets. It cannot tell whether a person or an AI made the page, and no findings does not mean the page is good. Keep any choice that is intentional for your brand."
+    },
+    "jsx": {
+      "summary": "5 types of issue found.",
+      "finding_count": 5,
+      "findings": [
+        {
+          "id": "generic_copy",
+          "category": "copy",
+          "problem": "The wording uses broad marketing phrases that could describe almost any business.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 4,
+              "evidence": "Unleash your creativity"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Say who the page is for, what they get and one concrete detail. For example, replace 'Unlock seamless productivity' with the actual task the product does, using only facts the owner confirms."
+        },
+        {
+          "id": "vague_actions",
+          "category": "copy",
+          "problem": "Buttons or links do not say what happens next.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 5,
+              "evidence": "Get Started"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Name the action and its result, such as 'See this week's menu', 'Book a repair' or 'Download the price list'. Make one action the primary one."
+        },
+        {
+          "id": "purple_gradient",
+          "category": "design",
+          "problem": "Purple, indigo or blue gradients are a very common default look.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 3,
+              "evidence": "<section class=\"bg-gradient-to-r from-violet-600 to-indigo-600\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Use a flat background for most sections. Pick one main color from something real about the business, such as its materials, packaging or location, and keep any gradient to one place."
+        },
+        {
+          "id": "glass_effect",
+          "category": "design",
+          "problem": "Frosted glass panels add a familiar decorative effect.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 5,
+              "evidence": "<a class=\"backdrop-blur-md\">"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Replace translucent blurred panels with solid surfaces. Separate sections with spacing, rules or a change in background color."
+        },
+        {
+          "id": "generic_fonts",
+          "category": "design",
+          "problem": "The fonts declared here are all common defaults.",
+          "occurrences": 1,
+          "evidence": [
+            {
+              "source": "html",
+              "line": 4,
+              "evidence": "h1 (inline style) { font-family: Inter, sans-serif }"
+            }
+          ],
+          "more_evidence": 0,
+          "fix": "Choose a heading font that suits the subject, such as a serif for a bakery or a sturdy condensed face for a workshop, and pair it with a readable body font. Check the font license before using it."
+        }
+      ],
+      "ignored_checks": [],
+      "notes": [
+        "JSX was read on a best-effort basis. Dynamic classes and components may be missed; rendered HTML gives a better review."
+      ],
+      "next_steps": [
+        "Show these findings to the page owner and ask which ones to change.",
+        "Ask for real details: who the page serves, what is offered, and what makes this business different.",
+        "Make a draft change only after the owner agrees, then use compare_pages and look at the rendered page on desktop and phone sizes."
+      ],
+      "limits": "This is a rule-based review of the source you supplied. It does not render the page, run JavaScript, open links or fetch stylesheets. It cannot tell whether a person or an AI made the page, and no findings does not mean the page is good. Keep any choice that is intentional for your brand."
+    },
+    "comparison": {
+      "no_longer_detected": [
+        "centered_layout",
+        "dead_links",
+        "emoji_icons",
+        "focus_removed",
+        "generic_copy",
+        "generic_fonts",
+        "glass_effect",
+        "glows",
+        "gradient_text",
+        "image_content",
+        "low_contrast",
+        "motion",
+        "page_structure",
+        "placeholder_content",
+        "purple_gradient",
+        "repeated_cards",
+        "repeated_copy",
+        "unverified_proof",
+        "vague_actions"
+      ],
+      "still_detected": [],
+      "newly_detected": [],
+      "note": "A finding that is no longer detected may also disappear because content was removed or omitted. Check the rendered page."
+    },
+    "known_blind_spots": {
+      "intentional_purple_brand": [
+        "purple_gradient"
+      ],
+      "vague_copy_without_listed_phrases_and_inherited_low_contrast": [],
+      "javascript_generated_content": []
+    }
+  }
+}

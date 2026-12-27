@@ -1,0 +1,17 @@
+{
+  "client": "@modelcontextprotocol/sdk 1.32.3",
+  "server": {
+    "name": "gregsonworks-unslop-website",
+    "title": "Unslop Website",
+    "version": "1.0.0"
+  },
+  "tools": [
+    "review_page",
+    "compare_pages",
+    "list_checks"
+  ],
+  "generic_finding_count": 19,
+  "comparison_after_finding_count": 0,
+  "checks": 19,
+  "invalid_input_rejected": true
+}
