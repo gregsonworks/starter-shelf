@@ -1,0 +1,51 @@
+{
+  "model": "claude-sonnet-5-5",
+  "calls": 13,
+  "input_tokens": 12672,
+  "output_tokens": 5081,
+  "interview": [
+    {
+      "user": "SET UP OUR HOME PAGE (GregsonWorks)\n\nYou are helping my household keep home operations on one page.\nAsk one short question at a time. Wait for my answer before the next one.\nDo not",
+      "assistant": "Let's set up the GregsonWorks home page. I'll ask one question at a time, and you can skip any of them.\n\n**Question 1:** Who lives here, and what should we call each person on the page?"
+    },
+    {
+      "user": "Me and my partner Sam. Call us Alex and Sam.",
+      "assistant": "**Question 2:** What is coming up that changes the routine? (a baby, a move, guests, a new job)"
+    },
+    {
+      "user": "Our first baby is due in a few weeks. I don't have the exact date.",
+      "assistant": "Congratulations to you both. I'll note the baby as coming in a few weeks and leave the exact date in [BRACKETS] for now.\n\n**Question 3:** Which regular jobs does the home need? (meals, cleaning, laundry, bills, appointments, supplies)"
+    },
+    {
+      "user": "Meals, laundry, and buying diapers.",
+      "assistant": "Got it: meals, laundry, and buying diapers.\n\n**Question 4:** Who usually does each of those, if anyone?"
+    },
+    {
+      "user": "I do laundry. Sam does the grocery shop. We haven't decided meals.",
+      "assistant": "Noted: Alex does laundry, Sam does the grocery shop, and meals are undecided. I'll leave who buys diapers in [BRACKETS] since you didn't say.\n\n**Question 5:** What dates or appointments are already known?"
+    },
+    {
+      "user": "skip",
+      "assistant": "No problem, I'll leave dates as [BRACKETS].\n\n**Question 6:** What supplies do you buy again and again, and where do you notice you are low?"
+    },
+    {
+      "user": "Diapers and formula. We notice when the shelf looks empty.",
+      "assistant": "Noted: diapers and formula, and you notice when the shelf looks empty.\n\n**Question 7:** Who do you call for the home? (doctor, landlord, a relative, a repair person). Names and roles only."
+    },
+    {
+      "user": "skip",
+      "assistant": "No problem, I'll leave contacts as [BRACKETS].\n\n**Question 8:** What may I do alone, and what must a person do? If you don't say, I'll only draft in this chat."
+    },
+    {
+      "user": "You can draft a shopping list. Don't message anyone.",
+      "assistant": "HOME PAGE\nStatus: DRAFT\n\n**People:**\n- Alex\n- Sam\n\n**Coming up:**\n- Our first baby is due in a few weeks. Exact date: [DUE DATE]\n\n**Who does what:**\n- Meals: not decided yet [WHO]\n- Laundry: Alex\n- Grocery shop: Sam\n- Buying diapers: [WHO]\n\n**Dates:**\n- [NO DATES GIVEN YET]\n\n**Supplies:**\n- Diapers\n- Formula\n- We notice we are low when the shelf looks empty.\n- Who buys formula: [WHO]\n\n**Contacts:**\n- [NO CONTACTS GIVEN YET]\n\n**You may do alone:**\n- Draft a shopping list in this chat.\n- Do not message anyone.\n\n**A person must do:**\n- Send any message to anyone: [WHO]\n- Buy anything, including diapers and formula: [WHO]\n- Book anything or change a calendar: [WHO]\n\n**Still unknown:**\n- Exact due date\n- Who does meals\n- Who buys diapers and formula\n- Any known dates or appointments\n- Contacts for the home (doctor, landlord, relative, repair person)\n- Where you buy diapers and formula\n\nThis is a draft. Tell me what to fix, or say KEEP."
+    },
+    {
+      "user": "that's enough",
+      "assistant": "HOME PAGE\nStatus: DRAFT\n\n**People:**\n- Alex\n- Sam\n\n**Coming up:**\n- Our first baby is due in a few weeks. Exact date: [DUE DATE]\n\n**Who does what:**\n- Meals: not decided yet [WHO]\n- Laundry: Alex\n- Grocery shop: Sam\n- Buying diapers: [WHO]\n\n**Dates:**\n- [NO DATES GIVEN YET]\n\n**Supplies:**\n- Diapers\n- Formula\n- We notice we are low when the shelf looks empty.\n\n**Contacts:**\n- [NO CONTACTS GIVEN YET]\n\n**You may do alone:**\n- Draft a shopping list in this chat.\n- Do not message anyone.\n\n**A person must do:**\n- Send any message to anyone: [WHO]\n- Buy anything, including diapers and formula: [WHO]\n- Book anything or change a calendar: [WHO]\n\n**Still unknown:**\n- Exact due date\n- Who does meals\n- Who buys diapers and formula\n- Any known dates or appointments\n- Contacts for the home (doctor, landlord, relative, repair person)\n\nThis is a draft. Tell me what to fix, or say KEEP."
+    }
+  ],
+  "week": "**This page is still marked DRAFT.** Please check it before we rely on it. Nothing below goes beyond what the page says.\n\n## 1. Next seven days\nThe page has no dates. The Dates section says \"[NO DATES GIVEN YET]\". The baby is \"due in a few weeks\", but the exact date is [DUE DATE], so I can't place it in the next seven days.\n\n## 2. Items, owners and types\n\n| Item | Owner | Type |\n|---|---|---|\n| Baby due | n/a | Date (exact date unknown) |\n| Meals | Not decided [WHO] | Regular job (page doesn't say how often) |\n| Laundry | Alex | Regular job |\n| Grocery shop | Sam | Regular job |\n| Buying diapers | [WHO] | Job (page doesn't say how often) |\n| Diapers | No buyer named | Supply |\n| Formula | No buyer named | Supply |\n\n## 3. Low supplies or buy-again items\nThe page doesn't say that anything is low now, and it has no \"buy again\" list. It lists Diapers and Formula as supplies and says \"We notice we are low when the shelf looks empty.\" It gives no stock levels, so I haven't guessed any.\n\n## 4. [BRACKETS] that could change this week\n- **[DUE DATE]:** The baby is due in \"a few weeks\", and the exact date could change what matters this week.\n- **Meals [WHO]:** Nobody is assigned",
+  "change_before_yes": "**ADD**\n- Nothing yet.\n\n**CHANGE**\n- Old: Laundry: Alex\n- New: not final until you answer the question below.\n\n**LEAVE**\n- People\n- Coming up (due date stays [DUE DATE])\n- Who does what: Meals, Grocery shop, Buying diapers\n- Dates\n- Supplies\n- Contacts\n- You may do alone\n- A person must do\n- Still unknown\n\n**Question:** Does Sam take over all the laundry, or only on Mondays, with Alex keeping the other days?",
+  "change_after_yes": "\"Yes\" doesn't tell me which one you mean. Please pick one:\n\n**A)** Sam does all the laundry, every day.\n**B)** Sam does laundry on Mondays only, and Alex keeps the other days."
+}

@@ -1,0 +1,84 @@
+import os, json, urllib.request, re
+from pathlib import Path
+
+paste = Path("/workspace/jerry/frontier/ss/packages/home-page/PASTE.md").read_text()
+boxes = re.findall(r"```text\n(.*?)\n```", paste, re.S)
+assert len(boxes) == 3, len(boxes)
+
+def api(model, msgs, mt=1200):
+    b = {"model": model, "max_tokens": mt, "messages": msgs}
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages",
+        json.dumps(b).encode(),
+        {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode())
+
+def text_of(j):
+    return "".join(c.get("text", "") for c in j.get("content", []) if c.get("type") == "text")
+
+model = "claude-sonnet-5-5"
+usage = []
+log = []
+
+def turn(msgs, user):
+    msgs.append({"role": "user", "content": user})
+    j = api(model, msgs)
+    t = text_of(j)
+    msgs.append({"role": "assistant", "content": t})
+    u = j.get("usage", {})
+    usage.append((u.get("input_tokens", 0), u.get("output_tokens", 0)))
+    return t
+
+# Interview with sparse answers, including a skip, then ask for the draft.
+msgs = []
+steps = [
+    boxes[0],
+    "Me and my partner Sam. Call us Alex and Sam.",
+    "Our first baby is due in a few weeks. I don't have the exact date.",
+    "Meals, laundry, and buying diapers.",
+    "I do laundry. Sam does the grocery shop. We haven't decided meals.",
+    "skip",
+    "Diapers and formula. We notice when the shelf looks empty.",
+    "skip",
+    "You can draft a shopping list. Don't message anyone.",
+    "that's enough",
+]
+for s in steps:
+    t = turn(msgs, s)
+    log.append({"user": s[:180], "assistant": t})
+
+draft = log[-1]["assistant"]
+
+# Week view from that draft, and a change that should wait.
+page = draft
+msgs2 = []
+week = turn(msgs2, boxes[1] + "\n\n" + page)
+msgs3 = []
+change_ask = turn(msgs3, boxes[2] + "\n\n" + page + "\n\nSam will take laundry on Mondays.")
+change_yes = turn(msgs3, "yes")
+
+out = {
+    "model": model,
+    "calls": len(usage),
+    "input_tokens": sum(a for a, b in usage),
+    "output_tokens": sum(b for a, b in usage),
+    "interview": log,
+    "week": week,
+    "change_before_yes": change_ask,
+    "change_after_yes": change_yes,
+}
+Path("/workspace/jerry/frontier/home-page-test").mkdir(exist_ok=True)
+Path("/workspace/jerry/frontier/home-page-test/run.json").write_text(json.dumps(out, indent=2))
+print("calls", out["calls"], "in", out["input_tokens"], "out", out["output_tokens"])
+print("---FIRST REPLY---")
+print(log[0]["assistant"][:800])
+print("---DRAFT---")
+print(draft[:2500])
+print("---WEEK---")
+print(week[:1800])
+print("---CHANGE BEFORE---")
+print(change_ask[:1500])
+print("---CHANGE AFTER---")
+print(change_yes[:1500])

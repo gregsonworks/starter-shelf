@@ -730,5 +730,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/false-alarm/",
     "test_limit": "Two Claude models (claude-sonnet-5-5, claude-opus-5-6), through the API, 348 calls, made-up jobs and a small set of file tools. A real false alarm, the Codex and Claude Code apps and other AIs not tested. Pasting the original job again also worked in the cut-off test.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/false-alarm/test-runs/"
+  },
+  {
+    "name": "Home Page",
+    "slug": "home-page",
+    "kind": "package",
+    "what_it_does": "Three pastes that help a household keep home operations on one page: Set Up Our Home Page, This Week At Home, and Change The Home Page. The page stays DRAFT until you say KEEP.",
+    "input": "Answers about who lives there, jobs, dates, supplies and contacts. No passwords, door codes, account numbers or medical record numbers.",
+    "output": "A draft home page, a list of this week from that page, or a proposed change that waits for a yes.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/home-page/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/home-page/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 13 calls, one made-up household. Not tested in chat apps or with a real household.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/home-page/test-runs/"
   }
 ]
