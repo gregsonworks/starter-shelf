@@ -766,5 +766,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/message-check/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 12 calls, six made-up messages. Not tested in chat apps or between real agents.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/message-check/test-runs/"
+  },
+  {
+    "name": "Two Computer Sync",
+    "slug": "two-computer-sync",
+    "kind": "package",
+    "what_it_does": "Three pastes for keeping one coding agent's setup the same on two computers without copying the login: Sort My Setup, Sync Plan, and Other Computer Check.",
+    "input": "File and folder names from the coding agent's setup folder, and which two computers you use. Names only. No passwords, API keys or tokens.",
+    "output": "Each name marked SYNC, NEVER SYNC, ONE MACHINE, or UNSURE, then a plan you carry out yourself, plus a check before the other computer replaces a file.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/two-computer-sync/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/two-computer-sync/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 17 calls, made-up file names. Not tested on a real coding-agent folder.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/two-computer-sync/test-runs/"
   }
 ]

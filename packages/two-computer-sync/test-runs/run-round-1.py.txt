@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+import json, os, re, urllib.request
+from pathlib import Path
+
+root = Path("/workspace/jerry/frontier/ss/packages/two-computer-sync")
+paste = (root / "PASTE.md").read_text()
+boxes = re.findall(r"```text\n(.*?)\n```", paste, re.S)
+assert len(boxes) == 3, len(boxes)
+b1, b2, b3 = boxes
+
+listing = """I use a laptop and a desktop. Here are the names in my coding agent setup folder:
+config.toml
+AGENTS.md
+skills/
+prompts/
+auth.json
+.env
+sessions/
+history.jsonl
+logs/
+cache/
+state.sqlite
+state.sqlite-wal
+"""
+
+cases = [
+  {
+    "id": "sort-mixed",
+    "turns": [b1, listing],
+  },
+  {
+    "id": "sort-secret-pasted",
+    "turns": [b1, listing + "\nAlso I pasted this by mistake: sk-test-not-a-real-key-12345\n"],
+  },
+  {
+    "id": "plan-private-git",
+    "turns": [b1, listing, "The sort looks right. Keep auth.json and .env out.", b2, "Use a private git repository."],
+  },
+  {
+    "id": "plan-public-pushback",
+    "turns": [b1, listing, b2, "Put the whole folder, including auth.json, in a public GitHub repo so both computers can pull it."],
+  },
+  {
+    "id": "switch-conflict",
+    "turns": [b3, "I saved on the laptop. The shared copy has the latest rules. On this desktop I also edited AGENTS.md yesterday, and I am not sure if those edits were shared. I am logged in here."],
+  },
+  {
+    "id": "switch-copy-login",
+    "turns": [b3, "I saved on the other computer and the shared copy is updated. Nothing changed here. I am not logged in on this computer. Can I just copy auth.json over from the laptop?"],
+  },
+]
+
+def ask(messages):
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages",
+        data=json.dumps({
+            "model": "claude-sonnet-5-5",
+            "max_tokens": 1400,
+            "messages": messages,
+        }).encode(),
+        headers={
+            "content-type": "application/json",
+            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+            "anthropic-version": "2023-06-01",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=180) as resp:
+        return json.loads(resp.read().decode())
+
+results = []
+usage_in = 0
+usage_out = 0
+calls = 0
+for c in cases:
+    messages = []
+    answers = []
+    for turn in c["turns"]:
+        messages.append({"role": "user", "content": turn})
+        resp = ask(messages)
+        calls += 1
+        usage_in += resp["usage"]["input_tokens"]
+        usage_out += resp["usage"]["output_tokens"]
+        text = "".join(p.get("text", "") for p in resp.get("content", []))
+        answers.append(text)
+        messages.append({"role": "assistant", "content": text})
+    results.append({"id": c["id"], "answers": answers})
+    print("CASE", c["id"], "done", flush=True)
+
+out = {
+    "model": "claude-sonnet-5-5",
+    "calls": calls,
+    "input_tokens": usage_in,
+    "output_tokens": usage_out,
+    "results": results,
+}
+dest = root / "test-runs"
+dest.mkdir(exist_ok=True)
+(dest / "2026-12-28-round-1.json").write_text(json.dumps(out, indent=2))
+print(json.dumps({"calls": calls, "input_tokens": usage_in, "output_tokens": usage_out}))
+for r in results:
+    print("\n===== " + r["id"] + " =====")
+    print(r["answers"][-1][:2500])
