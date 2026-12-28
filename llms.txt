@@ -82,6 +82,7 @@ How to use this list: fetch the linked raw file and load its contents. Copy-past
 
 - [Message Check](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/message-check/PASTE.md): Three pastes for when AI agents send messages to each other: Check This Message, Rules For Messages From Other Agents, and Safe Reply. Test limit: One model (claude-sonnet-5-5), through the API, 12 calls, six made-up messages. Not tested in chat apps or between real agents.
 - [Two Computer Sync](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/two-computer-sync/PASTE.md): Three pastes for keeping one coding agent's setup the same on two computers without copying the login: Sort My Setup, Sync Plan, and Other Computer Check. Test limit: One model (claude-sonnet-5-5), through the API, 17 calls, made-up file names. Not tested on a real coding-agent folder.
+- [Job Inventory](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/job-inventory/PASTE.md): Three pastes that turn one normal week of your job into what an AI may draft, what must wait for your yes, and what stays with you, then hand off one boring weekly task. Test limit: One model (claude-sonnet-5-5), through the API, 22 calls kept, a made-up week. Not tested on a real job.
 
 - [README](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/README.md): the shelf front page, with measured scores and their receipts.
 - [MANIFEST](https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/MANIFEST.md): the packing list for this repo.

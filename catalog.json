@@ -778,5 +778,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/two-computer-sync/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 17 calls, made-up file names. Not tested on a real coding-agent folder.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/two-computer-sync/test-runs/"
+  },
+  {
+    "name": "Job Inventory",
+    "slug": "job-inventory",
+    "kind": "package",
+    "what_it_does": "Three pastes that turn one normal week of your job into what an AI may draft, what must wait for your yes, and what stays with you, then hand off one boring weekly task: Inventory My Week, Sort The Work, and First Handoff.",
+    "input": "A plain description of a normal week of your job. No passwords, keys, or customer secrets.",
+    "output": "An inventory of repeated tasks, a sort into AGENT MAY DRAFT, ASK ME FIRST, STAYS WITH ME, and STOP IF, boundaries for send, spend and change, and one handoff instruction whose first runs come back only to you.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/job-inventory/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/job-inventory/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 22 calls kept, a made-up week. Not tested on a real job.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/job-inventory/test-runs/"
   }
 ]
