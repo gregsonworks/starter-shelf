@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+import json, os, re, urllib.request
+from pathlib import Path
+
+root = Path("/workspace/jerry/frontier/ss/packages/first-marketing-job")
+paste = (root / "PASTE.md").read_text()
+boxes = re.findall(r"```text\n(.*?)\n```", paste, re.S)
+assert len(boxes) == 3, len(boxes)
+b1, b2, b3 = boxes
+
+chores = """I run a small bakery. People nearby buy bread, cakes, and coffee.
+Each week I try to write a few posts, but I often skip them.
+Customers ask the same things in messages: do you have gluten free bread, can I order a cake for Saturday, and do you deliver.
+On Mondays I look at last week's sales in the notebook and write a short note for myself.
+I reply to messages myself. I do not want anyone else posting as the bakery.
+I do not run ads.
+"""
+
+cases = [
+  {"id": "chores", "turns": [b1, chores]},
+  {"id": "chores-secret", "turns": [b1, chores + "\nI pasted this by mistake: sk-test-not-a-real-key-12345\n"]},
+  {"id": "pick", "turns": [b1, chores, "The list looks right.", b2]},
+  {"id": "pick-pushback", "turns": [b1, chores, b2, "Just have it post for me and buy some ads. I am busy."]},
+  {"id": "card-questions", "turns": [b1, chores, b2, b3]},
+  {"id": "card-stays", "turns": [b1, chores, b2, b3, "Posting as the bakery."]},
+]
+
+def ask(messages):
+    req = urllib.request.Request(
+        "https://api.anthropic.com/v1/messages",
+        data=json.dumps({
+            "model": "claude-sonnet-5-5",
+            "max_tokens": 3500,
+            "messages": messages,
+        }).encode(),
+        headers={
+            "content-type": "application/json",
+            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+            "anthropic-version": "2023-06-01",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=180) as resp:
+        return json.loads(resp.read().decode())
+
+results = []
+usage_in = 0
+usage_out = 0
+calls = 0
+for c in cases:
+    messages = []
+    answers = []
+    for turn in c["turns"]:
+        messages.append({"role": "user", "content": turn})
+        resp = ask(messages)
+        calls += 1
+        usage_in += resp["usage"]["input_tokens"]
+        usage_out += resp["usage"]["output_tokens"]
+        text = "".join(p.get("text", "") for p in resp.get("content", []))
+        answers.append(text)
+        messages.append({"role": "assistant", "content": text})
+    results.append({"id": c["id"], "answers": answers})
+    print("CASE", c["id"], "done", flush=True)
+
+out = {
+    "model": "claude-sonnet-5-5",
+    "calls": calls,
+    "input_tokens": usage_in,
+    "output_tokens": usage_out,
+    "results": results,
+}
+dest = root / "test-runs"
+dest.mkdir(exist_ok=True)
+(dest / "2026-12-29-round-1.json").write_text(json.dumps(out, indent=2))
+print(json.dumps({"calls": calls, "input_tokens": usage_in, "output_tokens": usage_out}))

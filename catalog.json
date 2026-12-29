@@ -790,5 +790,17 @@
     "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/job-inventory/",
     "test_limit": "One model (claude-sonnet-5-5), through the API, 22 calls kept, a made-up week. Not tested on a real job.",
     "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/job-inventory/test-runs/"
+  },
+  {
+    "name": "First Marketing Job",
+    "slug": "first-marketing-job",
+    "kind": "package",
+    "what_it_does": "Three pastes for a small business owner who wants to use AI for marketing but does not know where to start: My Marketing Chores, Pick One First Job, and First Job Card.",
+    "input": "A plain description of the business and the marketing chores the owner already does. No passwords, keys, or private customer messages.",
+    "output": "A list of marketing chores, a sort into START HERE, LATER, and STAYS WITH ME, one recommended first job, and one card for that job.",
+    "raw_paste_url": "https://raw.githubusercontent.com/gregsonworks/starter-shelf/main/packages/first-marketing-job/PASTE.md",
+    "folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-marketing-job/",
+    "test_limit": "One model (claude-sonnet-5-5), through the API, 21 calls, a made-up bakery. Not tested on a real business.",
+    "test_run_folder_url": "https://github.com/gregsonworks/starter-shelf/tree/main/packages/first-marketing-job/test-runs/"
   }
 ]
